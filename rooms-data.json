@@ -6,6 +6,10 @@
     "l3",
     "l4"
   ],
+  "views": [
+    "2D Interactive SVG",
+    "3D Three.js Architectural Model"
+  ],
   "coordinates": {
     "lat": 3.25265,
     "lon": 101.73258
@@ -30,7 +34,11 @@
       "notes": "Lecture Theatre 2 (LT2) on Block E0 Level 1 West Annex, accessible via Gate 3 Plaza or Gate 2/4.",
       "photos": [],
       "cx": 487.5,
-      "cy": 417.5
+      "cy": 417.5,
+      "x": 365,
+      "y": 310,
+      "w": 245,
+      "h": 215
     },
     {
       "id": "l1-lt-plaza",
@@ -50,7 +58,11 @@
       "notes": "Covered foyer plaza between Lecture Theatre 1 & Lecture Theatre 2 connecting directly to Gate 3.",
       "photos": [],
       "cx": 487.5,
-      "cy": 561.0
+      "cy": 561.0,
+      "x": 365,
+      "y": 525,
+      "w": 245,
+      "h": 72
     },
     {
       "id": "l1-lt1",
@@ -70,7 +82,11 @@
       "notes": "Lecture Theatre 1 (LT1) on Block E0 Level 1 West Annex, adjacent to Gate 4 & LT Plaza.",
       "photos": [],
       "cx": 487.5,
-      "cy": 704.5
+      "cy": 704.5,
+      "x": 365,
+      "y": 597,
+      "w": 245,
+      "h": 215
     },
     {
       "id": "l1-inhart",
@@ -90,7 +106,11 @@
       "notes": "International Institute for Halal Research and Training (INHART) on Level 1 NW Wing (near Gate 2).",
       "photos": [],
       "cx": 685.0,
-      "cy": 157.5
+      "cy": 157.5,
+      "x": 570,
+      "y": 100,
+      "w": 230,
+      "h": 115
     },
     {
       "id": "l1-nw-toilet",
@@ -110,7 +130,11 @@
       "notes": "Level 1 Northwest Male Toilet next to INHART & Gate 2.",
       "photos": [],
       "cx": 712.5,
-      "cy": 239.0
+      "cy": 239.0,
+      "x": 655,
+      "y": 215,
+      "w": 115,
+      "h": 48
     },
     {
       "id": "l1-mech-iot",
@@ -130,7 +154,11 @@
       "notes": "Mechanical IoT Laboratory on Level 1 North Wing.",
       "photos": [],
       "cx": 867.5,
-      "cy": 182.5
+      "cy": 182.5,
+      "x": 800,
+      "y": 100,
+      "w": 135,
+      "h": 165
     },
     {
       "id": "l1-thermal-2",
@@ -150,7 +178,11 @@
       "notes": "Thermal Science Lab 2 on Level 1 North Wing, next to Reception.",
       "photos": [],
       "cx": 1002.5,
-      "cy": 182.5
+      "cy": 182.5,
+      "x": 935,
+      "y": 100,
+      "w": 135,
+      "h": 165
     },
     {
       "id": "l1-reception",
@@ -170,7 +202,11 @@
       "notes": "Block E0 Main Reception desk at Gate 1 Grand Foyer.",
       "photos": [],
       "cx": 1109.0,
-      "cy": 237.5
+      "cy": 237.5,
+      "x": 1070,
+      "y": 210,
+      "w": 78,
+      "h": 55
     },
     {
       "id": "l1-gate1-foyer",
@@ -190,7 +226,11 @@
       "notes": "Main Ground-Floor Entrance (Gate 1) of Block E0, flanked by Reception, Control Room & grand foyer stairs to Level 2.",
       "photos": [],
       "cx": 1210.0,
-      "cy": 175.0
+      "cy": 175.0,
+      "x": 1148,
+      "y": 85,
+      "w": 124,
+      "h": 180
     },
     {
       "id": "l1-control-mfap",
@@ -210,7 +250,11 @@
       "notes": "Main Fire Alarm Control Room (MFAP) beside Gate 1 Foyer.",
       "photos": [],
       "cx": 1311.0,
-      "cy": 237.5
+      "cy": 237.5,
+      "x": 1272,
+      "y": 210,
+      "w": 78,
+      "h": 55
     },
     {
       "id": "l1-robotics",
@@ -230,7 +274,11 @@
       "notes": "Robotics & Automation Laboratory on Level 1 North-East Wing.",
       "photos": [],
       "cx": 1462.5,
-      "cy": 182.5
+      "cy": 182.5,
+      "x": 1350,
+      "y": 100,
+      "w": 225,
+      "h": 165
     },
     {
       "id": "l1-tool-die",
@@ -250,7 +298,11 @@
       "notes": "Tool & Die Laboratory on Level 1 NE Corner (near Gate 9).",
       "photos": [],
       "cx": 1702.5,
-      "cy": 157.5
+      "cy": 157.5,
+      "x": 1575,
+      "y": 100,
+      "w": 255,
+      "h": 115
     },
     {
       "id": "l1-ne-toilet",
@@ -270,7 +322,11 @@
       "notes": "Level 1 Northeast Female Toilet next to Tool & Die Lab & Gate 9.",
       "photos": [],
       "cx": 1692.5,
-      "cy": 239.0
+      "cy": 239.0,
+      "x": 1630,
+      "y": 215,
+      "w": 125,
+      "h": 48
     },
     {
       "id": "l1-w-ahu1",
@@ -290,7 +346,11 @@
       "notes": "West Wing AHU (north).",
       "photos": [],
       "cx": 717.5,
-      "cy": 334.0
+      "cy": 334.0,
+      "x": 690,
+      "y": 300,
+      "w": 55,
+      "h": 68
     },
     {
       "id": "l1-09",
@@ -310,7 +370,11 @@
       "notes": "Room E0-1-09 on Level 1 West Corridor.",
       "photos": [],
       "cx": 805.0,
-      "cy": 334.0
+      "cy": 334.0,
+      "x": 745,
+      "y": 300,
+      "w": 120,
+      "h": 68
     },
     {
       "id": "l1-10",
@@ -330,7 +394,11 @@
       "notes": "Room E0-1-10 on Level 1 West Corridor.",
       "photos": [],
       "cx": 777.5,
-      "cy": 412.0
+      "cy": 412.0,
+      "x": 690,
+      "y": 368,
+      "w": 175,
+      "h": 88
     },
     {
       "id": "l1-13",
@@ -350,7 +418,11 @@
       "notes": "Room E0-1-13 directly north of Gate 3.",
       "photos": [],
       "cx": 805.0,
-      "cy": 490.0
+      "cy": 490.0,
+      "x": 745,
+      "y": 456,
+      "w": 120,
+      "h": 68
     },
     {
       "id": "l1-gate3",
@@ -370,7 +442,11 @@
       "notes": "Gate 3 walkway connecting the Central Courtyard directly to Lecture Theatre 1 & Lecture Theatre 2.",
       "photos": [],
       "cx": 777.5,
-      "cy": 555.0
+      "cy": 555.0,
+      "x": 690,
+      "y": 524,
+      "w": 175,
+      "h": 62
     },
     {
       "id": "l1-14",
@@ -390,7 +466,11 @@
       "notes": "Room E0-1-14 directly south of Gate 3.",
       "photos": [],
       "cx": 805.0,
-      "cy": 619.0
+      "cy": 619.0,
+      "x": 745,
+      "y": 586,
+      "w": 120,
+      "h": 66
     },
     {
       "id": "l1-15",
@@ -410,7 +490,11 @@
       "notes": "Room E0-1-15 on Level 1 West Corridor.",
       "photos": [],
       "cx": 777.5,
-      "cy": 698.0
+      "cy": 698.0,
+      "x": 690,
+      "y": 652,
+      "w": 175,
+      "h": 92
     },
     {
       "id": "l1-w-ahu2",
@@ -430,7 +514,11 @@
       "notes": "West Wing AHU (south).",
       "photos": [],
       "cx": 717.5,
-      "cy": 786.0
+      "cy": 786.0,
+      "x": 690,
+      "y": 744,
+      "w": 55,
+      "h": 84
     },
     {
       "id": "l1-16",
@@ -450,7 +538,11 @@
       "notes": "Room E0-1-16 near Gate 4 & SW Staircase.",
       "photos": [],
       "cx": 805.0,
-      "cy": 786.0
+      "cy": 786.0,
+      "x": 745,
+      "y": 744,
+      "w": 120,
+      "h": 84
     },
     {
       "id": "l1-e-ahu",
@@ -470,7 +562,11 @@
       "notes": "East Wing AHU above CIM Lab.",
       "photos": [],
       "cx": 1677.5,
-      "cy": 327.0
+      "cy": 327.0,
+      "x": 1645,
+      "y": 300,
+      "w": 65,
+      "h": 54
     },
     {
       "id": "l1-cim-lab",
@@ -490,7 +586,11 @@
       "notes": "Computer Integrated Manufacturing (CIM) Laboratory on Level 1 East Wing.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 441.0
+      "cy": 441.0,
+      "x": 1535,
+      "y": 354,
+      "w": 175,
+      "h": 174
     },
     {
       "id": "l1-gate8",
@@ -510,7 +610,11 @@
       "notes": "Gate 8 East entrance/exit passage between CIM Lab and Production Lab.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 559.0
+      "cy": 559.0,
+      "x": 1535,
+      "y": 528,
+      "w": 175,
+      "h": 62
     },
     {
       "id": "l1-prod-lab",
@@ -530,7 +634,11 @@
       "notes": "Production Laboratory on Level 1 East Wing, adjacent to Gate 7 & Main Elevator.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 709.0
+      "cy": 709.0,
+      "x": 1535,
+      "y": 590,
+      "w": 175,
+      "h": 238
     },
     {
       "id": "l1-sw-toilet",
@@ -550,7 +658,11 @@
       "notes": "Level 1 Southwest Male Toilet near Gate 4.",
       "photos": [],
       "cx": 757.5,
-      "cy": 891.0
+      "cy": 891.0,
+      "x": 710,
+      "y": 868,
+      "w": 95,
+      "h": 46
     },
     {
       "id": "l1-thermal-lab",
@@ -570,7 +682,11 @@
       "notes": "Thermal Science Laboratory on Level 1 South-West Wing.",
       "photos": [],
       "cx": 785.0,
-      "cy": 951.0
+      "cy": 951.0,
+      "x": 665,
+      "y": 914,
+      "w": 240,
+      "h": 74
     },
     {
       "id": "l1-ic-engine",
@@ -590,7 +706,11 @@
       "notes": "Internal Combustion (I.C.) Engine Room on Level 1 South Wing.",
       "photos": [],
       "cx": 977.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 905,
+      "y": 865,
+      "w": 145,
+      "h": 123
     },
     {
       "id": "l1-21",
@@ -610,7 +730,11 @@
       "notes": "Room E0-1-21 west of South Extension entrance.",
       "photos": [],
       "cx": 1100.0,
-      "cy": 912.5
+      "cy": 912.5,
+      "x": 1050,
+      "y": 865,
+      "w": 100,
+      "h": 95
     },
     {
       "id": "l1-22",
@@ -630,7 +754,11 @@
       "notes": "Room E0-1-22 east of South Extension entrance.",
       "photos": [],
       "cx": 1300.0,
-      "cy": 912.5
+      "cy": 912.5,
+      "x": 1250,
+      "y": 865,
+      "w": 100,
+      "h": 95
     },
     {
       "id": "l1-mat-testing",
@@ -650,7 +778,11 @@
       "notes": "Materials Testing Laboratory on Level 1 South-East Wing.",
       "photos": [],
       "cx": 1462.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 1350,
+      "y": 865,
+      "w": 225,
+      "h": 123
     },
     {
       "id": "l1-elevator",
@@ -670,7 +802,11 @@
       "notes": "Main Elevator Ground-Floor Lobby (OKU step-free access to Levels 2, 3 & 4). Adjacent to Gate 7. Do not use in case of fire.",
       "photos": [],
       "cx": 1675.0,
-      "cy": 895.0
+      "cy": 895.0,
+      "x": 1645,
+      "y": 868,
+      "w": 60,
+      "h": 54
     },
     {
       "id": "l1-refuse",
@@ -690,7 +826,11 @@
       "notes": "Refuse / Lift service room next to Main Elevator.",
       "photos": [],
       "cx": 1747.5,
-      "cy": 895.0
+      "cy": 895.0,
+      "x": 1705,
+      "y": 868,
+      "w": 85,
+      "h": 54
     },
     {
       "id": "l1-mat-store",
@@ -710,7 +850,11 @@
       "notes": "Materials Store on Level 1 SE corner, adjacent to Gate 7.",
       "photos": [],
       "cx": 1682.5,
-      "cy": 955.0
+      "cy": 955.0,
+      "x": 1575,
+      "y": 922,
+      "w": 215,
+      "h": 66
     },
     {
       "id": "l1-materials-lab",
@@ -730,7 +874,11 @@
       "notes": "Materials Laboratory on Level 1 South Extension (west side).",
       "photos": [],
       "cx": 1022.5,
-      "cy": 1071.0
+      "cy": 1071.0,
+      "x": 965,
+      "y": 988,
+      "w": 115,
+      "h": 166
     },
     {
       "id": "l1-chiller",
@@ -750,7 +898,11 @@
       "notes": "Chiller Plant Room (restricted mechanical facility — authorized personnel only; OSHA 1994).",
       "photos": [],
       "cx": 1057.5,
-      "cy": 1198.0
+      "cy": 1198.0,
+      "x": 965,
+      "y": 1154,
+      "w": 185,
+      "h": 88
     },
     {
       "id": "l1-s-toilet",
@@ -770,7 +922,11 @@
       "notes": "Level 1 South Extension Female Toilet next to Gate 6.",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1011.0
+      "cy": 1011.0,
+      "x": 1315,
+      "y": 988,
+      "w": 120,
+      "h": 46
     },
     {
       "id": "l1-fire-pump",
@@ -790,7 +946,11 @@
       "notes": "Fire Pump Room & Transformer 2 (restricted high-voltage / plant area — OSHA 1994).",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1118.0
+      "cy": 1118.0,
+      "x": 1315,
+      "y": 1084,
+      "w": 120,
+      "h": 68
     },
     {
       "id": "l1-switch-room",
@@ -810,7 +970,11 @@
       "notes": "Gen-Set Room, Transformer 1 & Main Switch Room (restricted high-voltage area — authorized personnel only).",
       "photos": [],
       "cx": 1342.5,
-      "cy": 1197.0
+      "cy": 1197.0,
+      "x": 1250,
+      "y": 1152,
+      "w": 185,
+      "h": 90
     },
     {
       "id": "l2-nw-offices",
@@ -830,7 +994,11 @@
       "notes": "Northwest wing offices on Level 2, adjacent to LAN Room & NW Staircase.",
       "photos": [],
       "cx": 685.0,
-      "cy": 157.5
+      "cy": 157.5,
+      "x": 570,
+      "y": 100,
+      "w": 230,
+      "h": 115
     },
     {
       "id": "l2-lan-nw",
@@ -850,7 +1018,11 @@
       "notes": "Level 2 NW LAN / network room.",
       "photos": [],
       "cx": 617.5,
-      "cy": 239.0
+      "cy": 239.0,
+      "x": 570,
+      "y": 215,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "l2-nw-toilet",
@@ -870,7 +1042,11 @@
       "notes": "Level 2 Northwest restroom next to NW emergency staircase.",
       "photos": [],
       "cx": 712.5,
-      "cy": 239.0
+      "cy": 239.0,
+      "x": 665,
+      "y": 215,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "l2-finance",
@@ -890,7 +1066,11 @@
       "notes": "Finance Department (FZ1) office suite on Level 2 North Wing.",
       "photos": [],
       "cx": 935.0,
-      "cy": 182.5
+      "cy": 182.5,
+      "x": 800,
+      "y": 100,
+      "w": 270,
+      "h": 165
     },
     {
       "id": "l2-north-bridge",
@@ -910,7 +1090,11 @@
       "notes": "Level 2 North central foyer & connecting bridge, flanked by twin emergency staircases.",
       "photos": [],
       "cx": 1212.5,
-      "cy": 160.0
+      "cy": 160.0,
+      "x": 1155,
+      "y": 55,
+      "w": 115,
+      "h": 210
     },
     {
       "id": "l2-leads",
@@ -930,7 +1114,11 @@
       "notes": "Lean Development and Sustainability Office (LeaDS) on Level 2 North-East Wing.",
       "photos": [],
       "cx": 1465.0,
-      "cy": 182.5
+      "cy": 182.5,
+      "x": 1355,
+      "y": 100,
+      "w": 220,
+      "h": 165
     },
     {
       "id": "l2-ne-offices",
@@ -950,7 +1138,11 @@
       "notes": "Level 2 Northeast academic staff office suite.",
       "photos": [],
       "cx": 1702.5,
-      "cy": 157.5
+      "cy": 157.5,
+      "x": 1575,
+      "y": 100,
+      "w": 255,
+      "h": 115
     },
     {
       "id": "l2-ne-toilet",
@@ -970,7 +1162,11 @@
       "notes": "Level 2 Northeast restroom adjacent to NE emergency staircase.",
       "photos": [],
       "cx": 1675.0,
-      "cy": 239.0
+      "cy": 239.0,
+      "x": 1625,
+      "y": 215,
+      "w": 100,
+      "h": 48
     },
     {
       "id": "l2-ne-offices-r",
@@ -990,7 +1186,11 @@
       "notes": "Level 2 Northeast staff offices.",
       "photos": [],
       "cx": 1777.5,
-      "cy": 239.0
+      "cy": 239.0,
+      "x": 1725,
+      "y": 215,
+      "w": 105,
+      "h": 48
     },
     {
       "id": "l2-w-ahu",
@@ -1010,7 +1210,11 @@
       "notes": "Air Handling Unit room on Level 2 West Wing.",
       "photos": [],
       "cx": 777.5,
-      "cy": 324.0
+      "cy": 324.0,
+      "x": 690,
+      "y": 300,
+      "w": 175,
+      "h": 48
     },
     {
       "id": "l2-metrology-lab",
@@ -1030,7 +1234,11 @@
       "notes": "Metrology Laboratory on Level 2 West Wing.",
       "photos": [],
       "cx": 777.5,
-      "cy": 403.0
+      "cy": 403.0,
+      "x": 690,
+      "y": 348,
+      "w": 175,
+      "h": 110
     },
     {
       "id": "l2-w-balcony",
@@ -1050,7 +1258,11 @@
       "notes": "Outer west balcony behind Seminar Room, Lecture Room & Meeting Room.",
       "photos": [],
       "cx": 711.0,
-      "cy": 553.0
+      "cy": 553.0,
+      "x": 690,
+      "y": 458,
+      "w": 42,
+      "h": 190
     },
     {
       "id": "l2-w-seminar",
@@ -1070,7 +1282,11 @@
       "notes": "Level 2 West Wing Seminar Room.",
       "photos": [],
       "cx": 798.5,
-      "cy": 489.0
+      "cy": 489.0,
+      "x": 732,
+      "y": 458,
+      "w": 133,
+      "h": 62
     },
     {
       "id": "l2-w-lecture",
@@ -1090,7 +1306,11 @@
       "notes": "Level 2 West Wing Lecture Room.",
       "photos": [],
       "cx": 798.5,
-      "cy": 551.0
+      "cy": 551.0,
+      "x": 732,
+      "y": 520,
+      "w": 133,
+      "h": 62
     },
     {
       "id": "l2-w-meeting",
@@ -1110,7 +1330,11 @@
       "notes": "Level 2 West Wing Meeting Room.",
       "photos": [],
       "cx": 798.5,
-      "cy": 615.0
+      "cy": 615.0,
+      "x": 732,
+      "y": 582,
+      "w": 133,
+      "h": 66
     },
     {
       "id": "l2-machine-vision",
@@ -1130,7 +1354,11 @@
       "notes": "Machine Vision Laboratory on Level 2 West Wing.",
       "photos": [],
       "cx": 777.5,
-      "cy": 694.0
+      "cy": 694.0,
+      "x": 690,
+      "y": 648,
+      "w": 175,
+      "h": 92
     },
     {
       "id": "l2-w-lec1",
@@ -1150,7 +1378,11 @@
       "notes": "Level 2 West Wing Lecturer Room (upper).",
       "photos": [],
       "cx": 777.5,
-      "cy": 762.0
+      "cy": 762.0,
+      "x": 690,
+      "y": 740,
+      "w": 175,
+      "h": 44
     },
     {
       "id": "l2-w-lec2",
@@ -1170,7 +1402,11 @@
       "notes": "Level 2 West Wing Lecturer Room (lower, next to SW Staircase).",
       "photos": [],
       "cx": 777.5,
-      "cy": 806.0
+      "cy": 806.0,
+      "x": 690,
+      "y": 784,
+      "w": 175,
+      "h": 44
     },
     {
       "id": "l2-metalography",
@@ -1190,7 +1426,11 @@
       "notes": "Metallography / Metalography Laboratory on Level 2 East Wing.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 391.0
+      "cy": 391.0,
+      "x": 1535,
+      "y": 300,
+      "w": 175,
+      "h": 182
     },
     {
       "id": "l2-dark-room",
@@ -1210,7 +1450,11 @@
       "notes": "Dark Room adjacent to Metalography Lab on Level 2 East Wing.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 513.0
+      "cy": 513.0,
+      "x": 1535,
+      "y": 482,
+      "w": 175,
+      "h": 62
     },
     {
       "id": "l2-e-lec1",
@@ -1230,7 +1474,11 @@
       "notes": "Level 2 Mid-East Lecturer Room.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 581.0
+      "cy": 581.0,
+      "x": 1535,
+      "y": 544,
+      "w": 175,
+      "h": 74
     },
     {
       "id": "l2-electromech",
@@ -1250,7 +1498,11 @@
       "notes": "Electromechanical System Laboratory on Level 2 East Wing.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 676.0
+      "cy": 676.0,
+      "x": 1535,
+      "y": 618,
+      "w": 175,
+      "h": 116
     },
     {
       "id": "l2-e-lec2",
@@ -1270,7 +1522,11 @@
       "notes": "Level 2 South-East Wing Lecturer Room above SE Staircase.",
       "photos": [],
       "cx": 1622.5,
-      "cy": 781.0
+      "cy": 781.0,
+      "x": 1535,
+      "y": 734,
+      "w": 175,
+      "h": 94
     },
     {
       "id": "l2-sw-toilet",
@@ -1290,7 +1546,11 @@
       "notes": "Level 2 Southwest restroom.",
       "photos": [],
       "cx": 712.5,
-      "cy": 892.0
+      "cy": 892.0,
+      "x": 665,
+      "y": 868,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "l2-dept-mae",
@@ -1310,7 +1570,11 @@
       "notes": "Department of Mechanical and Aerospace Engineering (MAE) administrative office on Level 2 SW corner.",
       "photos": [],
       "cx": 682.5,
-      "cy": 952.0
+      "cy": 952.0,
+      "x": 570,
+      "y": 916,
+      "w": 225,
+      "h": 72
     },
     {
       "id": "l2-sw-ahu",
@@ -1330,7 +1594,11 @@
       "notes": "Air Handling Unit beside Industrial Lab.",
       "photos": [],
       "cx": 817.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 795,
+      "y": 865,
+      "w": 45,
+      "h": 123
     },
     {
       "id": "l2-industrial-lab",
@@ -1350,7 +1618,11 @@
       "notes": "Industrial Laboratory on Level 2 South Wing.",
       "photos": [],
       "cx": 907.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 840,
+      "y": 865,
+      "w": 135,
+      "h": 123
     },
     {
       "id": "l2-s-lec-left",
@@ -1370,7 +1642,11 @@
       "notes": "Level 2 South corridor Lecturer Room (west of South Extension passage).",
       "photos": [],
       "cx": 1120.0,
-      "cy": 912.5
+      "cy": 912.5,
+      "x": 1075,
+      "y": 865,
+      "w": 90,
+      "h": 95
     },
     {
       "id": "l2-s-lec-right",
@@ -1390,7 +1666,11 @@
       "notes": "Level 2 South corridor Lecturer Room (east of South Extension passage).",
       "photos": [],
       "cx": 1280.0,
-      "cy": 912.5
+      "cy": 912.5,
+      "x": 1235,
+      "y": 865,
+      "w": 90,
+      "h": 95
     },
     {
       "id": "l2-pg-sister",
@@ -1410,7 +1690,11 @@
       "notes": "Postgraduate Common Room (Sister) on Level 2 South Wing.",
       "photos": [],
       "cx": 1440.0,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 1325,
+      "y": 865,
+      "w": 230,
+      "h": 123
     },
     {
       "id": "l2-se-ahu",
@@ -1430,7 +1714,11 @@
       "notes": "Air Handling Unit beside Postgraduate Common Room (Sister).",
       "photos": [],
       "cx": 1577.5,
-      "cy": 901.0
+      "cy": 901.0,
+      "x": 1555,
+      "y": 865,
+      "w": 45,
+      "h": 72
     },
     {
       "id": "l2-se-store",
@@ -1450,7 +1738,11 @@
       "notes": "Store room on Level 2 SE wing.",
       "photos": [],
       "cx": 1577.5,
-      "cy": 962.5
+      "cy": 962.5,
+      "x": 1555,
+      "y": 937,
+      "w": 45,
+      "h": 51
     },
     {
       "id": "l2-elevator",
@@ -1470,7 +1762,11 @@
       "notes": "Main Elevator (OKU step-free access connecting Levels 1, 2, 3 & 4). Do not use in case of fire.",
       "photos": [],
       "cx": 1680.0,
-      "cy": 895.0
+      "cy": 895.0,
+      "x": 1650,
+      "y": 868,
+      "w": 60,
+      "h": 54
     },
     {
       "id": "l2-dept-mme",
@@ -1490,7 +1786,11 @@
       "notes": "Department of Manufacturing & Material Engineering (MME) administrative office on Level 2 SE corner, beside the Main Elevator.",
       "photos": [],
       "cx": 1715.0,
-      "cy": 955.0
+      "cy": 955.0,
+      "x": 1600,
+      "y": 922,
+      "w": 230,
+      "h": 66
     },
     {
       "id": "l2-female-musolla",
@@ -1510,7 +1810,11 @@
       "notes": "Female Musolla (Surau Perempuan) on Level 2 South Extension Wing.",
       "photos": [],
       "cx": 1025.0,
-      "cy": 997.5
+      "cy": 997.5,
+      "x": 975,
+      "y": 865,
+      "w": 100,
+      "h": 265
     },
     {
       "id": "l2-male-musolla",
@@ -1530,7 +1834,11 @@
       "notes": "Male Musolla (Surau Lelaki) at the south-west end of Level 2 South Extension Wing.",
       "photos": [],
       "cx": 1067.5,
-      "cy": 1186.0
+      "cy": 1186.0,
+      "x": 975,
+      "y": 1130,
+      "w": 185,
+      "h": 112
     },
     {
       "id": "l2-female-toilet",
@@ -1550,7 +1858,11 @@
       "notes": "Female Toilet below Postgraduate Common Room (Sister), near South Staircase.",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1011.0
+      "cy": 1011.0,
+      "x": 1315,
+      "y": 988,
+      "w": 120,
+      "h": 46
     },
     {
       "id": "l2-s-lecture",
@@ -1570,7 +1882,11 @@
       "notes": "Level 2 South Extension Lecture Room below South Staircase.",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1106.0
+      "cy": 1106.0,
+      "x": 1315,
+      "y": 1084,
+      "w": 120,
+      "h": 44
     },
     {
       "id": "l2-s-ahu",
@@ -1590,7 +1906,11 @@
       "notes": "South Extension Air Handling Unit.",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1145.0
+      "cy": 1145.0,
+      "x": 1315,
+      "y": 1128,
+      "w": 120,
+      "h": 34
     },
     {
       "id": "l2-pg-brother",
@@ -1610,7 +1930,11 @@
       "notes": "Postgraduate Common Room (Brother) at the south-east end of Level 2 South Extension Wing.",
       "photos": [],
       "cx": 1335.0,
-      "cy": 1202.0
+      "cy": 1202.0,
+      "x": 1235,
+      "y": 1162,
+      "w": 200,
+      "h": 80
     },
     {
       "id": "nw-offices",
@@ -1630,7 +1954,11 @@
       "photos": [],
       "cx": 685.0,
       "cy": 157.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 570,
+      "y": 100,
+      "w": 230,
+      "h": 115
     },
     {
       "id": "nw-office-left",
@@ -1650,7 +1978,11 @@
       "photos": [],
       "cx": 617.5,
       "cy": 240.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 570,
+      "y": 215,
+      "w": 95,
+      "h": 50
     },
     {
       "id": "nw-toilet",
@@ -1675,7 +2007,11 @@
       ],
       "cx": 712.5,
       "cy": 239.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 665,
+      "y": 215,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "north-back-1",
@@ -1695,7 +2031,11 @@
       "photos": [],
       "cx": 942.5,
       "cy": 120.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 800,
+      "y": 100,
+      "w": 285,
+      "h": 40
     },
     {
       "id": "power-elec-lab",
@@ -1724,7 +2064,11 @@
       ],
       "cx": 877.5,
       "cy": 202.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 800,
+      "y": 140,
+      "w": 155,
+      "h": 125
     },
     {
       "id": "instrumentation-lab",
@@ -1749,7 +2093,11 @@
       ],
       "cx": 1020.0,
       "cy": 202.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 955,
+      "y": 140,
+      "w": 130,
+      "h": 125
     },
     {
       "id": "biomechatronics-lab",
@@ -1774,7 +2122,11 @@
       ],
       "cx": 1130.0,
       "cy": 182.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1085,
+      "y": 100,
+      "w": 90,
+      "h": 165
     },
     {
       "id": "balcony",
@@ -1799,7 +2151,11 @@
       ],
       "cx": 1220.0,
       "cy": 160.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1175,
+      "y": 55,
+      "w": 90,
+      "h": 210
     },
     {
       "id": "north-lecture",
@@ -1824,7 +2180,11 @@
       ],
       "cx": 1312.5,
       "cy": 182.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1265,
+      "y": 100,
+      "w": 95,
+      "h": 165
     },
     {
       "id": "mechatronic-lab",
@@ -1853,7 +2213,11 @@
       ],
       "cx": 1467.5,
       "cy": 182.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1360,
+      "y": 100,
+      "w": 215,
+      "h": 165
     },
     {
       "id": "lec-3-006",
@@ -1882,7 +2246,11 @@
       ],
       "cx": 1617.5,
       "cy": 129.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1575,
+      "y": 100,
+      "w": 85,
+      "h": 58
     },
     {
       "id": "lec-3-007",
@@ -1907,7 +2275,11 @@
       ],
       "cx": 1702.5,
       "cy": 129.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1660,
+      "y": 100,
+      "w": 85,
+      "h": 58
     },
     {
       "id": "lec-3-010",
@@ -1932,7 +2304,11 @@
       ],
       "cx": 1787.5,
       "cy": 129.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1745,
+      "y": 100,
+      "w": 85,
+      "h": 58
     },
     {
       "id": "lec-3-014",
@@ -1957,7 +2333,11 @@
       ],
       "cx": 1617.5,
       "cy": 186.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1575,
+      "y": 158,
+      "w": 85,
+      "h": 57
     },
     {
       "id": "lec-3-016",
@@ -1982,7 +2362,11 @@
       ],
       "cx": 1702.5,
       "cy": 186.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1660,
+      "y": 158,
+      "w": 85,
+      "h": 57
     },
     {
       "id": "lec-3-017",
@@ -2007,7 +2391,11 @@
       ],
       "cx": 1787.5,
       "cy": 186.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1745,
+      "y": 158,
+      "w": 85,
+      "h": 57
     },
     {
       "id": "ne-toilet",
@@ -2032,7 +2420,11 @@
       ],
       "cx": 1675.0,
       "cy": 239.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1625,
+      "y": 215,
+      "w": 100,
+      "h": 48
     },
     {
       "id": "lec-3-011",
@@ -2061,7 +2453,11 @@
       ],
       "cx": 1777.5,
       "cy": 240.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1725,
+      "y": 215,
+      "w": 105,
+      "h": 50
     },
     {
       "id": "west-util-top",
@@ -2081,7 +2477,11 @@
       "photos": [],
       "cx": 722.5,
       "cy": 340.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 690,
+      "y": 300,
+      "w": 65,
+      "h": 80
     },
     {
       "id": "west-lecture-top",
@@ -2106,7 +2506,11 @@
       ],
       "cx": 810.0,
       "cy": 340.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 755,
+      "y": 300,
+      "w": 110,
+      "h": 80
     },
     {
       "id": "environmental-lab",
@@ -2131,7 +2535,11 @@
       ],
       "cx": 777.5,
       "cy": 424.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 690,
+      "y": 380,
+      "w": 175,
+      "h": 88
     },
     {
       "id": "west-lecture-2",
@@ -2156,7 +2564,11 @@
       ],
       "cx": 795.0,
       "cy": 504.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 725,
+      "y": 468,
+      "w": 140,
+      "h": 72
     },
     {
       "id": "west-lroom",
@@ -2176,7 +2588,11 @@
       "photos": [],
       "cx": 767.5,
       "cy": 566.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 725,
+      "y": 540,
+      "w": 85,
+      "h": 52
     },
     {
       "id": "west-lecture-3",
@@ -2201,7 +2617,11 @@
       ],
       "cx": 795.0,
       "cy": 626.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 725,
+      "y": 592,
+      "w": 140,
+      "h": 68
     },
     {
       "id": "analog-lab",
@@ -2226,7 +2646,11 @@
       ],
       "cx": 777.5,
       "cy": 701.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 690,
+      "y": 660,
+      "w": 175,
+      "h": 82
     },
     {
       "id": "west-store",
@@ -2246,7 +2670,11 @@
       "photos": [],
       "cx": 726.0,
       "cy": 785.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 690,
+      "y": 742,
+      "w": 72,
+      "h": 86
     },
     {
       "id": "lecture-room-4",
@@ -2271,7 +2699,11 @@
       ],
       "cx": 813.5,
       "cy": 785.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 762,
+      "y": 742,
+      "w": 103,
+      "h": 86
     },
     {
       "id": "east-lecture-top",
@@ -2296,7 +2728,11 @@
       ],
       "cx": 1587.5,
       "cy": 341.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1535,
+      "y": 300,
+      "w": 105,
+      "h": 82
     },
     {
       "id": "east-ahu",
@@ -2316,7 +2752,11 @@
       "photos": [],
       "cx": 1675.0,
       "cy": 341.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1640,
+      "y": 300,
+      "w": 70,
+      "h": 82
     },
     {
       "id": "digital-sys-lab",
@@ -2341,7 +2781,11 @@
       ],
       "cx": 1622.5,
       "cy": 423.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1535,
+      "y": 382,
+      "w": 175,
+      "h": 82
     },
     {
       "id": "ind-auto-lab",
@@ -2366,7 +2810,11 @@
       ],
       "cx": 1622.5,
       "cy": 504.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1535,
+      "y": 464,
+      "w": 175,
+      "h": 80
     },
     {
       "id": "east-mid-room",
@@ -2386,7 +2834,11 @@
       "photos": [],
       "cx": 1657.5,
       "cy": 571.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1605,
+      "y": 544,
+      "w": 105,
+      "h": 54
     },
     {
       "id": "control-sys-lab2",
@@ -2411,7 +2863,11 @@
       ],
       "cx": 1622.5,
       "cy": 670.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1535,
+      "y": 598,
+      "w": 175,
+      "h": 144
     },
     {
       "id": "east-lecture-bot",
@@ -2436,7 +2892,11 @@
       ],
       "cx": 1586.0,
       "cy": 785.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1535,
+      "y": 742,
+      "w": 102,
+      "h": 86
     },
     {
       "id": "east-store",
@@ -2456,7 +2916,11 @@
       "photos": [],
       "cx": 1673.5,
       "cy": 785.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1637,
+      "y": 742,
+      "w": 73,
+      "h": 86
     },
     {
       "id": "exam-hall-4",
@@ -2481,7 +2945,11 @@
       ],
       "cx": 898.0,
       "cy": 565.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 865,
+      "y": 512,
+      "w": 66,
+      "h": 106
     },
     {
       "id": "exam-hall-3",
@@ -2506,7 +2974,11 @@
       ],
       "cx": 1502.0,
       "cy": 565.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1469,
+      "y": 512,
+      "w": 66,
+      "h": 106
     },
     {
       "id": "sw-offices-left",
@@ -2531,7 +3003,11 @@
       ],
       "cx": 617.5,
       "cy": 892.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 570,
+      "y": 868,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "sw-toilet",
@@ -2560,7 +3036,11 @@
       ],
       "cx": 712.5,
       "cy": 892.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 665,
+      "y": 868,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "sw-offices",
@@ -2585,7 +3065,11 @@
       ],
       "cx": 685.0,
       "cy": 952.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 570,
+      "y": 916,
+      "w": 230,
+      "h": 72
     },
     {
       "id": "basic-circuits-lab",
@@ -2610,7 +3094,11 @@
       ],
       "cx": 917.5,
       "cy": 926.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 800,
+      "y": 865,
+      "w": 235,
+      "h": 123
     },
     {
       "id": "south-lecture-left",
@@ -2635,7 +3123,11 @@
       ],
       "cx": 1092.5,
       "cy": 912.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1035,
+      "y": 865,
+      "w": 115,
+      "h": 95
     },
     {
       "id": "south-seminar-right",
@@ -2660,7 +3152,11 @@
       ],
       "cx": 1307.5,
       "cy": 912.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1250,
+      "y": 865,
+      "w": 115,
+      "h": 95
     },
     {
       "id": "software-eng-lab",
@@ -2689,7 +3185,11 @@
       ],
       "cx": 1482.5,
       "cy": 926.5,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1365,
+      "y": 865,
+      "w": 235,
+      "h": 123
     },
     {
       "id": "se-elevator",
@@ -2714,7 +3214,11 @@
       ],
       "cx": 1680.0,
       "cy": 895.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1650,
+      "y": 868,
+      "w": 60,
+      "h": 54
     },
     {
       "id": "lec-3-203",
@@ -2739,7 +3243,11 @@
       ],
       "cx": 1770.0,
       "cy": 895.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1710,
+      "y": 868,
+      "w": 120,
+      "h": 54
     },
     {
       "id": "lec-3-204",
@@ -2764,7 +3272,11 @@
       ],
       "cx": 1639.0,
       "cy": 955.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1600,
+      "y": 922,
+      "w": 78,
+      "h": 66
     },
     {
       "id": "lec-3-207",
@@ -2789,7 +3301,11 @@
       ],
       "cx": 1720.0,
       "cy": 955.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1678,
+      "y": 922,
+      "w": 84,
+      "h": 66
     },
     {
       "id": "lec-3-206-208",
@@ -2822,7 +3338,11 @@
       ],
       "cx": 1796.0,
       "cy": 955.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1762,
+      "y": 922,
+      "w": 68,
+      "h": 66
     },
     {
       "id": "multimedia-lab",
@@ -2847,7 +3367,11 @@
       ],
       "cx": 1025.0,
       "cy": 1043.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 965,
+      "y": 988,
+      "w": 120,
+      "h": 110
     },
     {
       "id": "lan-room",
@@ -2876,7 +3400,11 @@
       ],
       "cx": 1025.0,
       "cy": 1126.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 965,
+      "y": 1098,
+      "w": 120,
+      "h": 56
     },
     {
       "id": "south-toilet",
@@ -2901,7 +3429,11 @@
       ],
       "cx": 1375.0,
       "cy": 1011.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1315,
+      "y": 988,
+      "w": 120,
+      "h": 46
     },
     {
       "id": "south-east-util",
@@ -2921,7 +3453,11 @@
       "photos": [],
       "cx": 1375.0,
       "cy": 1101.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1315,
+      "y": 1084,
+      "w": 120,
+      "h": 34
     },
     {
       "id": "south-ahu",
@@ -2941,7 +3477,11 @@
       "photos": [],
       "cx": 1375.0,
       "cy": 1136.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 1315,
+      "y": 1118,
+      "w": 120,
+      "h": 36
     },
     {
       "id": "gpcl",
@@ -2966,7 +3506,11 @@
       ],
       "cx": 1200.0,
       "cy": 1198.0,
-      "floorLabel": "Level 3"
+      "floorLabel": "Level 3",
+      "x": 965,
+      "y": 1154,
+      "w": 470,
+      "h": 88
     },
     {
       "id": "l4-nw-lan",
@@ -2986,7 +3530,11 @@
       "notes": "Level 4 NW LAN room above Exam Hall 4.",
       "photos": [],
       "cx": 759.0,
-      "cy": 166.0
+      "cy": 166.0,
+      "x": 725,
+      "y": 145,
+      "w": 68,
+      "h": 42
     },
     {
       "id": "l4-nw-toilet",
@@ -3006,7 +3554,11 @@
       "notes": "Level 4 NW Toilet above Exam Hall 4.",
       "photos": [],
       "cx": 772.5,
-      "cy": 211.0
+      "cy": 211.0,
+      "x": 725,
+      "y": 187,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "l4-exam-hall-4",
@@ -3026,7 +3578,11 @@
       "notes": "Examination Hall 4 on Level 4 West Wing (direct access via Exam Hall 4 Stairs from Level 3 West Corridor).",
       "photos": [],
       "cx": 787.5,
-      "cy": 395.0
+      "cy": 395.0,
+      "x": 690,
+      "y": 275,
+      "w": 195,
+      "h": 240
     },
     {
       "id": "l4-eh4-lobby",
@@ -3046,7 +3602,11 @@
       "notes": "Stair lobby connecting Level 3 Exam Hall 4 Entrance up to Exam Hall 4 & CAD Lab.",
       "photos": [],
       "cx": 750.0,
-      "cy": 547.5
+      "cy": 547.5,
+      "x": 690,
+      "y": 515,
+      "w": 120,
+      "h": 65
     },
     {
       "id": "l4-cad-lab",
@@ -3066,7 +3626,11 @@
       "notes": "Computer Aided Design (CAD) Laboratory on Level 4 West Wing (accessible from SW staircase or Exam Hall 4 stairs).",
       "photos": [],
       "cx": 787.5,
-      "cy": 704.0
+      "cy": 704.0,
+      "x": 690,
+      "y": 580,
+      "w": 195,
+      "h": 248
     },
     {
       "id": "l4-sw-toilet",
@@ -3086,7 +3650,11 @@
       "notes": "Level 4 Southwest restroom.",
       "photos": [],
       "cx": 762.5,
-      "cy": 892.0
+      "cy": 892.0,
+      "x": 725,
+      "y": 868,
+      "w": 75,
+      "h": 48
     },
     {
       "id": "l4-ne-lan",
@@ -3106,7 +3674,11 @@
       "notes": "Level 4 NE LAN room above Exam Hall 3.",
       "photos": [],
       "cx": 1641.0,
-      "cy": 166.0
+      "cy": 166.0,
+      "x": 1607,
+      "y": 145,
+      "w": 68,
+      "h": 42
     },
     {
       "id": "l4-ne-toilet",
@@ -3126,7 +3698,11 @@
       "notes": "Level 4 NE Toilet above Exam Hall 3.",
       "photos": [],
       "cx": 1627.5,
-      "cy": 211.0
+      "cy": 211.0,
+      "x": 1580,
+      "y": 187,
+      "w": 95,
+      "h": 48
     },
     {
       "id": "l4-exam-hall-3",
@@ -3146,7 +3722,11 @@
       "notes": "Examination Hall 3 on Level 4 East Wing (direct access via Exam Hall 3 Stairs from Level 3 East Corridor).",
       "photos": [],
       "cx": 1612.5,
-      "cy": 395.0
+      "cy": 395.0,
+      "x": 1515,
+      "y": 275,
+      "w": 195,
+      "h": 240
     },
     {
       "id": "l4-eh3-lobby",
@@ -3166,7 +3746,11 @@
       "notes": "Stair lobby connecting Level 3 Exam Hall 3 Entrance up to Exam Hall 3 & Conference Room C.",
       "photos": [],
       "cx": 1650.0,
-      "cy": 547.5
+      "cy": 547.5,
+      "x": 1590,
+      "y": 515,
+      "w": 120,
+      "h": 65
     },
     {
       "id": "l4-conf-room-c",
@@ -3186,7 +3770,11 @@
       "notes": "Conference Room C on Level 4 East Wing (directly accessible via Main Elevator / SE Staircase).",
       "photos": [],
       "cx": 1612.5,
-      "cy": 704.0
+      "cy": 704.0,
+      "x": 1515,
+      "y": 580,
+      "w": 195,
+      "h": 248
     },
     {
       "id": "l4-elevator",
@@ -3206,7 +3794,11 @@
       "notes": "Main Elevator (OKU step-free access to Level 4 Conference Room C & Lecturer Offices). Do not use in case of fire.",
       "photos": [],
       "cx": 1665.0,
-      "cy": 895.0
+      "cy": 895.0,
+      "x": 1635,
+      "y": 868,
+      "w": 60,
+      "h": 54
     },
     {
       "id": "l4-lec-sw",
@@ -3226,7 +3818,11 @@
       "notes": "Level 4 South-West Lecturer Office suite.",
       "photos": [],
       "cx": 937.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 800,
+      "y": 865,
+      "w": 275,
+      "h": 123
     },
     {
       "id": "l4-office-center",
@@ -3246,7 +3842,11 @@
       "notes": "Central Office on Level 4 South Wing corridor.",
       "photos": [],
       "cx": 1200.0,
-      "cy": 894.0
+      "cy": 894.0,
+      "x": 1075,
+      "y": 865,
+      "w": 250,
+      "h": 58
     },
     {
       "id": "l4-balcony",
@@ -3266,7 +3866,11 @@
       "notes": "Level 4 South central balcony overlooking the South Courtyard.",
       "photos": [],
       "cx": 1200.0,
-      "cy": 976.0
+      "cy": 976.0,
+      "x": 1150,
+      "y": 955,
+      "w": 100,
+      "h": 42
     },
     {
       "id": "l4-lec-se",
@@ -3286,7 +3890,11 @@
       "notes": "Level 4 South-East Lecturer Office suite, adjacent to Main Elevator & Rooftop Stair.",
       "photos": [],
       "cx": 1472.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "x": 1325,
+      "y": 865,
+      "w": 295,
+      "h": 123
     },
     {
       "id": "l4-south-annex",
@@ -3306,7 +3914,11 @@
       "notes": "Upper-level service gallery above GPCL roof (not a general student corridor).",
       "photos": [],
       "cx": 1185.0,
-      "cy": 1186.0
+      "cy": 1186.0,
+      "x": 1030,
+      "y": 1140,
+      "w": 310,
+      "h": 92
     }
   ]
 }
