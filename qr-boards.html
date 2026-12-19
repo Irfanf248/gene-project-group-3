@@ -203,7 +203,7 @@
 <body>
 <div class="toolbar">
   <div>
-    <h1>Block E0 Level 3 — Printable A4 "You Are Here" QR Boards</h1>
+    <h1>Block E0 (Levels 1–4) — Printable A4 "You Are Here" QR Boards</h1>
     <p>6 location-aware QR stickers (GENE 4301 USR Group 3) · Scanning auto-sets the user's starting point on Level 3</p>
   </div>
   <div class="url-row">
@@ -219,46 +219,46 @@
 <script>
   const BOARDS = [
     {
-      node: 'se-corner',
+      node: 'l1:n-gate1',
+      extra: '',
+      badge: 'L1 · GATE 1',
+      title: 'Level 1 Main Foyer & Reception (Gate 1)',
+      sub: 'Main Ground Entrance · Direct access to INHART, Robotics Lab, LT1/LT2 & Stairs to L2–L4',
+    },
+    {
+      node: 'l1:se-corner',
       extra: '&oku=1',
-      badge: 'LIFT / SE',
-      title: 'Main Elevator Lobby (SE Corner)',
-      sub: 'Adjacent to Lecturer Suite 3-203 & Software Engineering Lab · Auto-enables ♿ OKU Lift Mode',
+      badge: 'L1 · LIFT / GATE 7',
+      title: 'Level 1 Main Elevator Lobby (Gate 7)',
+      sub: 'Ground-Floor Step-Free Lift Access to Levels 2, 3 & 4 · Auto-enables ♿ OKU Lift Mode',
     },
     {
-      node: 'nw-corner',
-      extra: '',
-      badge: 'NW STAIR',
-      title: 'Northwest Staircase & Toilet Lobby',
-      sub: 'Adjacent to Power Electronic Lab (ISEL), NW Offices & TAU SR 12',
+      node: 'l2:se-corner',
+      extra: '&oku=1',
+      badge: 'L2 · LIFT / SURAU',
+      title: 'Level 2 Elevator & Dept. MME Lobby',
+      sub: 'Direct access to Male & Female Musolla (Surau), MAE/MME Departments & Finance (FZ1)',
     },
     {
-      node: 'ne-corner',
-      extra: '',
-      badge: 'NE STAIR',
-      title: 'Northeast Staircase & Lecturer Suite',
-      sub: 'Adjacent to Lecturer Offices 3-006 to 3-017 & Mechatronics Lab',
+      node: 'l3:se-corner',
+      extra: '&oku=1',
+      badge: 'L3 · LIFT / SE',
+      title: 'Level 3 Main Elevator Lobby (SE Corner)',
+      sub: 'Adjacent to Lecturer Suite 3-203, Software Lab & GPCL · Auto-enables ♿ OKU Lift Mode',
     },
     {
-      node: 'sw-corner',
+      node: 'l3:ne-corner',
       extra: '',
-      badge: 'SW STAIR',
-      title: 'Southwest Staircase & Directory Board',
-      sub: 'Adjacent to Basic Circuits Lab (3-186), Lecture Room 4 & SW Restroom',
+      badge: 'L3 · NE STAIR',
+      title: 'Level 3 NE Staircase & Lecturer Suite',
+      sub: 'Adjacent to Lecturer Offices 3-006 to 3-017, Mechatronics Lab & Digital System Lab',
     },
     {
-      node: 'sext-e-mid',
-      extra: '',
-      badge: 'SOUTH',
-      title: 'South Extension Staircase (GPCL Wing)',
-      sub: 'Adjacent to General Purpose Computer Lab (3-192) & Multimedia Lab (3-189)',
-    },
-    {
-      node: 'e-eh3',
-      extra: '',
-      badge: 'EXAM HALL',
-      title: 'East Corridor · Exam Hall 3 Entrance',
-      sub: 'Adjacent to Digital System Lab, Industrial Automation & Control System Lab 2',
+      node: 'l4:se-corner',
+      extra: '&oku=1',
+      badge: 'L4 · LIFT / EXAM',
+      title: 'Level 4 Lift Lobby (Conference Room C & Exam Halls)',
+      sub: 'Access to Conference Room C, CAD Lab, Exam Hall 3 & Exam Hall 4',
     },
   ];
 
@@ -292,7 +292,7 @@
         <div class="poster-top">
           <div>
             <div class="poster-kicker">IIUM Kulliyyah of Engineering · Block TAU (E0)</div>
-            <div class="poster-title">Smart Level 3 Navigator</div>
+            <div class="poster-title">Block E0 Smart Navigator</div>
           </div>
           <div class="poster-badge">E0</div>
         </div>
