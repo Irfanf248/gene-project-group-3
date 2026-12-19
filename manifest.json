@@ -1,0 +1,9 @@
+{
+  "name": "IIUM Block TAU (E0) \u2014 Level 3 Navigator",
+  "short_name": "E0 Level 3",
+  "description": "Interactive floorplan, lecturer directory, and front-door photo guide for IIUM Kulliyyah of Engineering Block E0 Level 3.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0C3B47",
+  "theme_color": "#0C3B47"
+}

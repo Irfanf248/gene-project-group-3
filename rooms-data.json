@@ -1,0 +1,1312 @@
+{
+  "building": "Block TAU (E0), Kulliyyah of Engineering, IIUM Gombak",
+  "level": "Level 3",
+  "coordinates": {
+    "lat": 3.25265,
+    "lon": 101.73258
+  },
+  "pdpaNotice": "Contains only official IIUM room numbers, departments, and public corridor photos.",
+  "rooms": [
+    {
+      "id": "nw-offices",
+      "name": "LECTURER OFFICES (NW WING)",
+      "code": "Academic Staff",
+      "type": "office",
+      "wing": "NW Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Northwest corner academic staff office suite (interior not filmed in walkthrough).",
+      "photos": [],
+      "cx": 685.0,
+      "cy": 157.5
+    },
+    {
+      "id": "nw-office-left",
+      "name": "OFFICES",
+      "code": "NW",
+      "type": "office",
+      "wing": "NW Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Northwest wing staff offices.",
+      "photos": [],
+      "cx": 617.5,
+      "cy": 240.0
+    },
+    {
+      "id": "nw-toilet",
+      "name": "TOILET",
+      "code": "NW",
+      "type": "toilet",
+      "wing": "NW Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Northwest wing restroom, adjacent to NW emergency staircase.",
+      "photos": [
+        {
+          "src": "photos/nw_toilet.jpg",
+          "caption": "NW Wing Restroom Entrance"
+        }
+      ],
+      "cx": 712.5,
+      "cy": 239.0
+    },
+    {
+      "id": "north-back-1",
+      "name": "LAB PREP / RESEARCH ROOMS",
+      "code": "",
+      "type": "utility",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Rear support rooms behind Power Electronic Lab & Instrumentation Lab.",
+      "photos": [],
+      "cx": 942.5,
+      "cy": 120.0
+    },
+    {
+      "id": "power-elec-lab",
+      "name": "POWER ELECTRONIC LAB",
+      "code": "ISEL · 3-157",
+      "type": "lab",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Power Electronic Lab / Innovative Sustainable Energy Lab (ISEL) with green IIUM banner and red door.",
+      "photos": [
+        {
+          "src": "photos/power_elec_isel.jpg",
+          "caption": "Innovative Sustainable Energy Lab (ISEL) Signage & Door"
+        },
+        {
+          "src": "photos/power_elec_3_157.jpg",
+          "caption": "Lab Double Doors (3-157)"
+        }
+      ],
+      "cx": 877.5,
+      "cy": 202.5
+    },
+    {
+      "id": "instrumentation-lab",
+      "name": "INSTRUMENTATION LAB",
+      "code": "3-155 / 3-068",
+      "type": "lab",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Instrumentation Laboratory (Block TAU Directory: 3-155 / 3-068).",
+      "photos": [
+        {
+          "src": "photos/instrumentation_lab.jpg",
+          "caption": "Instrumentation Lab Front Door"
+        }
+      ],
+      "cx": 1020.0,
+      "cy": 202.5
+    },
+    {
+      "id": "biomechatronics-lab",
+      "name": "BIOMECHATRONICS RESEARCH LAB",
+      "code": "3-069 / 3-067",
+      "type": "lab",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Biomechatronics Research Laboratory (3-069) & Networking Research Lab (3-067).",
+      "photos": [
+        {
+          "src": "photos/biomechatronics_3_069.jpg",
+          "caption": "3-069 Biomechatronics Research Laboratory Front Door"
+        }
+      ],
+      "cx": 1130.0,
+      "cy": 182.5
+    },
+    {
+      "id": "balcony",
+      "name": "BALCONY",
+      "code": "North",
+      "type": "balcony",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Open-air north central balcony overlooking adjacent engineering blocks.",
+      "photos": [
+        {
+          "src": "photos/north_balcony.jpg",
+          "caption": "North Balcony View"
+        }
+      ],
+      "cx": 1220.0,
+      "cy": 160.0
+    },
+    {
+      "id": "north-lecture",
+      "name": "LECTURE ROOM",
+      "code": "3-001",
+      "type": "lecture",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "North wing room (3-001) immediately east of the Balcony.",
+      "photos": [
+        {
+          "src": "photos/north_lecture_3_001.jpg",
+          "caption": "Room 3-001 Front Door"
+        }
+      ],
+      "cx": 1312.5,
+      "cy": 182.5
+    },
+    {
+      "id": "mechatronic-lab",
+      "name": "MECHATRONIC SYSTEM DESIGN LAB",
+      "code": "3-235 / 3-002",
+      "type": "lab",
+      "wing": "North Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Mechatronics Systems Design Laboratory (Block TAU Directory: 3-235 / 3-002).",
+      "photos": [
+        {
+          "src": "photos/mechatronic_lab_3_002.jpg",
+          "caption": "3-002 Mechatronics Systems Design Lab Door"
+        },
+        {
+          "src": "photos/mechatronic_lab_3_235.jpg",
+          "caption": "3-235 Secondary Entrance Door"
+        }
+      ],
+      "cx": 1467.5,
+      "cy": 182.5
+    },
+    {
+      "id": "lec-3-006",
+      "name": "Ts. Dr. Nur Azam",
+      "code": "3-006",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Assistant Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "deptKey": "mae",
+      "consultation": "Refer to door timetable / by appointment via IIUM email",
+      "directoryQuery": "Nur Azam Abdullah IIUM",
+      "notes": "Ts. Dr. Nur Azam bin Abdullah — Assistant Professor, Dept. of Mechanical & Aerospace Engineering (NE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_006_nur_azam.jpg",
+          "caption": "3-006 Ts. Dr. Nur Azam bin Abdullah"
+        },
+        {
+          "src": "photos/ne_offices_entrance.jpg",
+          "caption": "NE Lecturer Suite Main Entrance"
+        }
+      ],
+      "cx": 1617.5,
+      "cy": 129.0
+    },
+    {
+      "id": "lec-3-007",
+      "name": "Dr. Adib Hamdani",
+      "code": "3-007",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Assistant Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "deptKey": "mae",
+      "consultation": "Refer to door timetable / by appointment via IIUM email",
+      "directoryQuery": "Adib Hamdani Rosli IIUM",
+      "notes": "Dr. Adib Hamdani bin Rosli — Assistant Professor, Dept. of Mechanical & Aerospace Engineering (NE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_007_adib_hamdani.jpg",
+          "caption": "3-007 Dr. Adib Hamdani bin Rosli"
+        }
+      ],
+      "cx": 1702.5,
+      "cy": 129.0
+    },
+    {
+      "id": "lec-3-010",
+      "name": "Dr. Meftah Hrairi",
+      "code": "3-010",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "deptKey": "mae",
+      "consultation": "Weekly consultation timetable posted on door (tap photo to zoom)",
+      "directoryQuery": "Meftah Hrairi IIUM",
+      "notes": "Dr. Meftah Hrairi — Professor, Dept. of Mechanical & Aerospace Engineering (NE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_010_meftah_hrairi.jpg",
+          "caption": "3-010 Dr. Meftah Hrairi"
+        }
+      ],
+      "cx": 1787.5,
+      "cy": 129.0
+    },
+    {
+      "id": "lec-3-014",
+      "name": "Dr. Ahsan Ali Khan",
+      "code": "3-014 / 3-226",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Academic Staff",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "Consultation schedule posted on office door (tap photo to zoom)",
+      "directoryQuery": "Ahsan Ali Khan IIUM",
+      "notes": "Dr. Ahsan Ali Khan — Academic Staff Office (3-014 / 3-226, NE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_014_ahsan_ali_khan.jpg",
+          "caption": "3-014 (3-226) Dr. Ahsan Ali Khan"
+        }
+      ],
+      "cx": 1617.5,
+      "cy": 186.5
+    },
+    {
+      "id": "lec-3-016",
+      "name": "Ir. Dr. Mohd Radzi",
+      "code": "3-016",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Associate Professor",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "Refer to office whiteboard / by appointment via IIUM email",
+      "directoryQuery": "Mohd Radzi Haji Che Daud IIUM",
+      "notes": "Ir. Dr. Mohd Radzi b. Haji Che Daud — Associate Professor, Dept. of Manufacturing & Materials Engineering (NE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_016_mohd_radzi.jpg",
+          "caption": "3-016 Ir. Dr. Mohd Radzi b. Haji Che Daud"
+        }
+      ],
+      "cx": 1702.5,
+      "cy": 186.5
+    },
+    {
+      "id": "lec-3-017",
+      "name": "Dr. Abdullah Al-Mamun",
+      "code": "3-017",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Professor",
+      "dept": "Civil Engineering",
+      "deptKey": "civil",
+      "consultation": "By appointment via official IIUM email",
+      "directoryQuery": "Abdullah Al-Mamun IIUM",
+      "notes": "Dr. Abdullah Al-Mamun — Professor, Dept. of Civil Engineering (NE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_017_abdullah_al_mamun.jpg",
+          "caption": "3-017 Dr. Abdullah Al-Mamun"
+        }
+      ],
+      "cx": 1787.5,
+      "cy": 186.5
+    },
+    {
+      "id": "ne-toilet",
+      "name": "TOILET",
+      "code": "NE",
+      "type": "toilet",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Northeast wing restroom, adjacent to NE emergency staircase & water dispenser.",
+      "photos": [
+        {
+          "src": "photos/ne_toilet.jpg",
+          "caption": "NE Wing Restroom Entrance"
+        }
+      ],
+      "cx": 1675.0,
+      "cy": 239.0
+    },
+    {
+      "id": "lec-3-011",
+      "name": "NE SUITE / 3-011",
+      "code": "Entrance",
+      "type": "office",
+      "wing": "NE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "NE Lecturer Office Suite entrance & Room 3-011 (unoccupied / no nameplate).",
+      "photos": [
+        {
+          "src": "photos/ne_offices_entrance.jpg",
+          "caption": "NE Lecturer Suite Entrance Door"
+        },
+        {
+          "src": "photos/lec_3_011_vacant.jpg",
+          "caption": "Room 3-011 Door"
+        }
+      ],
+      "cx": 1777.5,
+      "cy": 240.0
+    },
+    {
+      "id": "west-util-top",
+      "name": "PREP",
+      "code": "",
+      "type": "utility",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Rear room behind TAU SR 12.",
+      "photos": [],
+      "cx": 722.5,
+      "cy": 340.0
+    },
+    {
+      "id": "west-lecture-top",
+      "name": "LECTURE ROOM",
+      "code": "TAU SR 12 · 3-170 / 3-066",
+      "type": "lecture",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "West wing north lecture/seminar room (TAU SR 12: 3-170 / 3-066).",
+      "photos": [
+        {
+          "src": "photos/west_lecture_top.jpg",
+          "caption": "TAU SR 12 Front Door"
+        }
+      ],
+      "cx": 810.0,
+      "cy": 340.0
+    },
+    {
+      "id": "environmental-lab",
+      "name": "ENVIRONMENTAL / COMM. ENG. LAB",
+      "code": "3-171 / 3-065",
+      "type": "lab",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Communication / Environmental Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Labeled Environmental Lab on 2013 sign; Block TAU directory lists Communication Engineering Lab (3-171 / 3-065).",
+      "photos": [
+        {
+          "src": "photos/environmental_comm_lab.jpg",
+          "caption": "Environmental / Comm. Eng. Lab Double Doors"
+        }
+      ],
+      "cx": 777.5,
+      "cy": 424.0
+    },
+    {
+      "id": "west-lecture-2",
+      "name": "LECTURE ROOM",
+      "code": "TAU LR 13 · 3-175",
+      "type": "lecture",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "West wing lecture room (TAU LR 13: 3-175 / 3-064; Venue E0-3-22).",
+      "photos": [
+        {
+          "src": "photos/west_lecture_3_175.jpg",
+          "caption": "3-175 Lecture Room (Venue E0-3-22) Front Door"
+        }
+      ],
+      "cx": 795.0,
+      "cy": 504.0
+    },
+    {
+      "id": "west-lroom",
+      "name": "L. ROOM",
+      "code": "",
+      "type": "lecture",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Small room adjacent to mid-west staircase & Exam Hall 4 entrance.",
+      "photos": [],
+      "cx": 767.5,
+      "cy": 566.0
+    },
+    {
+      "id": "west-lecture-3",
+      "name": "LECTURE ROOM",
+      "code": "TAU LR 14 · 3-176",
+      "type": "lecture",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "West wing lecture room (TAU LR 14: 3-176 / 3-061; Venue E0-3-24).",
+      "photos": [
+        {
+          "src": "photos/west_lecture_3_176.jpg",
+          "caption": "3-176 Lecture Room (Venue E0-3-24) Front Door"
+        }
+      ],
+      "cx": 795.0,
+      "cy": 626.0
+    },
+    {
+      "id": "analog-lab",
+      "name": "ANALOG ELECTRONICS LAB",
+      "code": "3-177 / 3-060",
+      "type": "lab",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Analog Electronics Laboratory (red double doors: 3-177 / 3-060).",
+      "photos": [
+        {
+          "src": "photos/analog_electronics_3_177.jpg",
+          "caption": "3-177 Analog Electronics Lab Red Door"
+        }
+      ],
+      "cx": 777.5,
+      "cy": 701.0
+    },
+    {
+      "id": "west-store",
+      "name": "STORE",
+      "code": "",
+      "type": "utility",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Storage room behind Lecture Room 4.",
+      "photos": [],
+      "cx": 726.0,
+      "cy": 785.0
+    },
+    {
+      "id": "lecture-room-4",
+      "name": "LECTURE ROOM 4",
+      "code": "TAU SR 15 · E0-3-28",
+      "type": "lecture",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Lecture Room 4 / TAU SR 15 (3-180 / 3-059; door labeled E0-3-28).",
+      "photos": [
+        {
+          "src": "photos/lecture_room_4_e0_3_28.jpg",
+          "caption": "Lecture Room 4 (E0-3-28) Front Door"
+        }
+      ],
+      "cx": 813.5,
+      "cy": 785.0
+    },
+    {
+      "id": "east-lecture-top",
+      "name": "LECTURE ROOM",
+      "code": "TAU SR 19 · 3-220 / 3-020",
+      "type": "lecture",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "East wing north lecture/seminar room (TAU SR 19: 3-220 / 3-020).",
+      "photos": [
+        {
+          "src": "photos/east_lecture_top.jpg",
+          "caption": "TAU SR 19 Front Door"
+        }
+      ],
+      "cx": 1587.5,
+      "cy": 341.0
+    },
+    {
+      "id": "east-ahu",
+      "name": "AHU",
+      "code": "East",
+      "type": "utility",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Air Handling Unit room (east wing).",
+      "photos": [],
+      "cx": 1675.0,
+      "cy": 341.0
+    },
+    {
+      "id": "digital-sys-lab",
+      "name": "DIGITAL SYSTEM LAB",
+      "code": "3-217 / 3-021",
+      "type": "lab",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Digital Systems Laboratory (Block TAU Directory: 3-217 / 3-021).",
+      "photos": [
+        {
+          "src": "photos/digital_system_3_021.jpg",
+          "caption": "3-021 Digital Systems Laboratory Blue Door"
+        }
+      ],
+      "cx": 1622.5,
+      "cy": 423.0
+    },
+    {
+      "id": "ind-auto-lab",
+      "name": "INDUSTRIAL AUTOMATION LAB",
+      "code": "3-212 / 3-026",
+      "type": "lab",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Industrial Automation Lab / Control System Lab 1 area (3-212 / 3-026).",
+      "photos": [
+        {
+          "src": "photos/control_system_lab.jpg",
+          "caption": "Control / Automation Lab Corridor Entrance"
+        }
+      ],
+      "cx": 1622.5,
+      "cy": 504.0
+    },
+    {
+      "id": "east-mid-room",
+      "name": "LAB ANNEX",
+      "code": "",
+      "type": "utility",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Room adjacent to mid-east staircase & Exam Hall 3 entrance.",
+      "photos": [],
+      "cx": 1657.5,
+      "cy": 571.0
+    },
+    {
+      "id": "control-sys-lab2",
+      "name": "CONTROL SYSTEM LAB 2",
+      "code": "3-025",
+      "type": "lab",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Control Systems Laboratory 2 (Block TAU Directory: 3-025).",
+      "photos": [
+        {
+          "src": "photos/control_system_lab.jpg",
+          "caption": "Control Systems Laboratory Red Double Doors"
+        }
+      ],
+      "cx": 1622.5,
+      "cy": 670.0
+    },
+    {
+      "id": "east-lecture-bot",
+      "name": "LECTURE ROOM",
+      "code": "TAU LR 18 · 3-027 / E0-3-60",
+      "type": "lecture",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "East wing south lecture room (TAU LR 18: 3-027; door labeled E0-3-60).",
+      "photos": [
+        {
+          "src": "photos/east_lecture_bot_e0_3_60.jpg",
+          "caption": "TAU LR 18 (E0-3-60) Front Door"
+        }
+      ],
+      "cx": 1586.0,
+      "cy": 785.0
+    },
+    {
+      "id": "east-store",
+      "name": "STORE",
+      "code": "",
+      "type": "utility",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Storage room behind TAU LR 18.",
+      "photos": [],
+      "cx": 1673.5,
+      "cy": 785.0
+    },
+    {
+      "id": "exam-hall-4",
+      "name": "ENTRANCE TO EXAM HALL 4",
+      "code": "",
+      "type": "balcony",
+      "wing": "West Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Entrance bridge/doors leading to Exam Hall 4 from the west corridor.",
+      "photos": [
+        {
+          "src": "photos/exam_hall_4.jpg",
+          "caption": "Exam Hall 4 Wooden/Glass Entrance Doors"
+        }
+      ],
+      "cx": 898.0,
+      "cy": 565.0
+    },
+    {
+      "id": "exam-hall-3",
+      "name": "ENTRANCE TO EXAM HALL 3",
+      "code": "",
+      "type": "balcony",
+      "wing": "East Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Entrance bridge/doors leading to Exam Hall 3 from the east corridor.",
+      "photos": [
+        {
+          "src": "photos/exam_hall_3.jpg",
+          "caption": "Exam Hall 3 Wooden/Glass Entrance Doors"
+        }
+      ],
+      "cx": 1502.0,
+      "cy": 565.0
+    },
+    {
+      "id": "sw-offices-left",
+      "name": "OFFICES",
+      "code": "SW",
+      "type": "office",
+      "wing": "SW Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Southwest corner staff offices.",
+      "photos": [
+        {
+          "src": "photos/sw_offices_entrance.jpg",
+          "caption": "SW Wing Entrance Door"
+        }
+      ],
+      "cx": 617.5,
+      "cy": 892.0
+    },
+    {
+      "id": "sw-toilet",
+      "name": "TOILET",
+      "code": "SW (Women)",
+      "type": "toilet",
+      "wing": "SW Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Southwest wing women's restroom, next to SW staircase & Level 3 directory board.",
+      "photos": [
+        {
+          "src": "photos/sw_toilet.jpg",
+          "caption": "SW Restroom Entrance"
+        },
+        {
+          "src": "photos/directory_board.jpg",
+          "caption": "Block TAU (E0) Level 3 Directory Board Nearby"
+        }
+      ],
+      "cx": 712.5,
+      "cy": 892.0
+    },
+    {
+      "id": "sw-offices",
+      "name": "LECTURER OFFICES (SW WING)",
+      "code": "Academic Staff",
+      "type": "office",
+      "wing": "SW Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Southwest corner academic staff office suite.",
+      "photos": [
+        {
+          "src": "photos/sw_offices_entrance.jpg",
+          "caption": "SW Lecturer Suite Entrance Door"
+        }
+      ],
+      "cx": 685.0,
+      "cy": 952.0
+    },
+    {
+      "id": "basic-circuits-lab",
+      "name": "ELECTRIC & ELECTRONICS CIRCUIT D LAB",
+      "code": "Basic Circuits · 3-186 / 3-053",
+      "type": "lab",
+      "wing": "South Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Basic Circuits Laboratory / Electric & Electronics Circuit D Lab (3-186 / 3-053).",
+      "photos": [
+        {
+          "src": "photos/basic_circuits_3_186.jpg",
+          "caption": "3-186 Basic Circuits Laboratory Blue Double Doors"
+        }
+      ],
+      "cx": 917.5,
+      "cy": 926.5
+    },
+    {
+      "id": "south-lecture-left",
+      "name": "LECTURE ROOM",
+      "code": "TAU LR 16 · 3-188 / E0-3-36",
+      "type": "lecture",
+      "wing": "South Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "South main corridor lecture room (TAU LR 16: 3-188 / 3-051; Venue E0-3-36).",
+      "photos": [
+        {
+          "src": "photos/south_lecture_3_188.jpg",
+          "caption": "3-188 Lecture Room (Venue E0-3-36) Front Door"
+        }
+      ],
+      "cx": 1092.5,
+      "cy": 912.5
+    },
+    {
+      "id": "south-seminar-right",
+      "name": "SEMINAR ROOM",
+      "code": "TAU LR 17 · E0-3-46",
+      "type": "lecture",
+      "wing": "South Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Seminar Room / TAU LR 17 (3-199 / 3-041; Venue E0-3-46).",
+      "photos": [
+        {
+          "src": "photos/seminar_room_e0_3_46.jpg",
+          "caption": "Seminar Room (Venue E0-3-46) Front Door"
+        }
+      ],
+      "cx": 1307.5,
+      "cy": 912.5
+    },
+    {
+      "id": "software-eng-lab",
+      "name": "SOFTWARE ENGINEERING LAB",
+      "code": "3-200 / 3-040",
+      "type": "lab",
+      "wing": "South Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Software Engineering Laboratory (Block TAU Directory: 3-200 / 3-040).",
+      "photos": [
+        {
+          "src": "photos/software_eng_lab.jpg",
+          "caption": "Software Engineering Laboratory Red Door"
+        },
+        {
+          "src": "photos/software_eng_board.jpg",
+          "caption": "Software Lab Schedule Whiteboard"
+        }
+      ],
+      "cx": 1482.5,
+      "cy": 926.5
+    },
+    {
+      "id": "se-elevator",
+      "name": "LIFT",
+      "code": "ELEVATOR",
+      "type": "elevator",
+      "wing": "SE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Main Elevator (DO NOT USE IN CASE OF FIRE). Located next to SE Lecturer Office 3-203.",
+      "photos": [
+        {
+          "src": "photos/elevator.jpg",
+          "caption": "Level 3 Main Elevator"
+        }
+      ],
+      "cx": 1680.0,
+      "cy": 895.0
+    },
+    {
+      "id": "lec-3-203",
+      "name": "SE SUITE ENTRANCE",
+      "code": "3-203",
+      "type": "office",
+      "wing": "SE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "SE Lecturer's Office main entrance (3-203), directly adjacent to the Elevator.",
+      "photos": [
+        {
+          "src": "photos/se_offices_3_203_entrance.jpg",
+          "caption": "3-203 Lecturer's Office Entrance Door"
+        }
+      ],
+      "cx": 1770.0,
+      "cy": 895.0
+    },
+    {
+      "id": "lec-3-204",
+      "name": "Dr. Adibah bt. Amir",
+      "code": "3-204",
+      "type": "office",
+      "wing": "SE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Academic Staff",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "Semester schedule chart posted on office door (tap photo to zoom)",
+      "directoryQuery": "Adibah Amir IIUM",
+      "notes": "Dr. Adibah bt. Amir — Dept. of Manufacturing & Materials Engineering (SE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_204_adibah_amir.jpg",
+          "caption": "3-204 Dr. Adibah bt. Amir"
+        }
+      ],
+      "cx": 1639.0,
+      "cy": 955.0
+    },
+    {
+      "id": "lec-3-207",
+      "name": "Ir. Dr. Norhashimah",
+      "code": "3-207",
+      "type": "office",
+      "wing": "SE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": true,
+      "title": "Associate Professor",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "Semester 1 2026/2027 timetable posted on door (tap photo to zoom)",
+      "directoryQuery": "Norhashimah Shaffiar IIUM",
+      "notes": "Ir. Dr. Norhashimah Shaffiar — Associate Professor (SE Lecturer Suite).",
+      "photos": [
+        {
+          "src": "photos/lec_3_207_norhashimah.jpg",
+          "caption": "3-207 Ir. Dr. Norhashimah Shaffiar"
+        }
+      ],
+      "cx": 1720.0,
+      "cy": 955.0
+    },
+    {
+      "id": "lec-3-206-208",
+      "name": "3-206 / 3-208",
+      "code": "3-035/36",
+      "type": "office",
+      "wing": "SE Wing",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "SE Lecturer Offices 3-206, 3-208 (3-036), and 3-035.",
+      "photos": [
+        {
+          "src": "photos/lec_3_206.jpg",
+          "caption": "Room 3-206 Door (Weekly Teaching Calendar)"
+        },
+        {
+          "src": "photos/lec_3_208_3_036.jpg",
+          "caption": "Room 3-208 / 3-036 Door"
+        },
+        {
+          "src": "photos/lec_3_035.jpg",
+          "caption": "Room 3-035 Door"
+        }
+      ],
+      "cx": 1796.0,
+      "cy": 955.0
+    },
+    {
+      "id": "multimedia-lab",
+      "name": "MULTIMEDIA LAB",
+      "code": "3-189 / 3-049",
+      "type": "lab",
+      "wing": "South Extension",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Multimedia Laboratory (pink doors: 3-189 / 3-049).",
+      "photos": [
+        {
+          "src": "photos/multimedia_lab_3_189.jpg",
+          "caption": "3-189 / 3-049 Multimedia Laboratory Front Door"
+        }
+      ],
+      "cx": 1025.0,
+      "cy": 1043.0
+    },
+    {
+      "id": "lan-room",
+      "name": "LAN ROOM / PREP",
+      "code": "3-044 · E0 31",
+      "type": "utility",
+      "wing": "South Extension",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "LAN Room E0 31 (3-044) and LAN & Server Room (GPCL).",
+      "photos": [
+        {
+          "src": "photos/lan_room_3_044.jpg",
+          "caption": "3-044 LAN Room E0 31"
+        },
+        {
+          "src": "photos/lan_server_gpcl.jpg",
+          "caption": "LAN & Server Room (GPCL)"
+        }
+      ],
+      "cx": 1025.0,
+      "cy": 1126.0
+    },
+    {
+      "id": "south-toilet",
+      "name": "TOILET",
+      "code": "South (Men)",
+      "type": "toilet",
+      "wing": "South Extension",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "South extension men's restroom (below Software Engineering Lab).",
+      "photos": [
+        {
+          "src": "photos/south_toilet.jpg",
+          "caption": "South Extension Restroom Entrance"
+        }
+      ],
+      "cx": 1375.0,
+      "cy": 1011.0
+    },
+    {
+      "id": "south-east-util",
+      "name": "STORE",
+      "code": "",
+      "type": "utility",
+      "wing": "South Extension",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Utility room below South Emergency Staircase.",
+      "photos": [],
+      "cx": 1375.0,
+      "cy": 1101.0
+    },
+    {
+      "id": "south-ahu",
+      "name": "AHU",
+      "code": "South",
+      "type": "utility",
+      "wing": "South Extension",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Air Handling Unit room (south extension).",
+      "photos": [],
+      "cx": 1375.0,
+      "cy": 1136.0
+    },
+    {
+      "id": "gpcl",
+      "name": "GENERAL PURPOSE COMPUTER LAB (GPCL)",
+      "code": "3-192 / 3-050",
+      "type": "lab",
+      "wing": "South Extension",
+      "floor": "Level 3",
+      "block": "Block TAU (E0)",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Electrical, Computer & Software Labs",
+      "deptKey": "ece",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "General Purpose Computational Laboratory (pink double doors: 3-192 / 3-050).",
+      "photos": [
+        {
+          "src": "photos/gpcl_3_192.jpg",
+          "caption": "3-192 General Purpose Computer Lab Front Doors"
+        }
+      ],
+      "cx": 1200.0,
+      "cy": 1198.0
+    }
+  ]
+}
