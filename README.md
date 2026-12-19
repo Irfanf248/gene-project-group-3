@@ -1,22 +1,72 @@
-# IIUM Block TAU (E0) · Level 3 Navigator
+# Block TAU (E0) Smart Navigator — IIUM Kulliyyah of Engineering
 
-A shareable, mobile-friendly interactive floorplan web app for IIUM Kulliyyah of Engineering (Block E0, Level 3), featuring:
-- High-visibility architectural floorplan (zoom, pan, fire escape routes, room codes)
-- Searchable directory of labs, classrooms, facilities, and **named lecturer offices**
-- Click any room to view its **real front-door photo** (with tap-to-zoom lightbox)
-- **Deep-link sharing** (`?room=lec-3-204`, `?room=gpcl`, etc.) with one-click Copy Link & WhatsApp Share
+**GENE 4301 (Engineering Ethics, Safety and Sustainability) · University Social Responsibility (USR) Project — Group 3**
 
-## How to Share Online for Free (30 Seconds)
+A lightweight, mobile-friendly, zero-download web application providing **4-floor interactive 2D navigation (Levels 1–4)**, a **searchable lecturer & room directory**, **real front-door landmark photos**, **live GPS geofencing**, **barrier-free OKU lift routing**, and **trilingual support (English · Bahasa Melayu · العربية)** for **Block TAU (E0), Kulliyyah of Engineering (KOE), International Islamic University Malaysia (IIUM)**.
 
-### Option 1: Netlify Drop (Fastest — No Account Needed to Preview)
-1. Go to https://app.netlify.com/drop
-2. Drag and drop this entire **`e0-level3-app`** folder onto the page.
-3. Copy the instant HTTPS link (e.g., `https://your-site.netlify.app`) and share it on WhatsApp/Telegram with your friends and juniors!
+---
 
-### Option 2: GitHub Pages (Permanent Free Link)
-1. Create a free GitHub repository and upload the contents of `e0-level3-app` (`index.html`, `manifest.json`, and `photos/`).
-2. Go to **Settings → Pages → Deploy from branch (`main` / root)**.
-3. Share your permanent `https://<username>.github.io/<repo>/` URL!
+## Live Links
 
-### Option 3: Vercel
-1. Run `npx vercel` inside `e0-level3-app` (or import the folder via Vercel dashboard).
+- **Smart Navigator Web App:** https://irfanf248.github.io/gene-project-group-3/
+- **Printable A4 "You Are Here" QR Boards (6 Lobbies, L1–L4):** https://irfanf248.github.io/gene-project-group-3/qr-boards.html
+- **Modular Room & Lecturer Database:** [`rooms-data.json`](./rooms-data.json) *(152 mapped locations across Levels 1–4)*
+
+---
+
+## Key Features (Driven by Stakeholder Survey, *n* = 35)
+
+- **Complete 4-Floor Interactive Map (`L1` · `L2` · `L3` · `L4`):**
+  - **Level 1 (Ground):** Lecture Theatre 1 & 2 (LT1/LT2), INHART, Main Foyer & Reception (Gate 1), Control Room (MFAP), Robotics & Automation Lab, Tool & Die Lab, Mechanical IoT Lab, Thermal Science Labs, I.C. Engine Room, CIM Lab, Production Lab, Materials Testing & Materials Labs, Rooms `E0-1-09`–`E0-1-22`, Central Gazebo, **Gates 1–9**, and **Assembly Area No. 5**.
+  - **Level 2:** **Male & Female Musolla (Surau)**, **Dept. of Mechanical & Aerospace Engineering (MAE)**, **Dept. of Manufacturing & Material Engineering (MME)**, **Finance Department (FZ1)**, **LeaDS Office**, Postgraduate Common Rooms (Brother & Sister), Metrology Lab, Machine Vision Lab, Metalography Lab, Dark Room, Electromechanical System Lab, Industrial Lab, and North Foyer/Bridge.
+  - **Level 3:** Engineering Labs (GPCL `3-192`, Software Engineering `3-200`, Multimedia `3-189`, Basic Circuits `3-186`, Analog Electronics `3-177`, Digital System `3-217`, Control System Lab 1 & 2, Mechatronics System Design `3-235`, Instrumentation `3-155`, Biomechatronics Research `3-069`, Power Electronic / ISEL), Lecture & Seminar Rooms (`TAU SR 12`–`TAU SR 19`), Exam Hall 3 & 4 entrances, and **named Lecturer Office suites** (NE `3-006`–`3-017` & SE `3-203`–`3-208`) with **50 enhanced real front-door photos**.
+  - **Level 4:** **Exam Hall 3**, **Exam Hall 4**, **Computer Aided Design (CAD) Lab**, **Conference Room C**, Exam Hall 3/4 stair lobbies, and Level 4 Lecturer Rooms & Central Office.
+- **Multi-Floor Corridor Routing & ♿ OKU Lift Mode:**
+  - Shortest-path Dijkstra routing across all 4 levels via stairs or **step-free Main Elevator only** (`♿ OKU` mode, requested by 88.6% of respondents) with animated corridor paths, distance/time estimates, and floor-jump buttons.
+- **QR Code "You Are Here" Localization:**
+  - Scanning lobby QR codes (`?from=l1:n-gate1`, `?from=l3:se-corner&oku=1`, etc.) drops a pulsing **YOU ARE HERE** pin and sets the starting point automatically.
+- **Live Block E0 GPS Geofencing:**
+  - Detects whether the user is at **Block E0 KOE** (`3.25265° N, 101.73258° E`), snaps a live blue GPS dot to the nearest corridor when onsite, or offers one-tap **Google Maps walking directions** when elsewhere on campus.
+- **Trilingual UI (`EN` · `BM` · `عربي`):**
+  - Instant switching between English, Bahasa Melayu, and Arabic (with RTL panel support, requested by 68.6% of respondents).
+- **Direct Room Sharing:**
+  - Every room and lecturer card supports deep links (`?room=...`) with one-click **Copy Room Link** and **Share on WhatsApp**.
+- **Safety, Ethics & Privacy Compliance:**
+  - **OSHA 1994:** Highlights fire escape routes, emergency staircases, Assembly Area No. 5, restricted plant/HV rooms, and **"Do Not Use Lift in Case of Fire"** notices.
+  - **PDPA 2010:** Displays only official room numbers, departments, public corridor door photos, and links to the official IIUM staff directory (no personal phone numbers).
+
+---
+
+## Project Structure
+
+```text
+gene-project-group-3/
+├── index.html         # Complete 4-floor interactive navigator web app (L1–L4)
+├── qr-boards.html     # Printable A4 "You Are Here" QR sticker generator (6 lobbies)
+├── rooms-data.json    # Structured room & lecturer database (152 entries)
+├── manifest.json      # PWA manifest (Add to Home Screen support)
+├── photos/            # 50 enhanced real front-door landmark photos
+└── README.md          # Project overview & setup guide
+```
+
+---
+
+## Group 3 Members (GENE 4301)
+
+| Name | Matric No. | Role |
+| :--- | :--- | :--- |
+| **Muhammad Fahim bin Ahmad Norisham** | 2312369 | Project Manager & Web Interface |
+| **Tan Yong Jia** | 2319155 | Mapping, Routing & QR Localization |
+| **Ahmad Irfan Fahmi bin Ahmad Usri** | 2318631 | Field Data Collection & Survey Analysis |
+| **Muhamad Nur Hafiz bin Rosly** | 2317001 | UI/UX, QR Boards & Documentation |
+
+**Course Instructor:** Assoc. Prof. Ir. Dr. Noor Hazrin Hany Mohamad Hanif  
+**Alignment:** UN SDGs 4, 9, 11 & 12 · *Maqasid al-Shariah* (*Hifz al-'Aql*, *Hifz al-Din*, *Hifz al-Nafs*) · *Amanah*, *Itqan*, *Ihsan*, & *Maslahah Ammah*.
+
+---
+
+## Updating Room Data Each Semester
+
+To add or edit rooms, lecturer names, consultation notes, or door photos:
+1. Update the room entry in `rooms-data.json` / `index.html` and drop any new `.jpg` door photo into `photos/`.
+2. Commit and push to `main` — GitHub Pages automatically redeploys within ~1 minute at **RM 0.00** hosting cost.
