@@ -1,6 +1,10 @@
 {
   "building": "Block TAU (E0), Kulliyyah of Engineering, IIUM Gombak",
-  "level": "Level 3",
+  "levels": [
+    "l2",
+    "l3",
+    "l4"
+  ],
   "coordinates": {
     "lat": 3.25265,
     "lon": 101.73258
@@ -8,12 +12,812 @@
   "pdpaNotice": "Contains only official IIUM room numbers, departments, and public corridor photos.",
   "rooms": [
     {
+      "id": "l2-nw-offices",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "OFFICES / ROOMS (NW WING)",
+      "code": "L2 NW",
+      "type": "office",
+      "wing": "NW Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Northwest wing offices on Level 2, adjacent to LAN Room & NW Staircase.",
+      "photos": [],
+      "cx": 685.0,
+      "cy": 157.5
+    },
+    {
+      "id": "l2-lan-nw",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LAN ROOM",
+      "code": "L2 NW",
+      "type": "utility",
+      "wing": "NW Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 NW LAN / network room.",
+      "photos": [],
+      "cx": 617.5,
+      "cy": 239.0
+    },
+    {
+      "id": "l2-nw-toilet",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "TOILET",
+      "code": "L2 NW",
+      "type": "toilet",
+      "wing": "NW Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 Northwest restroom next to NW emergency staircase.",
+      "photos": [],
+      "cx": 712.5,
+      "cy": 239.0
+    },
+    {
+      "id": "l2-finance",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "FINANCE DEPARTMENT (FZ1)",
+      "code": "Admin · L2",
+      "type": "admin",
+      "wing": "North Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Administration / Finance",
+      "deptKey": "admin",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Finance Department (FZ1) office suite on Level 2 North Wing.",
+      "photos": [],
+      "cx": 935.0,
+      "cy": 182.5
+    },
+    {
+      "id": "l2-north-bridge",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "NORTH FOYER / BRIDGE",
+      "code": "To E1/E2",
+      "type": "balcony",
+      "wing": "North Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 North central foyer & connecting bridge, flanked by twin emergency staircases.",
+      "photos": [],
+      "cx": 1212.5,
+      "cy": 160.0
+    },
+    {
+      "id": "l2-leads",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LEAN DEVELOPMENT & SUSTAINABILITY OFFICE (LeaDS)",
+      "code": "Admin · L2",
+      "type": "admin",
+      "wing": "North Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "LeaDS Office",
+      "deptKey": "admin",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Lean Development and Sustainability Office (LeaDS) on Level 2 North-East Wing.",
+      "photos": [],
+      "cx": 1465.0,
+      "cy": 182.5
+    },
+    {
+      "id": "l2-ne-offices",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOMS (NE WING)",
+      "code": "L2 NE",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 Northeast academic staff office suite.",
+      "photos": [],
+      "cx": 1702.5,
+      "cy": 157.5
+    },
+    {
+      "id": "l2-ne-toilet",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "TOILET",
+      "code": "L2 NE",
+      "type": "toilet",
+      "wing": "NE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 Northeast restroom adjacent to NE emergency staircase.",
+      "photos": [],
+      "cx": 1675.0,
+      "cy": 239.0
+    },
+    {
+      "id": "l2-ne-offices-r",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "OFFICES",
+      "code": "L2 NE",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 Northeast staff offices.",
+      "photos": [],
+      "cx": 1777.5,
+      "cy": 239.0
+    },
+    {
+      "id": "l2-w-ahu",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "AHU",
+      "code": "L2 West",
+      "type": "utility",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Air Handling Unit room on Level 2 West Wing.",
+      "photos": [],
+      "cx": 777.5,
+      "cy": 324.0
+    },
+    {
+      "id": "l2-metrology-lab",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "METROLOGY LAB",
+      "code": "L2 West",
+      "type": "lab",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Metrology Laboratory on Level 2 West Wing.",
+      "photos": [],
+      "cx": 777.5,
+      "cy": 403.0
+    },
+    {
+      "id": "l2-w-balcony",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "BALCONY",
+      "code": "",
+      "type": "balcony",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Outer west balcony behind Seminar Room, Lecture Room & Meeting Room.",
+      "photos": [],
+      "cx": 711.0,
+      "cy": 553.0
+    },
+    {
+      "id": "l2-w-seminar",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "SEMINAR ROOM",
+      "code": "L2 West",
+      "type": "lecture",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 West Wing Seminar Room.",
+      "photos": [],
+      "cx": 798.5,
+      "cy": 489.0
+    },
+    {
+      "id": "l2-w-lecture",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURE ROOM",
+      "code": "L2 West",
+      "type": "lecture",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 West Wing Lecture Room.",
+      "photos": [],
+      "cx": 798.5,
+      "cy": 551.0
+    },
+    {
+      "id": "l2-w-meeting",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "MEETING ROOM",
+      "code": "L2 West",
+      "type": "lecture",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 West Wing Meeting Room.",
+      "photos": [],
+      "cx": 798.5,
+      "cy": 615.0
+    },
+    {
+      "id": "l2-machine-vision",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "MACHINE VISION LAB",
+      "code": "L2 West",
+      "type": "lab",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Machine Vision Laboratory on Level 2 West Wing.",
+      "photos": [],
+      "cx": 777.5,
+      "cy": 694.0
+    },
+    {
+      "id": "l2-w-lec1",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOM",
+      "code": "L2 West",
+      "type": "office",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 West Wing Lecturer Room (upper).",
+      "photos": [],
+      "cx": 777.5,
+      "cy": 762.0
+    },
+    {
+      "id": "l2-w-lec2",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOM",
+      "code": "L2 West",
+      "type": "office",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 West Wing Lecturer Room (lower, next to SW Staircase).",
+      "photos": [],
+      "cx": 777.5,
+      "cy": 806.0
+    },
+    {
+      "id": "l2-metalography",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "METALOGRAPHY LAB",
+      "code": "L2 East",
+      "type": "lab",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Metallography / Metalography Laboratory on Level 2 East Wing.",
+      "photos": [],
+      "cx": 1622.5,
+      "cy": 391.0
+    },
+    {
+      "id": "l2-dark-room",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "DARK ROOM",
+      "code": "L2 East",
+      "type": "lab",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Dark Room adjacent to Metalography Lab on Level 2 East Wing.",
+      "photos": [],
+      "cx": 1622.5,
+      "cy": 513.0
+    },
+    {
+      "id": "l2-e-lec1",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOM",
+      "code": "L2 East",
+      "type": "office",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 Mid-East Lecturer Room.",
+      "photos": [],
+      "cx": 1622.5,
+      "cy": 581.0
+    },
+    {
+      "id": "l2-electromech",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "ELECTROMECHANICAL SYSTEM LAB",
+      "code": "L2 East",
+      "type": "lab",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechatronics & Automation Labs",
+      "deptKey": "mct",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Electromechanical System Laboratory on Level 2 East Wing.",
+      "photos": [],
+      "cx": 1622.5,
+      "cy": 676.0
+    },
+    {
+      "id": "l2-e-lec2",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOM",
+      "code": "L2 East",
+      "type": "office",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 South-East Wing Lecturer Room above SE Staircase.",
+      "photos": [],
+      "cx": 1622.5,
+      "cy": 781.0
+    },
+    {
+      "id": "l2-sw-toilet",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "TOILET",
+      "code": "L2 SW",
+      "type": "toilet",
+      "wing": "SW Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 Southwest restroom.",
+      "photos": [],
+      "cx": 712.5,
+      "cy": 892.0
+    },
+    {
+      "id": "l2-dept-mae",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "DEPT. OF MECHANICAL & AEROSPACE ENGINEERING",
+      "code": "Admin Office · L2",
+      "type": "admin",
+      "wing": "SW Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechanical & Aerospace Engineering",
+      "deptKey": "mae",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Department of Mechanical and Aerospace Engineering (MAE) administrative office on Level 2 SW corner.",
+      "photos": [],
+      "cx": 682.5,
+      "cy": 952.0
+    },
+    {
+      "id": "l2-sw-ahu",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "AHU",
+      "code": "",
+      "type": "utility",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Air Handling Unit beside Industrial Lab.",
+      "photos": [],
+      "cx": 817.5,
+      "cy": 926.5
+    },
+    {
+      "id": "l2-industrial-lab",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "INDUSTRIAL LAB",
+      "code": "L2 South",
+      "type": "lab",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Industrial Laboratory on Level 2 South Wing.",
+      "photos": [],
+      "cx": 907.5,
+      "cy": 926.5
+    },
+    {
+      "id": "l2-s-lec-left",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOM",
+      "code": "L2 South",
+      "type": "office",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 South corridor Lecturer Room (west of South Extension passage).",
+      "photos": [],
+      "cx": 1120.0,
+      "cy": 912.5
+    },
+    {
+      "id": "l2-s-lec-right",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOM",
+      "code": "L2 South",
+      "type": "office",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 South corridor Lecturer Room (east of South Extension passage).",
+      "photos": [],
+      "cx": 1280.0,
+      "cy": 912.5
+    },
+    {
+      "id": "l2-pg-sister",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "POSTGRADUATE COMMON ROOM (SISTER)",
+      "code": "PG Sisters · L2",
+      "type": "lecture",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Postgraduate Common Room (Sister) on Level 2 South Wing.",
+      "photos": [],
+      "cx": 1440.0,
+      "cy": 926.5
+    },
+    {
+      "id": "l2-se-ahu",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "AHU",
+      "code": "",
+      "type": "utility",
+      "wing": "SE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Air Handling Unit beside Postgraduate Common Room (Sister).",
+      "photos": [],
+      "cx": 1577.5,
+      "cy": 901.0
+    },
+    {
+      "id": "l2-se-store",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "STORE",
+      "code": "",
+      "type": "utility",
+      "wing": "SE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Store room on Level 2 SE wing.",
+      "photos": [],
+      "cx": 1577.5,
+      "cy": 962.5
+    },
+    {
+      "id": "l2-elevator",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LIFT",
+      "code": "ELEVATOR",
+      "type": "elevator",
+      "wing": "SE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Main Elevator (OKU step-free access connecting Levels 1, 2, 3 & 4). Do not use in case of fire.",
+      "photos": [],
+      "cx": 1680.0,
+      "cy": 895.0
+    },
+    {
+      "id": "l2-dept-mme",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "DEPT. OF MANUFACTURING & MATERIAL ENGINEERING",
+      "code": "Admin Office · L2",
+      "type": "admin",
+      "wing": "SE Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Manufacturing & Materials Engineering",
+      "deptKey": "mme",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Department of Manufacturing & Material Engineering (MME) administrative office on Level 2 SE corner, beside the Main Elevator.",
+      "photos": [],
+      "cx": 1715.0,
+      "cy": 955.0
+    },
+    {
+      "id": "l2-female-musolla",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "FEMALE MUSOLLA (SURAU)",
+      "code": "Sisters Prayer · L2",
+      "type": "surau",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Female Musolla (Surau Perempuan) on Level 2 South Extension Wing.",
+      "photos": [],
+      "cx": 1025.0,
+      "cy": 997.5
+    },
+    {
+      "id": "l2-male-musolla",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "MALE MUSOLLA (SURAU)",
+      "code": "Brothers Prayer · L2",
+      "type": "surau",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Male Musolla (Surau Lelaki) at the south-west end of Level 2 South Extension Wing.",
+      "photos": [],
+      "cx": 1067.5,
+      "cy": 1186.0
+    },
+    {
+      "id": "l2-female-toilet",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "FEMALE TOILET",
+      "code": "L2 South",
+      "type": "toilet",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Female Toilet below Postgraduate Common Room (Sister), near South Staircase.",
+      "photos": [],
+      "cx": 1375.0,
+      "cy": 1011.0
+    },
+    {
+      "id": "l2-s-lecture",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "LECTURE ROOM",
+      "code": "L2 South",
+      "type": "lecture",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 2 South Extension Lecture Room below South Staircase.",
+      "photos": [],
+      "cx": 1375.0,
+      "cy": 1106.0
+    },
+    {
+      "id": "l2-s-ahu",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "AHU",
+      "code": "L2 South",
+      "type": "utility",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "South Extension Air Handling Unit.",
+      "photos": [],
+      "cx": 1375.0,
+      "cy": 1145.0
+    },
+    {
+      "id": "l2-pg-brother",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "POSTGRADUATE COMMON ROOM (BROTHER)",
+      "code": "PG Brothers · L2",
+      "type": "lecture",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Postgraduate Common Room (Brother) at the south-east end of Level 2 South Extension Wing.",
+      "photos": [],
+      "cx": 1335.0,
+      "cy": 1202.0
+    },
+    {
       "id": "nw-offices",
       "name": "LECTURER OFFICES (NW WING)",
       "code": "Academic Staff",
       "type": "office",
       "wing": "NW Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -24,7 +828,8 @@
       "notes": "Northwest corner academic staff office suite (interior not filmed in walkthrough).",
       "photos": [],
       "cx": 685.0,
-      "cy": 157.5
+      "cy": 157.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "nw-office-left",
@@ -32,7 +837,7 @@
       "code": "NW",
       "type": "office",
       "wing": "NW Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -43,7 +848,8 @@
       "notes": "Northwest wing staff offices.",
       "photos": [],
       "cx": 617.5,
-      "cy": 240.0
+      "cy": 240.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "nw-toilet",
@@ -51,7 +857,7 @@
       "code": "NW",
       "type": "toilet",
       "wing": "NW Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -67,7 +873,8 @@
         }
       ],
       "cx": 712.5,
-      "cy": 239.0
+      "cy": 239.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "north-back-1",
@@ -75,7 +882,7 @@
       "code": "",
       "type": "utility",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -86,7 +893,8 @@
       "notes": "Rear support rooms behind Power Electronic Lab & Instrumentation Lab.",
       "photos": [],
       "cx": 942.5,
-      "cy": 120.0
+      "cy": 120.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "power-elec-lab",
@@ -94,7 +902,7 @@
       "code": "ISEL · 3-157",
       "type": "lab",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -114,7 +922,8 @@
         }
       ],
       "cx": 877.5,
-      "cy": 202.5
+      "cy": 202.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "instrumentation-lab",
@@ -122,7 +931,7 @@
       "code": "3-155 / 3-068",
       "type": "lab",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -138,7 +947,8 @@
         }
       ],
       "cx": 1020.0,
-      "cy": 202.5
+      "cy": 202.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "biomechatronics-lab",
@@ -146,7 +956,7 @@
       "code": "3-069 / 3-067",
       "type": "lab",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -162,7 +972,8 @@
         }
       ],
       "cx": 1130.0,
-      "cy": 182.5
+      "cy": 182.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "balcony",
@@ -170,7 +981,7 @@
       "code": "North",
       "type": "balcony",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -186,7 +997,8 @@
         }
       ],
       "cx": 1220.0,
-      "cy": 160.0
+      "cy": 160.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "north-lecture",
@@ -194,7 +1006,7 @@
       "code": "3-001",
       "type": "lecture",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -210,7 +1022,8 @@
         }
       ],
       "cx": 1312.5,
-      "cy": 182.5
+      "cy": 182.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "mechatronic-lab",
@@ -218,7 +1031,7 @@
       "code": "3-235 / 3-002",
       "type": "lab",
       "wing": "North Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -238,7 +1051,8 @@
         }
       ],
       "cx": 1467.5,
-      "cy": 182.5
+      "cy": 182.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-006",
@@ -246,7 +1060,7 @@
       "code": "3-006",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Assistant Professor",
@@ -266,7 +1080,8 @@
         }
       ],
       "cx": 1617.5,
-      "cy": 129.0
+      "cy": 129.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-007",
@@ -274,7 +1089,7 @@
       "code": "3-007",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Assistant Professor",
@@ -290,7 +1105,8 @@
         }
       ],
       "cx": 1702.5,
-      "cy": 129.0
+      "cy": 129.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-010",
@@ -298,7 +1114,7 @@
       "code": "3-010",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Professor",
@@ -314,7 +1130,8 @@
         }
       ],
       "cx": 1787.5,
-      "cy": 129.0
+      "cy": 129.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-014",
@@ -322,7 +1139,7 @@
       "code": "3-014 / 3-226",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Academic Staff",
@@ -338,7 +1155,8 @@
         }
       ],
       "cx": 1617.5,
-      "cy": 186.5
+      "cy": 186.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-016",
@@ -346,7 +1164,7 @@
       "code": "3-016",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Associate Professor",
@@ -362,7 +1180,8 @@
         }
       ],
       "cx": 1702.5,
-      "cy": 186.5
+      "cy": 186.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-017",
@@ -370,7 +1189,7 @@
       "code": "3-017",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Professor",
@@ -386,7 +1205,8 @@
         }
       ],
       "cx": 1787.5,
-      "cy": 186.5
+      "cy": 186.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "ne-toilet",
@@ -394,7 +1214,7 @@
       "code": "NE",
       "type": "toilet",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -410,7 +1230,8 @@
         }
       ],
       "cx": 1675.0,
-      "cy": 239.0
+      "cy": 239.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-011",
@@ -418,7 +1239,7 @@
       "code": "Entrance",
       "type": "office",
       "wing": "NE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -438,7 +1259,8 @@
         }
       ],
       "cx": 1777.5,
-      "cy": 240.0
+      "cy": 240.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "west-util-top",
@@ -446,7 +1268,7 @@
       "code": "",
       "type": "utility",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -457,7 +1279,8 @@
       "notes": "Rear room behind TAU SR 12.",
       "photos": [],
       "cx": 722.5,
-      "cy": 340.0
+      "cy": 340.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "west-lecture-top",
@@ -465,7 +1288,7 @@
       "code": "TAU SR 12 · 3-170 / 3-066",
       "type": "lecture",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -481,7 +1304,8 @@
         }
       ],
       "cx": 810.0,
-      "cy": 340.0
+      "cy": 340.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "environmental-lab",
@@ -489,7 +1313,7 @@
       "code": "3-171 / 3-065",
       "type": "lab",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -505,7 +1329,8 @@
         }
       ],
       "cx": 777.5,
-      "cy": 424.0
+      "cy": 424.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "west-lecture-2",
@@ -513,7 +1338,7 @@
       "code": "TAU LR 13 · 3-175",
       "type": "lecture",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -529,7 +1354,8 @@
         }
       ],
       "cx": 795.0,
-      "cy": 504.0
+      "cy": 504.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "west-lroom",
@@ -537,7 +1363,7 @@
       "code": "",
       "type": "lecture",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -548,7 +1374,8 @@
       "notes": "Small room adjacent to mid-west staircase & Exam Hall 4 entrance.",
       "photos": [],
       "cx": 767.5,
-      "cy": 566.0
+      "cy": 566.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "west-lecture-3",
@@ -556,7 +1383,7 @@
       "code": "TAU LR 14 · 3-176",
       "type": "lecture",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -572,7 +1399,8 @@
         }
       ],
       "cx": 795.0,
-      "cy": 626.0
+      "cy": 626.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "analog-lab",
@@ -580,7 +1408,7 @@
       "code": "3-177 / 3-060",
       "type": "lab",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -596,7 +1424,8 @@
         }
       ],
       "cx": 777.5,
-      "cy": 701.0
+      "cy": 701.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "west-store",
@@ -604,7 +1433,7 @@
       "code": "",
       "type": "utility",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -615,7 +1444,8 @@
       "notes": "Storage room behind Lecture Room 4.",
       "photos": [],
       "cx": 726.0,
-      "cy": 785.0
+      "cy": 785.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lecture-room-4",
@@ -623,7 +1453,7 @@
       "code": "TAU SR 15 · E0-3-28",
       "type": "lecture",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -639,7 +1469,8 @@
         }
       ],
       "cx": 813.5,
-      "cy": 785.0
+      "cy": 785.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "east-lecture-top",
@@ -647,7 +1478,7 @@
       "code": "TAU SR 19 · 3-220 / 3-020",
       "type": "lecture",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -663,7 +1494,8 @@
         }
       ],
       "cx": 1587.5,
-      "cy": 341.0
+      "cy": 341.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "east-ahu",
@@ -671,7 +1503,7 @@
       "code": "East",
       "type": "utility",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -682,7 +1514,8 @@
       "notes": "Air Handling Unit room (east wing).",
       "photos": [],
       "cx": 1675.0,
-      "cy": 341.0
+      "cy": 341.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "digital-sys-lab",
@@ -690,7 +1523,7 @@
       "code": "3-217 / 3-021",
       "type": "lab",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -706,7 +1539,8 @@
         }
       ],
       "cx": 1622.5,
-      "cy": 423.0
+      "cy": 423.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "ind-auto-lab",
@@ -714,7 +1548,7 @@
       "code": "3-212 / 3-026",
       "type": "lab",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -730,7 +1564,8 @@
         }
       ],
       "cx": 1622.5,
-      "cy": 504.0
+      "cy": 504.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "east-mid-room",
@@ -738,7 +1573,7 @@
       "code": "",
       "type": "utility",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -749,7 +1584,8 @@
       "notes": "Room adjacent to mid-east staircase & Exam Hall 3 entrance.",
       "photos": [],
       "cx": 1657.5,
-      "cy": 571.0
+      "cy": 571.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "control-sys-lab2",
@@ -757,7 +1593,7 @@
       "code": "3-025",
       "type": "lab",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -773,7 +1609,8 @@
         }
       ],
       "cx": 1622.5,
-      "cy": 670.0
+      "cy": 670.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "east-lecture-bot",
@@ -781,7 +1618,7 @@
       "code": "TAU LR 18 · 3-027 / E0-3-60",
       "type": "lecture",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -797,7 +1634,8 @@
         }
       ],
       "cx": 1586.0,
-      "cy": 785.0
+      "cy": 785.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "east-store",
@@ -805,7 +1643,7 @@
       "code": "",
       "type": "utility",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -816,7 +1654,8 @@
       "notes": "Storage room behind TAU LR 18.",
       "photos": [],
       "cx": 1673.5,
-      "cy": 785.0
+      "cy": 785.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "exam-hall-4",
@@ -824,7 +1663,7 @@
       "code": "",
       "type": "balcony",
       "wing": "West Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -840,7 +1679,8 @@
         }
       ],
       "cx": 898.0,
-      "cy": 565.0
+      "cy": 565.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "exam-hall-3",
@@ -848,7 +1688,7 @@
       "code": "",
       "type": "balcony",
       "wing": "East Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -864,7 +1704,8 @@
         }
       ],
       "cx": 1502.0,
-      "cy": 565.0
+      "cy": 565.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "sw-offices-left",
@@ -872,7 +1713,7 @@
       "code": "SW",
       "type": "office",
       "wing": "SW Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -888,7 +1729,8 @@
         }
       ],
       "cx": 617.5,
-      "cy": 892.0
+      "cy": 892.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "sw-toilet",
@@ -896,7 +1738,7 @@
       "code": "SW (Women)",
       "type": "toilet",
       "wing": "SW Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -916,7 +1758,8 @@
         }
       ],
       "cx": 712.5,
-      "cy": 892.0
+      "cy": 892.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "sw-offices",
@@ -924,7 +1767,7 @@
       "code": "Academic Staff",
       "type": "office",
       "wing": "SW Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -940,7 +1783,8 @@
         }
       ],
       "cx": 685.0,
-      "cy": 952.0
+      "cy": 952.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "basic-circuits-lab",
@@ -948,7 +1792,7 @@
       "code": "Basic Circuits · 3-186 / 3-053",
       "type": "lab",
       "wing": "South Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -964,7 +1808,8 @@
         }
       ],
       "cx": 917.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "south-lecture-left",
@@ -972,7 +1817,7 @@
       "code": "TAU LR 16 · 3-188 / E0-3-36",
       "type": "lecture",
       "wing": "South Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -988,7 +1833,8 @@
         }
       ],
       "cx": 1092.5,
-      "cy": 912.5
+      "cy": 912.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "south-seminar-right",
@@ -996,7 +1842,7 @@
       "code": "TAU LR 17 · E0-3-46",
       "type": "lecture",
       "wing": "South Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1012,7 +1858,8 @@
         }
       ],
       "cx": 1307.5,
-      "cy": 912.5
+      "cy": 912.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "software-eng-lab",
@@ -1020,7 +1867,7 @@
       "code": "3-200 / 3-040",
       "type": "lab",
       "wing": "South Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1040,7 +1887,8 @@
         }
       ],
       "cx": 1482.5,
-      "cy": 926.5
+      "cy": 926.5,
+      "floorLabel": "Level 3"
     },
     {
       "id": "se-elevator",
@@ -1048,7 +1896,7 @@
       "code": "ELEVATOR",
       "type": "elevator",
       "wing": "SE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1064,7 +1912,8 @@
         }
       ],
       "cx": 1680.0,
-      "cy": 895.0
+      "cy": 895.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-203",
@@ -1072,7 +1921,7 @@
       "code": "3-203",
       "type": "office",
       "wing": "SE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1088,7 +1937,8 @@
         }
       ],
       "cx": 1770.0,
-      "cy": 895.0
+      "cy": 895.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-204",
@@ -1096,7 +1946,7 @@
       "code": "3-204",
       "type": "office",
       "wing": "SE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Academic Staff",
@@ -1112,7 +1962,8 @@
         }
       ],
       "cx": 1639.0,
-      "cy": 955.0
+      "cy": 955.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-207",
@@ -1120,7 +1971,7 @@
       "code": "3-207",
       "type": "office",
       "wing": "SE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": true,
       "title": "Associate Professor",
@@ -1136,7 +1987,8 @@
         }
       ],
       "cx": 1720.0,
-      "cy": 955.0
+      "cy": 955.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lec-3-206-208",
@@ -1144,7 +1996,7 @@
       "code": "3-035/36",
       "type": "office",
       "wing": "SE Wing",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1168,7 +2020,8 @@
         }
       ],
       "cx": 1796.0,
-      "cy": 955.0
+      "cy": 955.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "multimedia-lab",
@@ -1176,7 +2029,7 @@
       "code": "3-189 / 3-049",
       "type": "lab",
       "wing": "South Extension",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1192,7 +2045,8 @@
         }
       ],
       "cx": 1025.0,
-      "cy": 1043.0
+      "cy": 1043.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "lan-room",
@@ -1200,7 +2054,7 @@
       "code": "3-044 · E0 31",
       "type": "utility",
       "wing": "South Extension",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1220,7 +2074,8 @@
         }
       ],
       "cx": 1025.0,
-      "cy": 1126.0
+      "cy": 1126.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "south-toilet",
@@ -1228,7 +2083,7 @@
       "code": "South (Men)",
       "type": "toilet",
       "wing": "South Extension",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1244,7 +2099,8 @@
         }
       ],
       "cx": 1375.0,
-      "cy": 1011.0
+      "cy": 1011.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "south-east-util",
@@ -1252,7 +2108,7 @@
       "code": "",
       "type": "utility",
       "wing": "South Extension",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1263,7 +2119,8 @@
       "notes": "Utility room below South Emergency Staircase.",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1101.0
+      "cy": 1101.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "south-ahu",
@@ -1271,7 +2128,7 @@
       "code": "South",
       "type": "utility",
       "wing": "South Extension",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1282,7 +2139,8 @@
       "notes": "Air Handling Unit room (south extension).",
       "photos": [],
       "cx": 1375.0,
-      "cy": 1136.0
+      "cy": 1136.0,
+      "floorLabel": "Level 3"
     },
     {
       "id": "gpcl",
@@ -1290,7 +2148,7 @@
       "code": "3-192 / 3-050",
       "type": "lab",
       "wing": "South Extension",
-      "floor": "Level 3",
+      "floor": "l3",
       "block": "Block TAU (E0)",
       "isLecturer": false,
       "title": "",
@@ -1306,7 +2164,348 @@
         }
       ],
       "cx": 1200.0,
-      "cy": 1198.0
+      "cy": 1198.0,
+      "floorLabel": "Level 3"
+    },
+    {
+      "id": "l4-nw-lan",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "LAN",
+      "code": "L4 NW",
+      "type": "utility",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 NW LAN room above Exam Hall 4.",
+      "photos": [],
+      "cx": 759.0,
+      "cy": 166.0
+    },
+    {
+      "id": "l4-nw-toilet",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "TOILET",
+      "code": "L4 NW",
+      "type": "toilet",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 NW Toilet above Exam Hall 4.",
+      "photos": [],
+      "cx": 772.5,
+      "cy": 211.0
+    },
+    {
+      "id": "l4-exam-hall-4",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "EXAM HALL 4",
+      "code": "E0 Level 4",
+      "type": "exam",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Examination Hall 4 on Level 4 West Wing (direct access via Exam Hall 4 Stairs from Level 3 West Corridor).",
+      "photos": [],
+      "cx": 787.5,
+      "cy": 395.0
+    },
+    {
+      "id": "l4-eh4-lobby",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "EH4 STAIR LOBBY",
+      "code": "From E0L3",
+      "type": "balcony",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Stair lobby connecting Level 3 Exam Hall 4 Entrance up to Exam Hall 4 & CAD Lab.",
+      "photos": [],
+      "cx": 750.0,
+      "cy": 547.5
+    },
+    {
+      "id": "l4-cad-lab",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "COMPUTER AIDED DESIGN LAB (CAD LAB)",
+      "code": "E0 Level 4",
+      "type": "lab",
+      "wing": "West Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Mechanical & Manufacturing Labs",
+      "deptKey": "mae",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Computer Aided Design (CAD) Laboratory on Level 4 West Wing (accessible from SW staircase or Exam Hall 4 stairs).",
+      "photos": [],
+      "cx": 787.5,
+      "cy": 704.0
+    },
+    {
+      "id": "l4-sw-toilet",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "TOILET",
+      "code": "L4 SW",
+      "type": "toilet",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 Southwest restroom.",
+      "photos": [],
+      "cx": 762.5,
+      "cy": 892.0
+    },
+    {
+      "id": "l4-ne-lan",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "LAN",
+      "code": "L4 NE",
+      "type": "utility",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 NE LAN room above Exam Hall 3.",
+      "photos": [],
+      "cx": 1641.0,
+      "cy": 166.0
+    },
+    {
+      "id": "l4-ne-toilet",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "TOILET",
+      "code": "L4 NE",
+      "type": "toilet",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 NE Toilet above Exam Hall 3.",
+      "photos": [],
+      "cx": 1627.5,
+      "cy": 211.0
+    },
+    {
+      "id": "l4-exam-hall-3",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "EXAM HALL 3",
+      "code": "E0 Level 4",
+      "type": "exam",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Examination Hall 3 on Level 4 East Wing (direct access via Exam Hall 3 Stairs from Level 3 East Corridor).",
+      "photos": [],
+      "cx": 1612.5,
+      "cy": 395.0
+    },
+    {
+      "id": "l4-eh3-lobby",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "EH3 STAIR LOBBY",
+      "code": "From E0L3",
+      "type": "balcony",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Stair lobby connecting Level 3 Exam Hall 3 Entrance up to Exam Hall 3 & Conference Room C.",
+      "photos": [],
+      "cx": 1650.0,
+      "cy": 547.5
+    },
+    {
+      "id": "l4-conf-room-c",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "CONFERENCE ROOM C",
+      "code": "E0 Level 4",
+      "type": "lecture",
+      "wing": "East Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Conference Room C on Level 4 East Wing (directly accessible via Main Elevator / SE Staircase).",
+      "photos": [],
+      "cx": 1612.5,
+      "cy": 704.0
+    },
+    {
+      "id": "l4-elevator",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "LIFT",
+      "code": "ELEVATOR",
+      "type": "elevator",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Main Elevator (OKU step-free access to Level 4 Conference Room C & Lecturer Offices). Do not use in case of fire.",
+      "photos": [],
+      "cx": 1665.0,
+      "cy": 895.0
+    },
+    {
+      "id": "l4-lec-sw",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOMS (L4 SOUTH-WEST)",
+      "code": "E0 Level 4",
+      "type": "office",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 South-West Lecturer Office suite.",
+      "photos": [],
+      "cx": 937.5,
+      "cy": 926.5
+    },
+    {
+      "id": "l4-office-center",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "OFFICE (L4 CENTER)",
+      "code": "E0 Level 4",
+      "type": "admin",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "Administration",
+      "deptKey": "admin",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Central Office on Level 4 South Wing corridor.",
+      "photos": [],
+      "cx": 1200.0,
+      "cy": 894.0
+    },
+    {
+      "id": "l4-balcony",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "BALCONY",
+      "code": "L4 South",
+      "type": "balcony",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 South central balcony overlooking the South Courtyard.",
+      "photos": [],
+      "cx": 1200.0,
+      "cy": 976.0
+    },
+    {
+      "id": "l4-lec-se",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "LECTURER ROOMS (L4 SOUTH-EAST)",
+      "code": "E0 Level 4",
+      "type": "office",
+      "wing": "South Wing",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Level 4 South-East Lecturer Office suite, adjacent to Main Elevator & Rooftop Stair.",
+      "photos": [],
+      "cx": 1472.5,
+      "cy": 926.5
+    },
+    {
+      "id": "l4-south-annex",
+      "floor": "l4",
+      "floorLabel": "Level 4",
+      "block": "Block TAU (E0)",
+      "name": "SOUTH ROOF GALLERY / PLANT ROOM",
+      "code": "Restricted / Service",
+      "type": "utility",
+      "wing": "South Extension",
+      "isLecturer": false,
+      "title": "",
+      "dept": "",
+      "deptKey": "",
+      "consultation": "",
+      "directoryQuery": "",
+      "notes": "Upper-level service gallery above GPCL roof (not a general student corridor).",
+      "photos": [],
+      "cx": 1185.0,
+      "cy": 1186.0
     }
   ]
 }
