@@ -8,8 +8,9 @@ A lightweight, mobile-friendly, zero-download web application providing **4-floo
 
 ## Live Links
 
-- **Smart Navigator Web App:** https://irfanf248.github.io/gene-project-group-3/
-- **Printable A4 "You Are Here" QR Boards (6 Lobbies, L1–L4):** https://irfanf248.github.io/gene-project-group-3/qr-boards.html
+- **Smart Navigator Web App (Vercel):** https://naviappkoee0.vercel.app/
+- **Printable A4 "You Are Here" QR Boards (6 Lobbies, L1–L4):** https://naviappkoee0.vercel.app/qr-boards.html
+- **GitHub Pages Mirror:** https://irfanf248.github.io/gene-project-group-3/
 - **Modular Room & Lecturer Database:** [`rooms-data.json`](./rooms-data.json) *(152 mapped locations across Levels 1–4)*
 
 ---

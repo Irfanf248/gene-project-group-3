@@ -3024,7 +3024,12 @@
       "consultation": "",
       "directoryQuery": "",
       "notes": "Examination Hall 4 on Level 4 West Wing (direct access via Exam Hall 4 Stairs from Level 3 West Corridor).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/exam_hall_4.jpg",
+          "caption": "Exam Hall 4 Entrance (via Level 3 West Corridor Stairs)"
+        }
+      ],
       "cx": 787.5,
       "cy": 395.0
     },
@@ -3144,7 +3149,12 @@
       "consultation": "",
       "directoryQuery": "",
       "notes": "Examination Hall 3 on Level 4 East Wing (direct access via Exam Hall 3 Stairs from Level 3 East Corridor).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/exam_hall_3.jpg",
+          "caption": "Exam Hall 3 Entrance (via Level 3 East Corridor Stairs)"
+        }
+      ],
       "cx": 1612.5,
       "cy": 395.0
     },
