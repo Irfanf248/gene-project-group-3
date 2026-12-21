@@ -206,9 +206,83 @@
     background: #FFFFFF; color: #1E3A8A; font-size: 11px; font-weight: 800; cursor: pointer; white-space: nowrap;
   }
 
-  /* Floor Switcher (Right side) */
+  /* Stage Top Bar: Floating Location Search (left) + Live GPS Pill (right) */
+  .stage-top-bar {
+    position: absolute; top: 12px; left: 14px; right: 14px;
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    pointer-events: none; z-index: 23;
+  }
+  .quick-search {
+    pointer-events: auto; position: relative; flex: 0 1 356px; min-width: 0; max-width: 100%;
+  }
+  .quick-search.rtl { direction: rtl; }
+  .qs-box {
+    display: flex; align-items: center; gap: 8px;
+    background: rgba(255, 253, 248, 0.97); backdrop-filter: blur(10px);
+    border: 1.5px solid var(--border); border-radius: 12px;
+    padding: 0 10px 0 12px; height: 42px;
+    box-shadow: 0 8px 24px rgba(12, 59, 71, 0.14);
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .quick-search.rtl .qs-box { padding: 0 12px 0 10px; }
+  .qs-box:focus-within {
+    border-color: var(--teal); background: #FFFFFF;
+    box-shadow: 0 10px 28px rgba(12, 59, 71, 0.22);
+  }
+  .qs-icon { width: 16px; height: 16px; flex-shrink: 0; color: var(--teal); opacity: 0.85; }
+  .qs-box input {
+    flex: 1; min-width: 0; border: none; background: transparent; outline: none;
+    font-family: inherit; font-size: 13px; font-weight: 600; color: var(--ink);
+  }
+  .qs-box input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; display: none; }
+  .qs-box input::placeholder { color: var(--ink-muted); font-weight: 500; }
+  .qs-clear {
+    display: none; width: 24px; height: 24px; border-radius: 999px; border: none;
+    background: var(--paper); color: var(--ink-muted); font-size: 15px; line-height: 1;
+    cursor: pointer; flex-shrink: 0; place-items: center;
+  }
+  .qs-clear.show { display: grid; }
+  .qs-clear:hover { background: #E7E1D4; color: var(--ink); }
+  .qs-results {
+    display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0;
+    background: rgba(255, 253, 248, 0.99); backdrop-filter: blur(12px);
+    border: 1.5px solid var(--border); border-radius: 14px;
+    box-shadow: 0 18px 44px rgba(12, 59, 71, 0.24);
+    max-height: 340px; overflow-y: auto; padding: 6px; z-index: 35;
+  }
+  .qs-results.open { display: block; }
+  .qs-section-lbl {
+    padding: 5px 8px 4px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--ink-muted); display: flex; justify-content: space-between;
+  }
+  .qs-item {
+    display: flex; align-items: center; gap: 9px; padding: 7px 8px; border-radius: 10px;
+    cursor: pointer; border: 1px solid transparent;
+  }
+  .qs-item:hover, .qs-item.kbd-active { background: var(--brass-soft); border-color: #E8D5A8; }
+  .qs-badge {
+    width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0;
+    display: grid; place-items: center; font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px; font-weight: 800; background: var(--teal); color: #FCD34D;
+  }
+  .qs-badge.toilet-m { background: var(--male-bg); color: var(--male-fg); border: 1px solid #93C5FD; font-size: 13px; }
+  .qs-badge.toilet-f { background: var(--female-bg); color: var(--female-fg); border: 1px solid #F9A8D4; font-size: 13px; }
+  .qs-badge.surau { background: #D1FAE5; color: #065F46; }
+  .qs-badge.office { background: #EDE9FE; color: #5B21B6; }
+  .qs-meta { flex: 1; min-width: 0; }
+  .qs-name { font-size: 12.5px; font-weight: 700; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .qs-sub { font-size: 10.8px; color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+  .qs-route-btn {
+    padding: 5px 9px; border-radius: 8px; border: 1px solid var(--border);
+    background: #FFFFFF; color: var(--teal); font-size: 11px; font-weight: 800;
+    cursor: pointer; flex-shrink: 0; white-space: nowrap;
+  }
+  .qs-route-btn:hover { background: var(--teal); color: #FFFFFF; border-color: var(--teal); }
+  .qs-empty { padding: 14px 10px; text-align: center; font-size: 12px; color: var(--ink-muted); }
+
+  /* Floor Switcher (Right side, below stage top bar) */
   .floor-switcher {
-    position: absolute; top: 56px; right: 12px;
+    position: absolute; top: 62px; right: 14px;
     display: flex; flex-direction: column; gap: 5px;
     background: rgba(255, 253, 248, 0.96); backdrop-filter: blur(8px);
     padding: 6px; border-radius: 14px; border: 1.5px solid var(--border);
@@ -224,12 +298,12 @@
   .floor-btn.active { background: var(--teal); color: #FCD34D; border-color: var(--teal); }
   .floor-btn.has-route::after { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #38BDF8; margin-top: 3px; }
 
-  /* Live GPS Pill */
+  /* Live GPS Pill (Docked cleanly inside stage-top-bar right) */
   .geo-pill {
-    position: absolute; top: 12px; right: 12px; display: inline-flex; align-items: center; gap: 7px;
-    padding: 7px 12px; border-radius: 999px; background: rgba(255, 253, 248, 0.95);
+    pointer-events: auto; flex-shrink: 0; display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 13px; border-radius: 999px; background: rgba(255, 253, 248, 0.96);
     border: 1.5px solid var(--border); box-shadow: 0 8px 22px rgba(12, 59, 71, 0.12);
-    font-size: 12px; font-weight: 700; color: var(--ink); cursor: pointer; z-index: 19;
+    font-size: 12px; font-weight: 700; color: var(--ink); cursor: pointer; white-space: nowrap;
   }
   .geo-dot { width: 9px; height: 9px; border-radius: 50%; background: #94A3B8; }
   .geo-pill.at-e0 { border-color: #16A34A; background: #F0FDF4; color: #166534; }
@@ -429,10 +503,15 @@
     .btn-desktop-only { display: none; }
     .app-shell { height: calc(100vh - 56px); height: calc(100dvh - 56px); }
     .sidebar { width: 100%; max-width: 100%; }
-    #canvas-wrap { padding: 46px 54px 66px 8px; }
-    .floor-svg { max-height: calc(100dvh - 165px); }
-    .geo-pill { top: 8px; right: 8px; font-size: 11px; padding: 5px 10px; }
-    .floor-switcher { top: 46px; right: 8px; padding: 4px; gap: 4px; }
+    #canvas-wrap { padding: 54px 54px 66px 8px; }
+    .floor-svg { max-height: calc(100dvh - 172px); }
+    .stage-top-bar { top: 8px; left: 8px; right: 8px; gap: 6px; align-items: center; }
+    .quick-search { flex: 1 1 auto; }
+    .qs-box { height: 36px; padding: 0 8px 0 10px; border-radius: 10px; }
+    .qs-box input { font-size: 12px; }
+    .qs-results { width: calc(100vw - 16px); max-height: 52dvh; }
+    .geo-pill { font-size: 11px; padding: 7px 10px; }
+    .floor-switcher { top: 52px; right: 8px; padding: 4px; gap: 4px; }
     .floor-btn { width: 38px; height: 34px; font-size: 12px; }
     .oku-alert-banner {
       bottom: 62px; left: 10px; right: 10px; transform: none; max-width: none;
@@ -520,10 +599,25 @@
       <button class="oku-off-btn" id="oku-off-btn" data-i18n="okuSwitchStd">Switch to Standard</button>
     </div>
 
-    <button class="geo-pill" id="geo-pill" title="Check if you are at Block E0 KOE">
-      <span class="geo-dot"></span>
-      <span id="geo-pill-text" data-i18n="geoIdle">Check E0 GPS</span>
-    </button>
+    <!-- Top Floating Row: Quick Location Search Bar + Live GPS Pill -->
+    <div class="stage-top-bar">
+      <div class="quick-search" id="quick-search">
+        <div class="qs-box">
+          <svg class="qs-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+          </svg>
+          <input type="search" id="quick-search-input" placeholder="Search room, lab, lecturer, Surau..." autocomplete="off" aria-label="Search Block E0 locations" />
+          <button class="qs-clear" id="qs-clear" type="button" title="Clear search" aria-label="Clear search">×</button>
+        </div>
+        <div class="qs-results" id="qs-results" role="listbox" aria-label="Search suggestions"></div>
+      </div>
+
+      <button class="geo-pill" id="geo-pill" title="Check if you are at Block E0 KOE">
+        <span class="geo-dot"></span>
+        <span id="geo-pill-text" data-i18n="geoIdle">Check E0 GPS</span>
+      </button>
+    </div>
 
     <div class="floor-switcher" role="group" aria-label="Floor selector">
       <button class="floor-btn" data-floor="l4" title="Level 4">L4</button>
@@ -2375,6 +2469,8 @@
       btnDirectory: '☰ Directory', btnQrBoards: 'QR Boards', btnShare: 'Share',
       dirTitle: 'Block E0 Directory (L1–L4)',
       searchPlaceholder: 'Search room, lecturer, Surau, toilet...',
+      quickSearchPlaceholder: 'Search room, lab, lecturer, Surau...',
+      qsPopular: 'Quick Jump', qsMatches: (n) => `${n} Match${n === 1 ? '' : 'es'}`, qsNoMatch: 'No matching room or lecturer found.', qsRoute: '↱ Go',
       fAll: 'All', fLecturers: 'Lecturers', fLabs: 'Labs', fSurau: 'Surau', fExams: 'Exam Halls', fAdmin: 'Admin', fClasses: 'Classes',
       fMaleToilet: '♂ Male Toilet', fFemaleToilet: '♀ Female Toilet',
       flAll: 'All Floors (L1–L4)', btnCodeGuide: '? Codes', tapDoorHint: 'Tap to view on map',
@@ -2397,6 +2493,8 @@
       btnDirectory: '☰ Direktori', btnQrBoards: 'Papan QR', btnShare: 'Kongsi',
       dirTitle: 'Direktori Blok E0 (L1–L4)',
       searchPlaceholder: 'Cari bilik, pensyarah, Surau, tandas...',
+      quickSearchPlaceholder: 'Cari bilik, makmal, pensyarah, Surau...',
+      qsPopular: 'Pintas Pantas', qsMatches: (n) => `${n} Padanan`, qsNoMatch: 'Tiada bilik atau pensyarah ditemui.', qsRoute: '↱ Pergi',
       fAll: 'Semua', fLecturers: 'Pensyarah', fLabs: 'Makmal', fSurau: 'Surau', fExams: 'Dewan Exam', fAdmin: 'Pejabat', fClasses: 'Kuliah',
       fMaleToilet: '♂ Tandas Lelaki', fFemaleToilet: '♀ Tandas Wanita',
       flAll: 'Semua Aras (L1–L4)', btnCodeGuide: '? Kod', tapDoorHint: 'Tekan lihat di peta',
@@ -2419,6 +2517,8 @@
       btnDirectory: '☰ الدليل', btnQrBoards: 'رموز QR', btnShare: 'مشاركة',
       dirTitle: 'دليل المبنى E0 (L1–L4)',
       searchPlaceholder: 'ابحث عن غرفة أو محاضر أو مصلى أو دورة مياه...',
+      quickSearchPlaceholder: 'ابحث عن غرفة، مختبر، محاضر، مصلى...',
+      qsPopular: 'وصول سريع', qsMatches: (n) => `${n} نتيجة`, qsNoMatch: 'لم يتم العثور على غرفة أو محاضر مطابق.', qsRoute: '↱ توجيه',
       fAll: 'الكل', fLecturers: 'المحاضرون', fLabs: 'المختبرات', fSurau: 'المصلى', fExams: 'قاعات الامتحان', fAdmin: 'الإدارة', fClasses: 'القاعات',
       fMaleToilet: '♂ دورة مياه رجال', fFemaleToilet: '♀ دورة مياه نساء',
       flAll: 'جميع الطوابق (L1–L4)', btnCodeGuide: '؟ الرموز', tapDoorHint: 'اضغط للعرض',
@@ -2455,6 +2555,10 @@
   const dirList = document.getElementById('dir-list');
   const dirCountLabel = document.getElementById('dir-count-label');
   const searchInput = document.getElementById('search');
+  const quickSearchWrap = document.getElementById('quick-search');
+  const quickSearchInput = document.getElementById('quick-search-input');
+  const qsClearBtn = document.getElementById('qs-clear');
+  const qsResults = document.getElementById('qs-results');
   const floorFilter = document.getElementById('floor-filter');
   const drawer = document.getElementById('drawer');
   const dName = document.getElementById('d-name');
@@ -2518,11 +2622,14 @@
       if (typeof val === 'string') el.textContent = val;
     });
     searchInput.placeholder = t('searchPlaceholder');
+    quickSearchInput.placeholder = t('quickSearchPlaceholder');
     const isRtl = lang === 'ar';
     sidebar.classList.toggle('rtl', isRtl);
     drawer.classList.toggle('rtl', isRtl);
     navPanel.classList.toggle('rtl', isRtl);
+    quickSearchWrap.classList.toggle('rtl', isRtl);
     renderDirectory();
+    if (qsResults.classList.contains('open')) renderQuickSearch();
     if (currentRoomId) openRoom(currentRoomId, false);
     if (navToSel.value) renderRoute();
   }
@@ -2535,7 +2642,7 @@
     applyTransform();
   }, { passive: false });
   viewport.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('.map-controls') || e.target.closest('.drawer') || e.target.closest('.nav-panel') || e.target.closest('.geo-pill') || e.target.closest('.floor-switcher') || e.target.closest('.oku-alert-banner')) return;
+    if (e.target.closest('.map-controls') || e.target.closest('.drawer') || e.target.closest('.nav-panel') || e.target.closest('.stage-top-bar') || e.target.closest('.quick-search') || e.target.closest('.geo-pill') || e.target.closest('.floor-switcher') || e.target.closest('.oku-alert-banner')) return;
     activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (activePointers.size === 2) {
       const pts = Array.from(activePointers.values());
@@ -2582,7 +2689,139 @@
   };
   lightbox.onclick = () => lightbox.classList.remove('open');
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { lightbox.classList.remove('open'); guideModal.classList.remove('open'); closeDirectory(); }
+    if (e.key === 'Escape') { lightbox.classList.remove('open'); guideModal.classList.remove('open'); closeDirectory(); qsResults.classList.remove('open'); quickSearchInput.blur(); }
+  });
+
+  // === FLOATING QUICK LOCATION SEARCH BAR ===
+  const POPULAR_IDS = [
+    'l2-male-musolla', 'l2-female-musolla', 'l4-exam-hall-3', 'l4-exam-hall-4',
+    'gpcl', 'l1-lt1', 'l1-lt2', 'nw-toilet', 'ne-toilet', 'l2-dept-mae', 'l2-dept-mme'
+  ];
+  let qsActiveIdx = -1;
+
+  function scoreRoomMatch(r, q) {
+    const name = r.name.toLowerCase();
+    const code = (r.code || '').toLowerCase();
+    const hay = `${r.name} ${r.code} ${r.floor} ${r.floorLabel} ${r.wing} ${r.dept} ${r.email} ${r.notes} ${r.type === 'toilet-m' ? 'male toilet tandas lelaki' : ''} ${r.type === 'toilet-f' ? 'female toilet tandas wanita' : ''} ${r.type === 'surau' ? 'surau musolla prayer' : ''}`.toLowerCase();
+    if (!hay.includes(q)) return 0;
+    let s = 10;
+    if (name === q || code === q) s += 100;
+    else if (name.startsWith(q) || code.startsWith(q)) s += 55;
+    else if (name.includes(q)) s += 30;
+    else if (code.includes(q)) s += 25;
+    if (r.isLecturer) s += 8;
+    if (r.photos.length > 0) s += 4;
+    return s;
+  }
+
+  function closeQuickSearch() {
+    qsResults.classList.remove('open');
+    qsActiveIdx = -1;
+  }
+
+  function renderQuickSearch() {
+    const raw = quickSearchInput.value;
+    const q = raw.trim().toLowerCase();
+    qsClearBtn.classList.toggle('show', raw.length > 0);
+    qsActiveIdx = -1;
+
+    let items = [];
+    let headerText = '';
+    if (!q) {
+      items = POPULAR_IDS.map(id => ROOM_MAP[id]).filter(Boolean);
+      headerText = t('qsPopular');
+    } else {
+      const scored = [];
+      ROOMS.forEach(r => {
+        const sc = scoreRoomMatch(r, q);
+        if (sc > 0) scored.push({ r, sc });
+      });
+      scored.sort((a, b) => b.sc - a.sc || a.r.name.localeCompare(b.r.name));
+      items = scored.slice(0, 12).map(x => x.r);
+      headerText = I18N[currentLang].qsMatches(scored.length);
+    }
+
+    qsResults.innerHTML = '';
+    if (!items.length) {
+      qsResults.innerHTML = `<div class="qs-empty">${t('qsNoMatch')}</div>`;
+      qsResults.classList.add('open');
+      return;
+    }
+
+    const head = document.createElement('div');
+    head.className = 'qs-section-lbl';
+    head.innerHTML = `<span>${headerText}</span><span>L1–L4</span>`;
+    qsResults.appendChild(head);
+
+    items.forEach(r => {
+      const row = document.createElement('div');
+      row.className = 'qs-item';
+      row.dataset.id = r.id;
+      const badgeCls = ['toilet-m', 'toilet-f', 'surau', 'office'].includes(r.type) ? r.type : '';
+      const badgeTxt = r.type === 'toilet-m' ? '♂' : (r.type === 'toilet-f' ? '♀' : r.floor.toUpperCase());
+      const subParts = [r.floor.toUpperCase()];
+      if (r.code) subParts.push(r.code);
+      if (r.email) subParts.push(r.email);
+      else subParts.push(r.wing);
+      row.innerHTML = `
+        <div class="qs-badge ${badgeCls}">${badgeTxt}</div>
+        <div class="qs-meta">
+          <div class="qs-name">${r.name}</div>
+          <div class="qs-sub">${subParts.join(' · ')}</div>
+        </div>
+        <button class="qs-route-btn" type="button" title="Shortest route here">${t('qsRoute')}</button>
+      `;
+      row.querySelector('.qs-route-btn').onclick = (ev) => {
+        ev.stopPropagation();
+        closeQuickSearch();
+        quickSearchInput.blur();
+        navToSel.value = r.id;
+        if (gpsState.active && gpsState.nearestNode) navFromSel.value = 'gps';
+        navPanel.classList.add('open'); navPanel.classList.remove('minimized'); navMinBtn.textContent = '▾ Hide';
+        drawer.classList.remove('open');
+        renderRoute();
+      };
+      row.onclick = () => {
+        quickSearchInput.value = r.name;
+        qsClearBtn.classList.add('show');
+        closeQuickSearch();
+        quickSearchInput.blur();
+        openRoom(r.id);
+      };
+      qsResults.appendChild(row);
+    });
+    qsResults.classList.add('open');
+  }
+
+  quickSearchInput.addEventListener('focus', renderQuickSearch);
+  quickSearchInput.addEventListener('input', renderQuickSearch);
+  quickSearchInput.addEventListener('keydown', (e) => {
+    const rows = Array.from(qsResults.querySelectorAll('.qs-item'));
+    if (!rows.length) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      qsActiveIdx = (qsActiveIdx + 1) % rows.length;
+      rows.forEach((el, i) => el.classList.toggle('kbd-active', i === qsActiveIdx));
+      rows[qsActiveIdx].scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      qsActiveIdx = (qsActiveIdx - 1 + rows.length) % rows.length;
+      rows.forEach((el, i) => el.classList.toggle('kbd-active', i === qsActiveIdx));
+      rows[qsActiveIdx].scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      const target = rows[qsActiveIdx >= 0 ? qsActiveIdx : 0];
+      if (target) target.click();
+    }
+  });
+  qsClearBtn.onclick = () => {
+    quickSearchInput.value = '';
+    qsClearBtn.classList.remove('show');
+    renderQuickSearch();
+    quickSearchInput.focus();
+  };
+  document.addEventListener('pointerdown', (e) => {
+    if (!e.target.closest('#quick-search')) closeQuickSearch();
   });
 
   function matchesFilter(room, filter) {
