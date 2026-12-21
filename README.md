@@ -17,13 +17,17 @@ A lightweight, mobile-friendly, zero-download web application providing **4-floo
 
 ## Key Features (Driven by Stakeholder Survey, *n* = 35)
 
-- **Complete 4-Floor Interactive Map (`L1` · `L2` · `L3` · `L4`):**
-  - **Level 1 (Ground):** Lecture Theatre 1 & 2 (LT1/LT2), INHART, Main Foyer & Reception (Gate 1), Control Room (MFAP), Robotics & Automation Lab, Tool & Die Lab, Mechanical IoT Lab, Thermal Science Labs, I.C. Engine Room, CIM Lab, Production Lab, Materials Testing & Materials Labs, Rooms `E0-1-09`–`E0-1-22`, Central Gazebo, **Gates 1–9**, and **Assembly Area No. 5**.
+- **Complete 4-Floor Interactive Map (`L1` · `L2` · `L3` · `L4`) & Slide-Out Directory:**
+  - Full-screen map on both desktop and mobile — click **`☰ Directory`** anytime to search and filter all 152 locations.
+  - **Level 1 (Ground):** Lecture Theatre 1 & 2 (LT1/LT2), INHART, Main Foyer & Reception (Gate 1), Control Room (MFAP), Robotics & Automation Lab, Tool & Die Lab, Mechanical IoT Lab, Thermal Science Labs, I.C. Engine Room, CIM Lab, Production Lab, Materials Testing & Materials Labs, Rooms `E0-1-09`–`E0-1-22`, Central Gazebo, and **Gates 1–9**.
   - **Level 2:** **Male & Female Musolla (Surau)**, **Dept. of Mechanical & Aerospace Engineering (MAE)**, **Dept. of Manufacturing & Material Engineering (MME)**, **Finance Department (FZ1)**, **LeaDS Office**, Postgraduate Common Rooms (Brother & Sister), Metrology Lab, Machine Vision Lab, Metalography Lab, Dark Room, Electromechanical System Lab, Industrial Lab, and North Foyer/Bridge.
-  - **Level 3:** Engineering Labs (GPCL `3-192`, Software Engineering `3-200`, Multimedia `3-189`, Basic Circuits `3-186`, Analog Electronics `3-177`, Digital System `3-217`, Control System Lab 1 & 2, Mechatronics System Design `3-235`, Instrumentation `3-155`, Biomechatronics Research `3-069`, Power Electronic / ISEL), Lecture & Seminar Rooms (`TAU SR 12`–`TAU SR 19`), Exam Hall 3 & 4 entrances, and **named Lecturer Office suites** (NE `3-006`–`3-017` & SE `3-203`–`3-208`) with **50 enhanced real front-door photos**.
+  - **Level 3:** Engineering Labs (GPCL `3-192`, Software Engineering `3-200`, Multimedia `3-189`, Basic Circuits `3-186`, Analog Electronics `3-177`, Digital System `3-217`, Control System Lab 1 & 2, Mechatronics System Design `3-235`, Instrumentation `3-155`, Biomechatronics Research `3-069`, Power Electronic / ISEL), Lecture & Seminar Rooms (`TAU SR 12`–`TAU SR 19`), Exam Hall 3 & 4 entrances, and **named Lecturer Office suites** (NE `3-006`–`3-017` & SE `3-203`–`3-208`) with **direct `@iium.edu.my` email buttons, Official IIUM Staff Directory links, and 50 enhanced real front-door photos**.
   - **Level 4:** **Exam Hall 3**, **Exam Hall 4**, **Computer Aided Design (CAD) Lab**, **Conference Room C**, Exam Hall 3/4 stair lobbies, and Level 4 Lecturer Rooms & Central Office.
-- **Multi-Floor Corridor Routing & ♿ OKU Lift Mode:**
-  - Shortest-path Dijkstra routing across all 4 levels via stairs or **step-free Main Elevator only** (`♿ OKU` mode, requested by 88.6% of respondents) with animated corridor paths, distance/time estimates, and floor-jump buttons.
+- **Gender-Differentiated Toilets (`♂ Male` vs `♀ Female`):**
+  - Color-coded across the floorplan and directory filter chips: **Blue (`♂ Male Toilet`)** and **Pink (`♀ Female Toilet`)** so students and visitors immediately find the right restroom on every floor.
+- **Single Shortest-Path Routing & Unmistakable ♿ OKU / Wheelchair Mode:**
+  - Computes and draws **one clean shortest route** via Dijkstra's algorithm with collapsible, icon-guided turn-by-turn step cards, distance/ETA summary, and floor-jump buttons.
+  - Clear **`Standard Route` vs `♿ OKU / Wheelchair (Lift Only · No Stairs)`** segmented toggle + high-visibility blue **`♿ OKU / WHEELCHAIR MODE`** banner with one-tap `Switch to Standard` so regular users never confuse OKU routing with standard routing.
 - **QR Code "You Are Here" Localization:**
   - Scanning lobby QR codes (`?from=l1:n-gate1`, `?from=l3:se-corner&oku=1`, etc.) drops a pulsing **YOU ARE HERE** pin and sets the starting point automatically.
 - **Live Block E0 GPS Geofencing:**
@@ -32,9 +36,9 @@ A lightweight, mobile-friendly, zero-download web application providing **4-floo
   - Instant switching between English, Bahasa Melayu, and Arabic (with RTL panel support, requested by 68.6% of respondents).
 - **Direct Room Sharing:**
   - Every room and lecturer card supports deep links (`?room=...`) with one-click **Copy Room Link** and **Share on WhatsApp**.
-- **Safety, Ethics & Privacy Compliance:**
-  - **OSHA 1994:** Highlights fire escape routes, emergency staircases, Assembly Area No. 5, restricted plant/HV rooms, and **"Do Not Use Lift in Case of Fire"** notices.
-  - **PDPA 2010:** Displays only official room numbers, departments, public corridor door photos, and links to the official IIUM staff directory (no personal phone numbers).
+- **Privacy & Accessibility Compliance:**
+  - **PDPA 2010:** Displays only official room numbers, departments, official `@iium.edu.my` work emails, official IIUM staff directory links, and public corridor door photos (no personal phone numbers).
+  - **Barrier-Free Access:** Dedicated OKU / Wheelchair Lift-Only routing mode clearly separated from standard stair-and-lift routing.
 
 ---
 
@@ -70,4 +74,4 @@ gene-project-group-3/
 
 To add or edit rooms, lecturer names, consultation notes, or door photos:
 1. Update the room entry in `rooms-data.json` / `index.html` and drop any new `.jpg` door photo into `photos/`.
-2. Commit and push to `main` — GitHub Pages automatically redeploys within ~1 minute at **RM 0.00** hosting cost.
+2. Commit and push to `main` — Vercel (`https://naviappkoee0.vercel.app/`) and GitHub Pages automatically redeploy within ~1 minute at **RM 0.00** hosting cost.
