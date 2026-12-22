@@ -28,7 +28,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Lecture Theatre 2 (LT2) on Block E0 Level 1 West Annex, accessible via Gate 3 Plaza or Gate 2/4.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_lt2.jpg",
+          "caption": "Lecture Theatre 2 (LT2) Signage & Entrance (via Gate 3)"
+        }
+      ],
       "cx": 487.5,
       "cy": 417.5
     },
@@ -49,7 +54,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Covered foyer plaza between Lecture Theatre 1 & Lecture Theatre 2 connecting directly to Gate 3.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_lt_plaza.jpg",
+          "caption": "LT1 / LT2 Central Plaza & Steps (Gate 3 Access)"
+        }
+      ],
       "cx": 487.5,
       "cy": 561.0
     },
@@ -70,7 +80,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Lecture Theatre 1 (LT1) on Block E0 Level 1 West Annex, adjacent to Gate 4 & LT Plaza.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_lt1.jpg",
+          "caption": "Lecture Theatre 1 (LT1) Signage & Entrance (via Gate 3)"
+        }
+      ],
       "cx": 487.5,
       "cy": 704.5
     },
@@ -90,8 +105,13 @@
       "directoryUrl": "https://kulliyyah.iium.edu.my/inhart/",
       "directoryLabel": "INHART Official Website (IIUM)",
       "consultation": "",
-      "notes": "International Institute for Halal Research and Training (INHART) on Level 1 NW Wing (near Gate 2).",
-      "photos": [],
+      "notes": "International Institute for Halal Research and Training (INHART) main glass entrance on Level 1 North-West Wing.",
+      "photos": [
+        {
+          "src": "photos/l1_inhart.jpg",
+          "caption": "INHART Main Glass Entrance (Level 1 NW)"
+        }
+      ],
       "cx": 685.0,
       "cy": 157.5
     },
@@ -112,7 +132,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 1 Northwest Male Toilet next to INHART & Gate 2.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_nw_toilet.jpg",
+          "caption": "Level 1 NW Male Toilet & Water Dispenser (near Gate 2)"
+        }
+      ],
       "cx": 712.5,
       "cy": 239.0
     },
@@ -122,7 +147,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "MECHANICAL IOT LAB",
-      "code": "L1 North",
+      "code": "1-048 / 1-43 · North",
       "type": "lab",
       "wing": "North Wing",
       "isLecturer": false,
@@ -133,7 +158,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Mechanical IoT Laboratory on Level 1 North Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_mech_iot.jpg",
+          "caption": "Mechanical IoT Lab Door & Plaque (1-048 / 1-43)"
+        }
+      ],
       "cx": 867.5,
       "cy": 182.5
     },
@@ -143,7 +173,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "THERMAL SCIENCE LAB 2",
-      "code": "L1 North",
+      "code": "1-3 · L1 North",
       "type": "lab",
       "wing": "North Wing",
       "isLecturer": false,
@@ -154,7 +184,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Thermal Science Lab 2 on Level 1 North Wing, next to Reception.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_thermal_lab2.jpg",
+          "caption": "Thermal Science Lab 2 Front Door (1-3)"
+        }
+      ],
       "cx": 1002.5,
       "cy": 182.5
     },
@@ -217,7 +252,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Main Fire Alarm Control Room (MFAP) beside Gate 1 Foyer.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_control_mfap.jpg",
+          "caption": "Control Room MFAP Door (Level 1 North Foyer)"
+        }
+      ],
       "cx": 1311.0,
       "cy": 237.5
     },
@@ -227,7 +267,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "ROBOTICS & AUTOMATION LAB",
-      "code": "L1 North-East",
+      "code": "1-003 / 1-58 · NE",
       "type": "lab",
       "wing": "North Wing",
       "isLecturer": false,
@@ -237,8 +277,17 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Robotics & Automation Laboratory on Level 1 North-East Wing.",
-      "photos": [],
+      "notes": "Robotics & Automation Laboratory (Room 1-003 / 1-58, Level 1 North-East). Lab Coordinator: Dr. Ahmad Imran bin Ibrahim (imrani@iium.edu.my).",
+      "photos": [
+        {
+          "src": "photos/l1_robotics_door.jpg",
+          "caption": "Robotics & Automation Laboratory Entrance (1-003 / 1-58)"
+        },
+        {
+          "src": "photos/l1_robotics_board.jpg",
+          "caption": "Robotics & Automation Lab Coordinator & Staff Board"
+        }
+      ],
       "cx": 1462.5,
       "cy": 182.5
     },
@@ -248,7 +297,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "TOOL & DIE LAB",
-      "code": "L1 NE · Gate 9",
+      "code": "1-004 / 1-56 · NE",
       "type": "lab",
       "wing": "NE Wing",
       "isLecturer": false,
@@ -258,8 +307,17 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Tool & Die Laboratory on Level 1 NE Corner (near Gate 9).",
-      "photos": [],
+      "notes": "Tool & Die Laboratory (Room 1-004 / 1-56, Level 1 North-East). Lab Coordinator: Prof. Dr. Nor Khairusshima Muhamad Khairussaleh (norkhairusshima@iium.edu.my).",
+      "photos": [
+        {
+          "src": "photos/l1_tool_die_door.jpg",
+          "caption": "Tool & Die Laboratory Front Door (1-004)"
+        },
+        {
+          "src": "photos/l1_tool_die_sign.jpg",
+          "caption": "Tool & Die Lab Signage & Coordinator Info (1-56)"
+        }
+      ],
       "cx": 1702.5,
       "cy": 157.5
     },
@@ -280,7 +338,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 1 Northeast Female Toilet next to Tool & Die Lab & Gate 9.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_ne_toilet.jpg",
+          "caption": "Level 1 NE Female Toilet Entrance (near Gate 9)"
+        }
+      ],
       "cx": 1692.5,
       "cy": 239.0
     },
@@ -311,7 +374,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "E0-1-09",
-      "code": "Level 1 West",
+      "code": "1-9 · E0-1-09",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -322,7 +385,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Room E0-1-09 on Level 1 West Corridor.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_09.jpg",
+          "caption": "Room E0-1-09 (1-9) Front Door — Level 1 West Wing"
+        }
+      ],
       "cx": 805.0,
       "cy": 334.0
     },
@@ -332,7 +400,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "E0-1-10",
-      "code": "Level 1 West",
+      "code": "1-10 · E0-1-10",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -343,7 +411,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Room E0-1-10 on Level 1 West Corridor.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_10.jpg",
+          "caption": "Room E0-1-10 (1-10) Front Door — Level 1 West Wing"
+        }
+      ],
       "cx": 777.5,
       "cy": 412.0
     },
@@ -353,7 +426,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "E0-1-13",
-      "code": "Level 1 West",
+      "code": "E0-1-13 · West",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -364,7 +437,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Room E0-1-13 directly north of Gate 3.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_13.jpg",
+          "caption": "Room E0-1-13 Entrance (Pull Door) — Level 1 West Wing"
+        }
+      ],
       "cx": 805.0,
       "cy": 490.0
     },
@@ -385,7 +463,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Gate 3 walkway connecting the Central Courtyard directly to Lecture Theatre 1 & Lecture Theatre 2.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_gate3_gazebo.jpg",
+          "caption": "Gate 3 Passage Looking Out to Central Courtyard Gazebo"
+        }
+      ],
       "cx": 777.5,
       "cy": 555.0
     },
@@ -394,8 +477,8 @@
       "floor": "l1",
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
-      "name": "E0-1-14",
-      "code": "Level 1 West",
+      "name": "TAU LR 4 (E0-1-14)",
+      "code": "1-21 / 1-040 · E0-1-14",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -405,8 +488,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Room E0-1-14 directly south of Gate 3.",
-      "photos": [],
+      "notes": "Lecture Room TAU LR 4 / E0-1-14 (IULA Classroom, code 1-21 / 1-040) on Level 1 West Wing.",
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_14_lr4.jpg",
+          "caption": "TAU LR 4 / E0-1-14 Front Door (1-21 / 1-040)"
+        }
+      ],
       "cx": 805.0,
       "cy": 619.0
     },
@@ -416,7 +504,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "E0-1-15",
-      "code": "Level 1 West",
+      "code": "1-22 · E0-1-15",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -427,7 +515,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Room E0-1-15 on Level 1 West Corridor.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_15.jpg",
+          "caption": "Room E0-1-15 (1-22) Front Door — Level 1 West Wing"
+        }
+      ],
       "cx": 777.5,
       "cy": 698.0
     },
@@ -458,7 +551,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "E0-1-16",
-      "code": "Level 1 West",
+      "code": "1-23 · E0-1-16",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -469,7 +562,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Room E0-1-16 near Gate 4 & SW Staircase.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_16.jpg",
+          "caption": "Room E0-1-16 (1-23) Front Door — Level 1 West Wing"
+        }
+      ],
       "cx": 805.0,
       "cy": 786.0
     },
@@ -500,7 +598,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "CIM LAB",
-      "code": "L1 East",
+      "code": "E0-1-007 · East",
       "type": "lab",
       "wing": "East Wing",
       "isLecturer": false,
@@ -510,8 +608,17 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Computer Integrated Manufacturing (CIM) Laboratory on Level 1 East Wing.",
-      "photos": [],
+      "notes": "Computer Integrated Manufacturing (CIM) Laboratory (E0-1-007, Level 1 East Wing). Lab Coordinators: Asst. Prof. Dr. Suhaily bt. Mokhtar (suhailymokhtar@iium.edu.my) & Assoc. Prof. Dr. Khairusshima Muhamad Khairussaleh (norkhairusshima@iium.edu.my).",
+      "photos": [
+        {
+          "src": "photos/l1_cim_door.jpg",
+          "caption": "Computer Integrated Manufacturing (CIM) Lab Door (E0-1-007)"
+        },
+        {
+          "src": "photos/l1_cim_board.jpg",
+          "caption": "CIM Lab Contact Details & Staff Board (E0-1-007)"
+        }
+      ],
       "cx": 1622.5,
       "cy": 441.0
     },
@@ -542,7 +649,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "PRODUCTION LAB",
-      "code": "L1 East",
+      "code": "E0-1-010 · East",
       "type": "lab",
       "wing": "East Wing",
       "isLecturer": false,
@@ -552,8 +659,17 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Production Laboratory on Level 1 East Wing, adjacent to Gate 7 & Main Elevator.",
-      "photos": [],
+      "notes": "Production Laboratory (E0-1-010, Level 1 East Wing). Lab Coordinators: Assoc. Prof. Dr. Nor Farah Huda bt. Abd Halim (farahudahalim@iium.edu.my) & Assoc. Prof. Dr. Azhar Hajar bt. Zainal.",
+      "photos": [
+        {
+          "src": "photos/l1_prod_door.jpg",
+          "caption": "Production Laboratory Front Door (E0-1-010)"
+        },
+        {
+          "src": "photos/l1_prod_board.jpg",
+          "caption": "Production Laboratory Contact Details Board (E0-1-010)"
+        }
+      ],
       "cx": 1622.5,
       "cy": 709.0
     },
@@ -573,8 +689,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 1 Southwest Male Toilet near Gate 4.",
-      "photos": [],
+      "notes": "Brother's Toilet (Male Restroom) at Level 1 South-West corner near Gate 4 and Thermal Science Lab.",
+      "photos": [
+        {
+          "src": "photos/l1_sw_toilet.jpg",
+          "caption": "Level 1 SW Male Toilet (Brother's Toilet) Entrance"
+        }
+      ],
       "cx": 757.5,
       "cy": 891.0
     },
@@ -584,7 +705,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "THERMAL SCIENCE LAB",
-      "code": "L1 South-West",
+      "code": "1-27 · L1 SW",
       "type": "lab",
       "wing": "SW Wing",
       "isLecturer": false,
@@ -595,7 +716,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Thermal Science Laboratory on Level 1 South-West Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_thermal_lab.jpg",
+          "caption": "Thermal Science Lab Front Door (1-27)"
+        }
+      ],
       "cx": 785.0,
       "cy": 951.0
     },
@@ -626,7 +752,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "E0-1-21",
-      "code": "L1 South",
+      "code": "1-029 · E0-1-21",
       "type": "lecture",
       "wing": "South Wing",
       "isLecturer": false,
@@ -637,7 +763,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Room E0-1-21 west of South Extension entrance.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_e0_1_21.jpg",
+          "caption": "Room E0-1-21 (1-029) Front Door — Level 1 South Wing"
+        }
+      ],
       "cx": 1100.0,
       "cy": 912.5
     },
@@ -646,8 +777,8 @@
       "floor": "l1",
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
-      "name": "E0-1-22",
-      "code": "L1 South",
+      "name": "E0-1-22 / HSE Operation Room",
+      "code": "1-017 / 1-41 · E0-1-24",
       "type": "lecture",
       "wing": "South Wing",
       "isLecturer": false,
@@ -657,8 +788,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Room E0-1-22 east of South Extension entrance.",
-      "photos": [],
+      "notes": "Room E0-1-22 / HSE Operation Room (1-017 / 1-41 / E0-1-24) on Level 1 South Wing east of the South Courtyard.",
+      "photos": [
+        {
+          "src": "photos/l1_hse_e0_1_24.jpg",
+          "caption": "HSE Operation Room / E0-1-24 Door (1-017 / 1-41)"
+        }
+      ],
       "cx": 1300.0,
       "cy": 912.5
     },
@@ -668,7 +804,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "MATERIALS TESTING LAB",
-      "code": "L1 South-East",
+      "code": "1-42 · L1 SE",
       "type": "lab",
       "wing": "South Wing",
       "isLecturer": false,
@@ -679,7 +815,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Materials Testing Laboratory on Level 1 South-East Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_mat_testing.jpg",
+          "caption": "Materials Testing Laboratory Door & Info Board (1-42)"
+        }
+      ],
       "cx": 1462.5,
       "cy": 926.5
     },
@@ -700,7 +841,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Main Elevator Ground-Floor Lobby (OKU step-free access to Levels 2, 3 & 4). Adjacent to Gate 7.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_elevator.jpg",
+          "caption": "Level 1 Main Elevator / Lift Lobby (SE Corner, Step-Free OKU)"
+        }
+      ],
       "cx": 1675.0,
       "cy": 895.0
     },
@@ -742,7 +888,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Materials Store on Level 1 SE corner, adjacent to Gate 7.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_mat_store.jpg",
+          "caption": "Materials Store Double Doors (Level 1 SE · Gate 7)"
+        }
+      ],
       "cx": 1682.5,
       "cy": 955.0
     },
@@ -752,7 +903,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "MATERIALS LAB",
-      "code": "L1 South Ext",
+      "code": "1-31 · South Ext",
       "type": "lab",
       "wing": "South Extension",
       "isLecturer": false,
@@ -763,7 +914,16 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Materials Laboratory on Level 1 South Extension (west side).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_materials_door.jpg",
+          "caption": "Materials Laboratory Entrance Corridor & Door (1-31)"
+        },
+        {
+          "src": "photos/l1_materials_sign.jpg",
+          "caption": "Materials Laboratory Plaque & Guidelines (1-31)"
+        }
+      ],
       "cx": 1022.5,
       "cy": 1071.0
     },
@@ -784,7 +944,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Chiller Plant Room (restricted mechanical facility — authorized personnel only; OSHA 1994).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_chiller_plant.jpg",
+          "caption": "Chiller Plant Room Double Doors (Level 1 South Extension)"
+        }
+      ],
       "cx": 1057.5,
       "cy": 1198.0
     },
@@ -804,8 +969,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 1 South Extension Female Toilet next to Gate 6.",
-      "photos": [],
+      "notes": "Sister's Toilet (Female Restroom) in Level 1 South Extension near Gate 6.",
+      "photos": [
+        {
+          "src": "photos/l1_s_toilet.jpg",
+          "caption": "Level 1 South Female Toilet (Sister's Toilet) Entrance"
+        }
+      ],
       "cx": 1375.0,
       "cy": 1011.0
     },
@@ -815,7 +985,7 @@
       "floorLabel": "Level 1 (Ground)",
       "block": "Block TAU (E0)",
       "name": "FIRE PUMP / TRANSF. 2",
-      "code": "Restricted Plant",
+      "code": "1-022 · South Ext",
       "type": "utility",
       "wing": "South Extension",
       "isLecturer": false,
@@ -826,7 +996,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Fire Pump Room & Transformer 2 (restricted high-voltage / plant area — OSHA 1994).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l1_fire_pump.jpg",
+          "caption": "Fire Fighting Pump Room Door (1-022)"
+        }
+      ],
       "cx": 1375.0,
       "cy": 1118.0
     },

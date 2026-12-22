@@ -19,7 +19,7 @@ A lightweight, mobile-friendly, zero-download web application providing **4-floo
 
 - **Complete 4-Floor Interactive Map (`L1` · `L2` · `L3` · `L4`) & Slide-Out Directory:**
   - Full-screen map on both desktop and mobile — click **`☰ Directory`** anytime to search and filter all 152 locations.
-  - **Level 1 (Ground):** Lecture Theatre 1 & 2 (LT1/LT2), INHART, Main Foyer & Reception (Gate 1), Control Room (MFAP), Robotics & Automation Lab, Tool & Die Lab, Mechanical IoT Lab, Thermal Science Labs, I.C. Engine Room, CIM Lab, Production Lab, Materials Testing & Materials Labs, Rooms `E0-1-09`–`E0-1-22`, Central Gazebo, and **Gates 1–9**.
+  - **Level 1 (Ground):** Lecture Theatre 1 & 2 (LT1/LT2), INHART, Main Foyer & Reception (Gate 1), Control Room (MFAP), Robotics & Automation Lab (`1-003`), Tool & Die Lab (`1-004`), Mechanical IoT Lab (`1-048`), Thermal Science Labs, I.C. Engine Room, CIM Lab (`E0-1-007`), Production Lab (`E0-1-010`), Materials Testing (`1-42`) & Materials Labs (`1-31`), Rooms `E0-1-09`–`E0-1-22` (`TAU LR 4` / HSE Operation Room), Central Gazebo, **Gates 1–9**, and **36 real front-door & lab board photos**.
   - **Level 2:** **Male & Female Musolla (Surau)**, **Dept. of Mechanical & Aerospace Engineering (MAE)**, **Dept. of Manufacturing & Material Engineering (MME)**, **Finance Department (FZ1)**, **LeaDS Office**, Postgraduate Common Rooms (Brother & Sister), Metrology Lab, Machine Vision Lab, Metalography Lab, Dark Room, Electromechanical System Lab, Industrial Lab, and North Foyer/Bridge.
   - **Level 3:** Engineering Labs (GPCL `3-192`, Software Engineering `3-200`, Multimedia `3-189`, Basic Circuits `3-186`, Analog Electronics `3-177`, Digital System `3-217`, Control System Lab 1 & 2, Mechatronics System Design `3-235`, Instrumentation `3-155`, Biomechatronics Research `3-069`, Power Electronic / ISEL), Lecture & Seminar Rooms (`TAU SR 12`–`TAU SR 19`), Exam Hall 3 & 4 entrances, and **named Lecturer Office suites** (NE `3-006`–`3-017` & SE `3-203`–`3-208`) with **direct `@iium.edu.my` email buttons, Official IIUM Staff Directory links, and 50 enhanced real front-door photos**.
   - **Level 4:** **Exam Hall 3**, **Exam Hall 4**, **Computer Aided Design (CAD) Lab**, **Conference Room C**, Exam Hall 3/4 stair lobbies, and Level 4 Lecturer Rooms & Central Office.
@@ -50,7 +50,7 @@ gene-project-group-3/
 ├── qr-boards.html     # Printable A4 "You Are Here" QR sticker generator (6 lobbies)
 ├── rooms-data.json    # Structured room & lecturer database (152 entries)
 ├── manifest.json      # PWA manifest (Add to Home Screen support)
-├── photos/            # 50 enhanced real front-door landmark photos
+├── photos/            # 86 enhanced real front-door landmark photos (Levels 1, 3 & 4)
 └── README.md          # Project overview & setup guide
 ```
 
