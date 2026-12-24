@@ -1127,7 +1127,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 2 North central foyer & connecting bridge, flanked by twin emergency staircases.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_dir_board.jpg",
+          "caption": "Official Block TAU (E0) Level 2 Directory Board (North Foyer)"
+        }
+      ],
       "cx": 1212.5,
       "cy": 160.0
     },
@@ -1147,31 +1152,223 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Lean Development and Sustainability Office (LeaDS) on Level 2 North-East Wing.",
-      "photos": [],
+      "notes": "Lean Development and Sustainability Office (LeaDS) glass entrance on Level 2 North Wing.",
+      "photos": [
+        {
+          "src": "photos/l2_leads.jpg",
+          "caption": "Lean Development & Sustainability Office (LeaDS) Entrance"
+        }
+      ],
       "cx": 1465.0,
       "cy": 182.5
     },
     {
-      "id": "l2-ne-offices",
+      "id": "l2-lec-2-003",
       "floor": "l2",
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
-      "name": "LECTURER ROOMS (NE WING)",
-      "code": "L2 NE",
+      "name": "Dr. Mohamed bin Abd. Rahman",
+      "code": "2-003/2-150",
       "type": "office",
       "wing": "NE Wing",
-      "isLecturer": false,
-      "title": "",
-      "dept": "",
+      "isLecturer": true,
+      "title": "Academic Staff",
+      "dept": "Mechanical & Aerospace Engineering",
+      "email": "mrahman@iium.edu.my",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Mohamed+Abd+Rahman",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Refer to office door notice or email for appointment",
+      "notes": "Office of Dr. Mohamed bin Abd. Rahman (2-003 / 2-150) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_003.jpg",
+          "caption": "Office Door — Dr. Mohamed bin Abd. Rahman (2-003 / 2-150)"
+        }
+      ],
+      "cx": 1607.0,
+      "cy": 128.5
+    },
+    {
+      "id": "l2-lec-2-005",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Prof. Dato' Dr. Ahmad Faris Ismail",
+      "code": "2-005/2-149",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "email": "faris@iium.edu.my",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Ahmad+Faris+Ismail",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Refer to door timetable or email for appointment",
+      "notes": "Office of Prof. Dato' Dr. Ahmad Faris Ismail (2-005 / 2-149) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_005.jpg",
+          "caption": "Office Door — Prof. Dato' Dr. Ahmad Faris Ismail (2-005 / 2-149)"
+        }
+      ],
+      "cx": 1671.0,
+      "cy": 128.5
+    },
+    {
+      "id": "l2-lec-2-007",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Assoc. Prof. Dr. Noorasikin bt. Samat",
+      "code": "2-007/2-147",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Associate Professor",
+      "dept": "Manufacturing & Materials Engineering",
+      "email": "noorasikin@iium.edu.my",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Noorasikin+Samat",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Email for consultation appointment",
+      "notes": "Office of Assoc. Prof. Dr. Noorasikin bt. Samat (2-007 / 2-147) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_007.jpg",
+          "caption": "Office Door — Assoc. Prof. Dr. Noorasikin bt. Samat (2-007 / 2-147)"
+        }
+      ],
+      "cx": 1735.0,
+      "cy": 128.5
+    },
+    {
+      "id": "l2-lec-2-145",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Prof. Dr. Sher Afghan Khan",
+      "code": "2-145",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Professor",
+      "dept": "Mechanical & Aerospace Engineering",
       "email": "",
-      "directoryUrl": "",
-      "directoryLabel": "",
-      "consultation": "",
-      "notes": "Level 2 Northeast academic staff office suite.",
-      "photos": [],
-      "cx": 1702.5,
-      "cy": 157.5
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Sher+Afghan+Khan",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Check Official IIUM Staff Directory or office door",
+      "notes": "Office of Prof. Dr. Sher Afghan Khan (2-145) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_145.jpg",
+          "caption": "Office Door — Prof. Dr. Sher Afghan Khan (2-145)"
+        }
+      ],
+      "cx": 1798.5,
+      "cy": 128.5
+    },
+    {
+      "id": "l2-lec-2-012",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Dr. Mohd Azan bin Mohammed Sapardi",
+      "code": "2-012/2-144",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Assistant Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "email": "azan@iium.edu.my",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Mohd+Azan+Sapardi",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Email for consultation appointment",
+      "notes": "Office of Dr. Mohd Azan bin Mohammed Sapardi (2-012 / 2-144) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_012.jpg",
+          "caption": "Office Door — Dr. Mohd Azan bin Mohammed Sapardi (2-012 / 2-144)"
+        }
+      ],
+      "cx": 1607.0,
+      "cy": 186.0
+    },
+    {
+      "id": "l2-lec-2-016",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Prof. Ts. Dr. Hazleen bt. Anuar",
+      "code": "2-016/2-71",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Professor",
+      "dept": "Manufacturing & Materials Engineering",
+      "email": "hazleen@iium.edu.my",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Hazleen+Anuar",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Refer to office noticeboard or email for appointment",
+      "notes": "Office of Prof. Ts. Dr. Hazleen bt. Anuar (2-016 / 2-71) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_016.jpg",
+          "caption": "Office Door — Prof. Ts. Dr. Hazleen bt. Anuar (2-016 / 2-71)"
+        }
+      ],
+      "cx": 1671.0,
+      "cy": 186.0
+    },
+    {
+      "id": "l2-lec-2-017",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Dr. Syed Noh bin Syed Abu Bakar",
+      "code": "2-017/2-70",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Assistant Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "email": "",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Syed+Noh+Syed+Abu+Bakar",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Check Official IIUM Staff Directory or office door",
+      "notes": "Office of Dr. Syed Noh bin Syed Abu Bakar (2-017 / 2-70) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_017.jpg",
+          "caption": "Office Door — Dr. Syed Noh bin Syed Abu Bakar (2-017 / 2-70)"
+        }
+      ],
+      "cx": 1735.0,
+      "cy": 186.0
+    },
+    {
+      "id": "l2-lec-2-018",
+      "floor": "l2",
+      "floorLabel": "Level 2",
+      "block": "Block TAU (E0)",
+      "name": "Assoc. Prof. Ts. Dr. Muhammad Hanafi Azami",
+      "code": "2-018",
+      "type": "office",
+      "wing": "NE Wing",
+      "isLecturer": true,
+      "title": "Associate Professor",
+      "dept": "Mechanical & Aerospace Engineering",
+      "email": "",
+      "directoryUrl": "https://www.iium.edu.my/directory/show?search=Muhammad+Hanafi+Azami",
+      "directoryLabel": "Official IIUM Staff Directory",
+      "consultation": "Check Official IIUM Staff Directory or office door",
+      "notes": "Office of Assoc. Prof. Ts. Dr. Muhammad Hanafi bin Azami (2-018) inside Level 2 NE Lecturer Suite.",
+      "photos": [
+        {
+          "src": "photos/l2_lec_2_018.jpg",
+          "caption": "Office Door — Assoc. Prof. Ts. Dr. Muhammad Hanafi bin Azami (2-018)"
+        }
+      ],
+      "cx": 1798.5,
+      "cy": 186.0
     },
     {
       "id": "l2-ne-toilet",
@@ -1190,7 +1387,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 2 Northeast Female Toilet (♀) adjacent to NE emergency staircase.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_ne_toilet.jpg",
+          "caption": "Level 2 NE Female Toilet & Water Dispenser"
+        }
+      ],
       "cx": 1675.0,
       "cy": 239.0
     },
@@ -1242,7 +1444,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "METROLOGY LAB",
-      "code": "L2 West",
+      "code": "2-80 / 2-070 · West",
       "type": "lab",
       "wing": "West Wing",
       "isLecturer": false,
@@ -1253,7 +1455,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Metrology Laboratory on Level 2 West Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_metrology.jpg",
+          "caption": "Metrology Laboratory Front Doors (2-80 / 2-070)"
+        }
+      ],
       "cx": 777.5,
       "cy": 403.0
     },
@@ -1304,8 +1511,8 @@
       "floor": "l2",
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
-      "name": "LECTURE ROOM",
-      "code": "L2 West",
+      "name": "TAU LR 9 (LECTURE ROOM)",
+      "code": "2-85 / 2-068 · West",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -1315,8 +1522,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 2 West Wing Lecture Room.",
-      "photos": [],
+      "notes": "Lecture Room TAU LR 9 (2-85 / 2-068) along Level 2 West Corridor.",
+      "photos": [
+        {
+          "src": "photos/l2_w_lecture.jpg",
+          "caption": "TAU LR 9 / Level 2 West Lecture Room Door (2-85)"
+        }
+      ],
       "cx": 798.5,
       "cy": 551.0
     },
@@ -1326,7 +1538,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "MEETING ROOM",
-      "code": "L2 West",
+      "code": "2-84 / 2-069 · West",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -1347,7 +1559,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "MACHINE VISION LAB",
-      "code": "L2 West",
+      "code": "2-87 / 2-066 · West",
       "type": "lab",
       "wing": "West Wing",
       "isLecturer": false,
@@ -1358,7 +1570,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Machine Vision Laboratory on Level 2 West Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_machine_vision.jpg",
+          "caption": "Machine Vision Laboratory Entrance (2-87 / 2-066)"
+        }
+      ],
       "cx": 777.5,
       "cy": 694.0
     },
@@ -1410,7 +1627,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "METALOGRAPHY LAB",
-      "code": "L2 East",
+      "code": "2-130 / 2-021 · East",
       "type": "lab",
       "wing": "East Wing",
       "isLecturer": false,
@@ -1421,7 +1638,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Metallography / Metalography Laboratory on Level 2 East Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_metalography.jpg",
+          "caption": "Metallography Laboratory Entrance (2-130 / 2-021)"
+        }
+      ],
       "cx": 1622.5,
       "cy": 391.0
     },
@@ -1473,7 +1695,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "ELECTROMECHANICAL SYSTEM LAB",
-      "code": "L2 East",
+      "code": "2-124 / 2-024 · East",
       "type": "lab",
       "wing": "East Wing",
       "isLecturer": false,
@@ -1484,7 +1706,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Electromechanical System Laboratory on Level 2 East Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_electromech.jpg",
+          "caption": "Electromechanical System Laboratory Corridor Entrance (2-124)"
+        }
+      ],
       "cx": 1622.5,
       "cy": 676.0
     },
@@ -1514,9 +1741,9 @@
       "floor": "l2",
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
-      "name": "TOILET",
-      "code": "L2 SW",
-      "type": "toilet",
+      "name": "♀ FEMALE TOILET",
+      "code": "L2 SW · Women",
+      "type": "toilet-f",
       "wing": "SW Wing",
       "isLecturer": false,
       "title": "",
@@ -1525,8 +1752,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 2 Southwest restroom.",
-      "photos": [],
+      "notes": "Female Toilet (♀ Sister's Restroom) at Level 2 South-West corner near MAE Department.",
+      "photos": [
+        {
+          "src": "photos/l2_sw_toilet.jpg",
+          "caption": "Level 2 SW Female Toilet Entrance (Sister's Restroom)"
+        }
+      ],
       "cx": 712.5,
       "cy": 892.0
     },
@@ -1536,7 +1768,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "DEPT. OF MECHANICAL & AEROSPACE ENGINEERING",
-      "code": "Admin Office · L2",
+      "code": "2-96 / 2-057 · SW",
       "type": "admin",
       "wing": "SW Wing",
       "isLecturer": false,
@@ -1546,8 +1778,13 @@
       "directoryUrl": "https://kulliyyah.iium.edu.my/koe/departments/mechanical-and-aerospace-engineering/",
       "directoryLabel": "Dept. of Mechanical & Aerospace Engineering (IIUM)",
       "consultation": "",
-      "notes": "Department of Mechanical and Aerospace Engineering (MAE) administrative office on Level 2 SW corner.",
-      "photos": [],
+      "notes": "Department of Mechanical & Aerospace Engineering (MAE) Office (2-96 / 2-057, Level 2).",
+      "photos": [
+        {
+          "src": "photos/l2_dept_mae.jpg",
+          "caption": "Department of Mechanical Engineering Main Glass Entrance"
+        }
+      ],
       "cx": 682.5,
       "cy": 952.0
     },
@@ -1578,7 +1815,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "INDUSTRIAL LAB",
-      "code": "L2 South",
+      "code": "2-053 · South",
       "type": "lab",
       "wing": "South Wing",
       "isLecturer": false,
@@ -1641,7 +1878,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "POSTGRADUATE COMMON ROOM (SISTER)",
-      "code": "PG Sisters · L2",
+      "code": "2-106 / 2-045 · PG Sisters",
       "type": "lecture",
       "wing": "South Wing",
       "isLecturer": false,
@@ -1651,8 +1888,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Postgraduate Common Room (Sister) on Level 2 South Wing.",
-      "photos": [],
+      "notes": "Postgraduate Common Room Sisters E0 (PGCRS E0, 2-106 / 2-045) on Level 2 South Wing.",
+      "photos": [
+        {
+          "src": "photos/l2_pg_sister.jpg",
+          "caption": "Postgraduate Common Room Sisters E0 (PGCRS E0 · 2-106)"
+        }
+      ],
       "cx": 1440.0,
       "cy": 926.5
     },
@@ -1715,7 +1957,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Main Elevator (OKU step-free access connecting Levels 1, 2, 3 & 4).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_elevator.jpg",
+          "caption": "Level 2 Main Elevator (Lift) & KOE Directory Panel"
+        }
+      ],
       "cx": 1680.0,
       "cy": 895.0
     },
@@ -1725,7 +1972,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "DEPT. OF MANUFACTURING & MATERIAL ENGINEERING",
-      "code": "Admin Office · L2",
+      "code": "2-115 / 2-032 · SE",
       "type": "admin",
       "wing": "SE Wing",
       "isLecturer": false,
@@ -1735,8 +1982,13 @@
       "directoryUrl": "https://kulliyyah.iium.edu.my/koe/departments/manufacturing-and-materials-engineering/",
       "directoryLabel": "Dept. of Manufacturing & Materials Engineering (IIUM)",
       "consultation": "",
-      "notes": "Department of Manufacturing & Material Engineering (MME) administrative office on Level 2 SE corner, beside the Main Elevator.",
-      "photos": [],
+      "notes": "Department of Manufacturing & Materials Engineering (MME, 2-115 / 2-032) & Centre for Tawhidic Sustainability Studies and Research (CTSSR) at Level 2 SE Lobby.",
+      "photos": [
+        {
+          "src": "photos/l2_ctssr_mme.jpg",
+          "caption": "CTSSR / Level 2 SE Department Wing Entrance (2-115)"
+        }
+      ],
       "cx": 1715.0,
       "cy": 955.0
     },
@@ -1746,7 +1998,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "FEMALE MUSOLLA (SURAU)",
-      "code": "Sisters Prayer · L2",
+      "code": "2-049 · Sisters Prayer",
       "type": "surau",
       "wing": "South Extension",
       "isLecturer": false,
@@ -1757,7 +2009,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Female Musolla (Surau Perempuan) on Level 2 South Extension Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_female_musolla.jpg",
+          "caption": "Female Musolla (Surau · 2-049) Corridor & Coral Doors"
+        }
+      ],
       "cx": 1025.0,
       "cy": 997.5
     },
@@ -1767,7 +2024,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "MALE MUSOLLA (SURAU)",
-      "code": "Brothers Prayer · L2",
+      "code": "2-047 · Brothers Prayer",
       "type": "surau",
       "wing": "South Extension",
       "isLecturer": false,
@@ -1778,7 +2035,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Male Musolla (Surau Lelaki) at the south-west end of Level 2 South Extension Wing.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_male_musolla.jpg",
+          "caption": "Male Musolla (Surau · 2-047) Coral Double Doors"
+        }
+      ],
       "cx": 1067.5,
       "cy": 1186.0
     },
@@ -1799,7 +2061,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Female Toilet below Postgraduate Common Room (Sister), near South Staircase.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_female_toilet.jpg",
+          "caption": "Level 2 South Extension Female Toilet (Sister's Toilet)"
+        }
+      ],
       "cx": 1375.0,
       "cy": 1011.0
     },
@@ -1809,7 +2076,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "LECTURE ROOM",
-      "code": "L2 South",
+      "code": "2-038 · LR 246",
       "type": "lecture",
       "wing": "South Extension",
       "isLecturer": false,
@@ -1820,7 +2087,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 2 South Extension Lecture Room below South Staircase.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_s_lecture.jpg",
+          "caption": "Level 2 South Lecture Room 246 (2-038)"
+        }
+      ],
       "cx": 1375.0,
       "cy": 1106.0
     },
@@ -3338,8 +3610,16 @@
       "notes": "Examination Hall 4 on Level 4 West Wing (direct access via Exam Hall 4 Stairs from Level 3 West Corridor).",
       "photos": [
         {
+          "src": "photos/l4_eh4_door.jpg",
+          "caption": "Exam Hall 4 Entrance Door (via Level 3 West Corridor)"
+        },
+        {
+          "src": "photos/l4_eh4_stairs.jpg",
+          "caption": "Exam Hall 4 Staircase Landing (L3 → Exam Hall 4)"
+        },
+        {
           "src": "photos/exam_hall_4.jpg",
-          "caption": "Exam Hall 4 Entrance (via Level 3 West Corridor Stairs)"
+          "caption": "Exam Hall 4 Corridor Entrance Sign"
         }
       ],
       "cx": 787.5,
@@ -3362,7 +3642,16 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Stair lobby connecting Level 3 Exam Hall 4 Entrance up to Exam Hall 4 & CAD Lab.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l4_eh4_door.jpg",
+          "caption": "Exam Hall 4 Glass Door Access (Level 3 West Corridor)"
+        },
+        {
+          "src": "photos/l4_eh4_stairs.jpg",
+          "caption": "Exam Hall 4 Direct Staircase Landing (L3 → Exam Hall 4)"
+        }
+      ],
       "cx": 750.0,
       "cy": 547.5
     },
@@ -3372,7 +3661,7 @@
       "floorLabel": "Level 4",
       "block": "Block TAU (E0)",
       "name": "COMPUTER AIDED DESIGN LAB (CAD LAB)",
-      "code": "E0 Level 4",
+      "code": "4-242 / 4-036 · L4 West",
       "type": "lab",
       "wing": "West Wing",
       "isLecturer": false,
@@ -3382,8 +3671,17 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Computer Aided Design (CAD) Laboratory on Level 4 West Wing (accessible from SW staircase or Exam Hall 4 stairs).",
-      "photos": [],
+      "notes": "Computer Aided Design Laboratory (CAD Lab, Room 4-242 / 4-036) on Level 4 West Wing.",
+      "photos": [
+        {
+          "src": "photos/l4_cad_door.jpg",
+          "caption": "Computer Aided Design Lab (CAD Lab) Coral Double Doors (4-242)"
+        },
+        {
+          "src": "photos/l4_cad_sign.jpg",
+          "caption": "CAD Lab Front Door Plaque & Guidelines (4-242 / 4-036)"
+        }
+      ],
       "cx": 787.5,
       "cy": 704.0
     },
@@ -3470,7 +3768,11 @@
       "photos": [
         {
           "src": "photos/exam_hall_3.jpg",
-          "caption": "Exam Hall 3 Entrance (via Level 3 East Corridor Stairs)"
+          "caption": "Exam Hall 3 Entrance Door (Level 3 East Corridor)"
+        },
+        {
+          "src": "photos/l4_eh3_stairs.jpg",
+          "caption": "Exam Hall 3 Staircase Landing (L3 → Hall 3)"
         }
       ],
       "cx": 1612.5,
@@ -3493,7 +3795,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Stair lobby connecting Level 3 Exam Hall 3 Entrance up to Exam Hall 3 & Conference Room C.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l4_eh3_stairs.jpg",
+          "caption": "Direct Staircase up to Exam Hall 3 (from Level 3 East Corridor)"
+        }
+      ],
       "cx": 1650.0,
       "cy": 547.5
     },
@@ -3503,7 +3810,7 @@
       "floorLabel": "Level 4",
       "block": "Block TAU (E0)",
       "name": "CONFERENCE ROOM C",
-      "code": "E0 Level 4",
+      "code": "4-267 / 4-005 · L4 East",
       "type": "lecture",
       "wing": "East Wing",
       "isLecturer": false,
@@ -3514,7 +3821,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Conference Room C on Level 4 East Wing (directly accessible via Main Elevator / SE Staircase).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l4_conf_room_c.jpg",
+          "caption": "Conference Room C Coral Double Doors (4-267 / 4-005)"
+        }
+      ],
       "cx": 1612.5,
       "cy": 704.0
     },
@@ -3535,7 +3847,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Main Elevator (OKU step-free access to Level 4 Conference Room C & Lecturer Offices).",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l4_dir_board.jpg",
+          "caption": "Level 4 Main Lift Lobby & Official Block E0 L4 Directory Board"
+        }
+      ],
       "cx": 1665.0,
       "cy": 895.0
     },
@@ -3556,7 +3873,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 4 South-West Lecturer Office suite.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l4_lec_sw.jpg",
+          "caption": "Level 4 South-West Lecturer Office Suite Door"
+        }
+      ],
       "cx": 937.5,
       "cy": 926.5
     },
@@ -3565,8 +3887,8 @@
       "floor": "l4",
       "floorLabel": "Level 4",
       "block": "Block TAU (E0)",
-      "name": "OFFICE (L4 CENTER)",
-      "code": "E0 Level 4",
+      "name": "AMTech RESEARCH UNIT & L4 OFFICE",
+      "code": "4-019 · L4 Center",
       "type": "admin",
       "wing": "South Wing",
       "isLecturer": false,
@@ -3576,8 +3898,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Central Office on Level 4 South Wing corridor.",
-      "photos": [],
+      "notes": "Advanced Manufacturing and Materials Technology Research Unit (AMTech, Room 4-019) and Level 4 Central Office corridor.",
+      "photos": [
+        {
+          "src": "photos/l4_amtech.jpg",
+          "caption": "AMTech — Advanced Manufacturing & Materials Technology Research Unit (4-019)"
+        }
+      ],
       "cx": 1200.0,
       "cy": 894.0
     },
@@ -3619,7 +3946,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 4 South-East Lecturer Office suite, adjacent to Main Elevator & Rooftop Stair.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l4_lec_se.jpg",
+          "caption": "Level 4 South-East Lecturer Office Suite Corridor"
+        }
+      ],
       "cx": 1472.5,
       "cy": 926.5
     },
