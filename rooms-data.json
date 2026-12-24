@@ -1085,7 +1085,12 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Level 2 Northwest Male Toilet (♂) next to NW emergency staircase.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/l2_nw_toilet.jpg",
+          "caption": "Level 2 NW Male Toilet & Water Dispenser"
+        }
+      ],
       "cx": 712.5,
       "cy": 239.0
     },
@@ -1390,7 +1395,7 @@
       "photos": [
         {
           "src": "photos/l2_ne_toilet.jpg",
-          "caption": "Level 2 NE Female Toilet & Water Dispenser"
+          "caption": "Level 2 NE Toilet Entrance"
         }
       ],
       "cx": 1675.0,
@@ -1558,7 +1563,7 @@
       "floor": "l2",
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
-      "name": "MACHINE VISION LAB",
+      "name": "MACHINE VISION / MULTI-AGENT LAB",
       "code": "2-87 / 2-066 · West",
       "type": "lab",
       "wing": "West Wing",
@@ -1569,11 +1574,11 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Machine Vision Laboratory on Level 2 West Wing.",
+      "notes": "Machine Vision / Advanced Multi-Agent System Laboratory (2-87 / 2-066) along Level 2 West Corridor.",
       "photos": [
         {
           "src": "photos/l2_machine_vision.jpg",
-          "caption": "Machine Vision Laboratory Entrance (2-87 / 2-066)"
+          "caption": "Advanced Multi-Agent System / Machine Vision Lab Door (2-87)"
         }
       ],
       "cx": 777.5,
@@ -1638,12 +1643,7 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "Metallography / Metalography Laboratory on Level 2 East Wing.",
-      "photos": [
-        {
-          "src": "photos/l2_metalography.jpg",
-          "caption": "Metallography Laboratory Entrance (2-130 / 2-021)"
-        }
-      ],
+      "photos": [],
       "cx": 1622.5,
       "cy": 391.0
     },
@@ -1709,7 +1709,7 @@
       "photos": [
         {
           "src": "photos/l2_electromech.jpg",
-          "caption": "Electromechanical System Laboratory Corridor Entrance (2-124)"
+          "caption": "Electromechanical System Laboratory Front Door (2-124 / 2-024)"
         }
       ],
       "cx": 1622.5,
@@ -1752,7 +1752,7 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Female Toilet (♀ Sister's Restroom) at Level 2 South-West corner near MAE Department.",
+      "notes": "Female Toilet (♀ Sister's Restroom) at Level 2 South-West corner.",
       "photos": [
         {
           "src": "photos/l2_sw_toilet.jpg",
@@ -1768,7 +1768,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "DEPT. OF MECHANICAL & AEROSPACE ENGINEERING",
-      "code": "2-96 / 2-057 · SW",
+      "code": "2-96 / 2-057 · L2",
       "type": "admin",
       "wing": "SW Wing",
       "isLecturer": false,
@@ -1960,7 +1960,7 @@
       "photos": [
         {
           "src": "photos/l2_elevator.jpg",
-          "caption": "Level 2 Main Elevator (Lift) & KOE Directory Panel"
+          "caption": "Level 2 Main Elevator (Lift) — SE Corner, Step-Free OKU"
         }
       ],
       "cx": 1680.0,
@@ -2012,7 +2012,7 @@
       "photos": [
         {
           "src": "photos/l2_female_musolla.jpg",
-          "caption": "Female Musolla (Surau · 2-049) Corridor & Coral Doors"
+          "caption": "Musolla (Female · 2-049) Front Doors"
         }
       ],
       "cx": 1025.0,
@@ -2038,7 +2038,7 @@
       "photos": [
         {
           "src": "photos/l2_male_musolla.jpg",
-          "caption": "Male Musolla (Surau · 2-047) Coral Double Doors"
+          "caption": "Musolla (Male · 2-047) Front Double Doors"
         }
       ],
       "cx": 1067.5,
@@ -2075,8 +2075,8 @@
       "floor": "l2",
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
-      "name": "LECTURE ROOM",
-      "code": "2-038 · LR 246",
+      "name": "EXAM ROOM E0-2-21 / LR 246",
+      "code": "E0-2-21 · 2-038",
       "type": "lecture",
       "wing": "South Extension",
       "isLecturer": false,
@@ -2086,11 +2086,11 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 2 South Extension Lecture Room below South Staircase.",
+      "notes": "Exam Room E0-2-21 / Lecture Room 246 (2-038) in Level 2 South Extension.",
       "photos": [
         {
           "src": "photos/l2_s_lecture.jpg",
-          "caption": "Level 2 South Lecture Room 246 (2-038)"
+          "caption": "Exam Room E0-2-21 Front Door (Level 2 South Extension)"
         }
       ],
       "cx": 1375.0,
@@ -2133,8 +2133,13 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Postgraduate Common Room (Brother) at the south-east end of Level 2 South Extension Wing.",
-      "photos": [],
+      "notes": "Postgraduate Common Room Brothers E0 (PGCRB E0) in Level 2 South Extension.",
+      "photos": [
+        {
+          "src": "photos/l2_pg_brother.jpg",
+          "caption": "Postgraduate Common Room Brothers E0 (PGCRB E0)"
+        }
+      ],
       "cx": 1335.0,
       "cy": 1202.0
     },
@@ -3824,7 +3829,7 @@
       "photos": [
         {
           "src": "photos/l4_conf_room_c.jpg",
-          "caption": "Conference Room C Coral Double Doors (4-267 / 4-005)"
+          "caption": "Conference Room C Entrance & Coral Double Doors (4-267 / 4-005)"
         }
       ],
       "cx": 1612.5,
@@ -3849,8 +3854,12 @@
       "notes": "Main Elevator (OKU step-free access to Level 4 Conference Room C & Lecturer Offices).",
       "photos": [
         {
+          "src": "photos/l4_elevator.jpg",
+          "caption": "Level 4 Main Elevator (Lift) — SE Lobby"
+        },
+        {
           "src": "photos/l4_dir_board.jpg",
-          "caption": "Level 4 Main Lift Lobby & Official Block E0 L4 Directory Board"
+          "caption": "Official Block TAU (E0) Level 4 Directory Board"
         }
       ],
       "cx": 1665.0,
@@ -3945,11 +3954,15 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 4 South-East Lecturer Office suite, adjacent to Main Elevator & Rooftop Stair.",
+      "notes": "Level 4 South-East Lecturer Office Suite — includes Room 4-019/4-259 (Assoc. Prof. Dr. Yasser Asrul Ahmad) and Room 4-018 (Dr. Md. Abdul Maleque).",
       "photos": [
         {
-          "src": "photos/l4_lec_se.jpg",
-          "caption": "Level 4 South-East Lecturer Office Suite Corridor"
+          "src": "photos/l4_lec_se_yasser.jpg",
+          "caption": "Office 4-019 / 4-259 — Assoc. Prof. Dr. Yasser Asrul"
+        },
+        {
+          "src": "photos/l4_lec_se_maleque.jpg",
+          "caption": "Office 4-018 — Dr. Md. Abdul Maleque"
         }
       ],
       "cx": 1472.5,
