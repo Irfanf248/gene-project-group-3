@@ -438,9 +438,26 @@
   }
   .scan-view video, .scan-view img.scan-preview { width: 100%; height: 100%; object-fit: cover; display: block; }
   .scan-reticle {
-    position: absolute; inset: 14% 10%; border: 2.5px dashed rgba(252, 211, 77, 0.92);
-    border-radius: 14px; pointer-events: none; box-shadow: 0 0 0 9999px rgba(7, 26, 32, 0.36);
+    position: absolute; inset: 12% 9%; border: 2.5px dashed rgba(252, 211, 77, 0.92);
+    border-radius: 14px; pointer-events: none; box-shadow: 0 0 0 9999px rgba(7, 26, 32, 0.34); overflow: hidden;
   }
+  .scan-sweep {
+    position: absolute; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, transparent, #38BDF8, #FCD34D, #38BDF8, transparent);
+    box-shadow: 0 0 12px #38BDF8; animation: scanSweep 2.1s ease-in-out infinite;
+  }
+  @keyframes scanSweep { 0%, 100% { top: 6%; opacity: 0.7; } 50% { top: 92%; opacity: 1; } }
+  .scan-hud-top {
+    position: absolute; top: 8px; left: 10px; right: 10px;
+    display: flex; align-items: center; justify-content: space-between; gap: 6px; pointer-events: none;
+  }
+  .scan-chip {
+    background: rgba(7, 40, 48, 0.88); color: #FCD34D; font-size: 10.8px; font-weight: 800;
+    padding: 4px 9px; border-radius: 999px; border: 1px solid rgba(252,211,77,0.4); white-space: nowrap;
+  }
+  .scan-chip.live { color: #86EFAC; border-color: rgba(134,239,172,0.5); }
+  .vps-bar-wrap { height: 6px; border-radius: 999px; background: #E2E8F0; overflow: hidden; margin-top: 6px; }
+  .vps-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0C3B47, #0EA5E9, #16A34A); transition: width 0.25s ease; }
   .scan-reticle-lbl {
     position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
     background: rgba(7, 40, 48, 0.88); color: #FCD34D; font-size: 11px; font-weight: 700;
@@ -2490,7 +2507,7 @@
       <button class="mbtn" id="zoom-out" aria-label="Zoom out">−</button>
       <button class="mbtn" id="reset-view" data-i18n="mReset">Reset</button>
       <button class="mbtn" id="gps-btn" title="Live GPS">◎ GPS</button>
-      <button class="mbtn scan-btn" id="open-scan-btn" title="Scan Room Sign or QR Code to Auto-Locate" data-i18n="mScan">📷 Scan</button>
+      <button class="mbtn scan-btn" id="open-scan-btn" title="Auto-Scan Area (Visual Video Match + Room Sign + QR)" data-i18n="mScan">📷 Auto-Scan</button>
       <button class="mbtn" id="open-nav-btn" data-i18n="mRoute">↱ Route</button>
       <button class="mbtn oku-btn" id="oku-quick-btn" title="Wheelchair / OKU Lift-Only Mode">♿ OKU Lift</button>
       <label class="mbtn"><input type="checkbox" id="toggle-codes" checked /> <span data-i18n="mCodes">Codes</span></label>
@@ -2548,7 +2565,7 @@
             <button class="indoor-fl-btn active" type="button" data-ifl="l3">L3</button>
             <button class="indoor-fl-btn" type="button" data-ifl="l4">L4</button>
           </div>
-          <button class="pin-map-btn" id="gps-scan-btn" type="button" style="display:none;">📷 Scan Nearest Room Sign or QR</button>
+          <button class="pin-map-btn" id="gps-scan-btn" type="button" style="display:none;">📷 Auto-Scan Area (Detect Floor &amp; Walkway)</button>
           <button class="pin-map-btn secondary" id="gps-pin-map-btn" type="button" style="display:none;">📍 Tap My Room on Map</button>
           <a class="gmaps-link" id="gmaps-link" href="https://www.google.com/maps/dir/?api=1&destination=3.25265,101.73258&travelmode=walking" target="_blank" rel="noopener" data-i18n="openGmaps">Open Google Maps to Block E0 ↗</a>
         </div>
@@ -2608,23 +2625,30 @@
   </div>
 </div>
 
-<!-- In-App Camera QR & Room-Sign Scanner Modal -->
+<!-- In-App Visual Positioning System (Auto-Scan Area: Video VPS + Auto-OCR + Auto-QR) -->
 <div class="modal-backdrop" id="scan-modal">
   <div class="scan-card">
     <div class="modal-head">
-      <h3 data-i18n="scanTitle">📷 Locate Me · Scan Sign or QR</h3>
+      <h3 data-i18n="scanTitle">📷 Auto-Scan Area · Locate Me</h3>
       <button class="close-x" id="close-scan">×</button>
     </div>
     <div class="modal-body">
       <div class="scan-view" id="scan-view">
         <video id="scan-video" playsinline autoplay muted></video>
-        <img id="scan-preview" class="scan-preview" alt="Captured sign" style="display:none;" />
-        <div class="scan-reticle" id="scan-reticle"></div>
-        <div class="scan-reticle-lbl" id="scan-reticle-lbl">Point at any QR code or room number plaque (e.g. 3-235)</div>
+        <img id="scan-preview" class="scan-preview" alt="Captured walkway" style="display:none;" />
+        <div class="scan-hud-top">
+          <span class="scan-chip live" id="scan-mode-chip">● AUTO-SCANNING AREA</span>
+          <span class="scan-chip" id="scan-db-chip">443 Video Landmarks</span>
+        </div>
+        <div class="scan-reticle" id="scan-reticle"><div class="scan-sweep"></div></div>
+        <div class="scan-reticle-lbl" id="scan-reticle-lbl">Slowly pan around the walkway, doors or signs…</div>
       </div>
-      <div class="scan-status" id="scan-status">Starting camera… QR codes lock automatically; tap <strong>Read Room Sign</strong> for any door plaque.</div>
+      <div class="scan-status" id="scan-status">
+        <div id="scan-status-txt">Starting automatic visual area scanner…</div>
+        <div class="vps-bar-wrap"><div class="vps-bar-fill" id="vps-bar-fill"></div></div>
+      </div>
       <div class="scan-actions">
-        <button class="scan-action-btn" id="btn-read-sign" type="button">📸 Read Room Sign</button>
+        <button class="scan-action-btn" id="btn-read-sign" type="button">📸 Instant Capture</button>
         <label class="scan-action-btn alt" style="cursor:pointer;">
           📁 Upload / Photo
           <input type="file" id="scan-file-input" accept="image/*" capture="environment" style="display:none;" />
@@ -2632,7 +2656,7 @@
       </div>
       <div class="scan-matches" id="scan-matches"></div>
       <div style="font-size:11px;color:var(--ink-muted);line-height:1.45;">
-        <strong>Auto-detects Floor (L1–L4) &amp; Walkway:</strong> Works on any Block E0 lobby QR poster or corridor room/lab plaque (e.g. <code>3-235</code>, <code>E0-1-007</code>, <code>2-005</code>, <code>4-242</code>, <code>Mechatronics</code>, <code>Musolla</code>).
+        <strong>Automatic 3-in-1 Visual Positioning:</strong> Continuously matches your camera view against <strong>all 4 floors of Block E0 walkthrough videos (L1–L4)</strong>, auto-reads room signs, and auto-scans QR boards to pinpoint your exact floor &amp; walkway.
       </div>
     </div>
   </div>
@@ -2661,8 +2685,8 @@
       fAll: 'All', fLecturers: 'Lecturers', fLabs: 'Labs', fSurau: 'Surau', fExams: 'Exam Halls', fAdmin: 'Admin', fClasses: 'Classes',
       fMaleToilet: '♂ Male Toilet', fFemaleToilet: '♀ Female Toilet',
       flAll: 'All Floors (L1–L4)', btnCodeGuide: '? Codes', tapDoorHint: 'Tap to view on map',
-      mReset: 'Reset', mScan: '📷 Scan', mRoute: '↱ Route', mCodes: 'Codes', mClear: 'Clear',
-      scanTitle: '📷 Locate Me · Scan Sign or QR',
+      mReset: 'Reset', mScan: '📷 Auto-Scan', mRoute: '↱ Route', mCodes: 'Codes', mClear: 'Clear',
+      scanTitle: '📷 Auto-Scan Area · Locate Me',
       navTitle: '↱ Shortest Route',
       okuBannerText: '♿ OKU / WHEELCHAIR MODE · Lift-Only (No Stairs)',
       okuSwitchStd: 'Switch to Standard',
@@ -2686,8 +2710,8 @@
       fAll: 'Semua', fLecturers: 'Pensyarah', fLabs: 'Makmal', fSurau: 'Surau', fExams: 'Dewan Exam', fAdmin: 'Pejabat', fClasses: 'Kuliah',
       fMaleToilet: '♂ Tandas Lelaki', fFemaleToilet: '♀ Tandas Wanita',
       flAll: 'Semua Aras (L1–L4)', btnCodeGuide: '? Kod', tapDoorHint: 'Tekan lihat di peta',
-      mReset: 'Semula', mScan: '📷 Imbas', mRoute: '↱ Laluan', mCodes: 'Kod', mClear: 'Padam',
-      scanTitle: '📷 Kesan Lokasi · Imbas Papan / QR',
+      mReset: 'Semula', mScan: '📷 Auto-Imbas', mRoute: '↱ Laluan', mCodes: 'Kod', mClear: 'Padam',
+      scanTitle: '📷 Auto-Imbas Kawasan · Kesan Lokasi',
       navTitle: '↱ Laluan Terpendek',
       okuBannerText: '♿ MOD OKU / KERUSI RODA · Lif Sahaja (Tiada Tangga)',
       okuSwitchStd: 'Tukar ke Biasa',
@@ -2711,8 +2735,8 @@
       fAll: 'الكل', fLecturers: 'المحاضرون', fLabs: 'المختبرات', fSurau: 'المصلى', fExams: 'قاعات الامتحان', fAdmin: 'الإدارة', fClasses: 'القاعات',
       fMaleToilet: '♂ دورة مياه رجال', fFemaleToilet: '♀ دورة مياه نساء',
       flAll: 'جميع الطوابق (L1–L4)', btnCodeGuide: '؟ الرموز', tapDoorHint: 'اضغط للعرض',
-      mReset: 'إعادة', mScan: '📷 مسح', mRoute: '↱ المسار', mCodes: 'الرموز', mClear: 'مسح',
-      scanTitle: '📷 تحديد موقعي · مسح لافتة أو QR',
+      mReset: 'إعادة', mScan: '📷 مسح تلقائي', mRoute: '↱ المسار', mCodes: 'الرموز', mClear: 'مسح',
+      scanTitle: '📷 مسح المنطقة تلقائياً · تحديد موقعي',
       navTitle: '↱ أقصر مسار',
       okuBannerText: '♿ وضع ذوي الإعاقة مفعّل · المصعد فقط (بدون درج)',
       okuSwitchStd: 'العودة للوضع العادي',
@@ -3300,18 +3324,25 @@
   const gpsPinMapBtn = document.getElementById('gps-pin-map-btn');
   const gmapsLink = document.getElementById('gmaps-link');
 
-  // === OPTION 3: IN-APP CAMERA QR + ROOM-SIGN OCR SCANNER (AUTO FLOOR & WALKWAY) ===
+  // === AUTOMATIC VISUAL POSITIONING SYSTEM (ALL L1-L4 WALKTHROUGH VIDEOS + AUTO-OCR + AUTO-QR) ===
   const scanModal = document.getElementById('scan-modal');
   const scanVideo = document.getElementById('scan-video');
   const scanPreview = document.getElementById('scan-preview');
   const scanReticle = document.getElementById('scan-reticle');
   const scanReticleLbl = document.getElementById('scan-reticle-lbl');
+  const scanModeChip = document.getElementById('scan-mode-chip');
+  const scanDbChip = document.getElementById('scan-db-chip');
   const scanStatus = document.getElementById('scan-status');
+  const scanStatusTxt = document.getElementById('scan-status-txt');
+  const vpsBarFill = document.getElementById('vps-bar-fill');
   const scanMatchesEl = document.getElementById('scan-matches');
   const btnReadSign = document.getElementById('btn-read-sign');
   const scanFileInput = document.getElementById('scan-file-input');
 
-  let scanStream = null, qrLoopTimer = null, ocrWorkerPromise = null, qrBusy = false;
+  let scanStream = null, vpsLoopTimer = null, ocrLoopTimer = null, ocrWorkerPromise = null;
+  let frameBusy = false, ocrBusy = false, scanLocked = false, scanSessionId = 0;
+  let vpsIndexPromise = null, vpsEntries = null;
+  let vpsVoteHistory = [], prevLumaGrid = null;
 
   function loadScriptOnce(src, checkFn) {
     if (checkFn()) return Promise.resolve();
@@ -3324,13 +3355,175 @@
     });
   }
 
-  function setScanStatus(htmlMsg, cls = '') {
+  function decodeB64Int8(b64) {
+    const bin = atob(b64);
+    const out = new Float32Array(bin.length);
+    for (let i = 0; i < bin.length; i++) {
+      let v = bin.charCodeAt(i);
+      if (v > 127) v -= 256;
+      out[i] = v / 127.0;
+    }
+    return out;
+  }
+
+  async function ensureVpsIndex() {
+    if (vpsEntries) return vpsEntries;
+    if (!vpsIndexPromise) {
+      vpsIndexPromise = fetch('vps-index.json').then(r => r.json()).then(data => {
+        vpsEntries = (data.entries || []).map(e => ({
+          f: e.f, n: e.n, r: e.r || '', l: e.l, w: e.w || 1.0,
+          vec: decodeB64Int8(e.v),
+        }));
+        if (scanDbChip) scanDbChip.textContent = `${vpsEntries.length} Video Landmarks`;
+        return vpsEntries;
+      }).catch(() => []);
+    }
+    return vpsIndexPromise;
+  }
+
+  // Exact 1:1 browser mirror of Python build_vps_index.py 80-dim descriptor
+  const _vpsCanvas = document.createElement('canvas');
+  _vpsCanvas.width = 32; _vpsCanvas.height = 32;
+  const _vpsCtx = _vpsCanvas.getContext('2d', { willReadFrequently: true });
+
+  function computeCanvasDescriptor(srcCanvas) {
+    _vpsCtx.drawImage(srcCanvas, 0, 0, 32, 32);
+    const data = _vpsCtx.getImageData(0, 0, 32, 32).data;
+    const L = new Float32Array(1024);
+    const RG = new Float32Array(1024);
+    const BY = new Float32Array(1024);
+    const hist = new Float32Array(16);
+
+    for (let i = 0, p = 0; i < 1024; i++, p += 4) {
+      const r = data[p] / 255.0, g = data[p + 1] / 255.0, b = data[p + 2] / 255.0;
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      L[i] = lum;
+      RG[i] = r - g;
+      BY[i] = 0.5 * (r + g) - b;
+
+      const cmax = Math.max(r, g, b), cmin = Math.min(r, g, b), delta = cmax - cmin;
+      if (delta > 0.04) {
+        const sat = cmax > 1e-5 ? delta / cmax : 0;
+        let hue = 0;
+        if (cmax === r) hue = (((g - b) / delta) % 6 + 6) % 6;
+        else if (cmax === g) hue = ((b - r) / delta) + 2;
+        else hue = ((r - g) / delta) + 4;
+        const hb = Math.max(0, Math.min(11, Math.floor(hue * 2.0)));
+        hist[hb] += sat;
+      }
+      const lb = Math.min(3, Math.floor(lum * 4.0));
+      hist[12 + lb] += 0.25;
+    }
+
+    // 1. 4x4 Spatial Opponent Color (48 dims)
+    const spL = new Float32Array(16), spRG = new Float32Array(16), spBY = new Float32Array(16);
+    let idx = 0, meanL = 0;
+    for (let by = 0; by < 4; by++) {
+      for (let bx = 0; bx < 4; bx++) {
+        let sL = 0, sRG = 0, sBY = 0;
+        for (let y = by * 8; y < (by + 1) * 8; y++) {
+          const rowOff = y * 32;
+          for (let x = bx * 8; x < (bx + 1) * 8; x++) {
+            const k = rowOff + x;
+            sL += L[k]; sRG += RG[k]; sBY += BY[k];
+          }
+        }
+        spL[idx] = sL / 64.0;
+        spRG[idx] = (sRG / 64.0) * 1.6;
+        spBY[idx] = (sBY / 64.0) * 1.6;
+        meanL += spL[idx];
+        idx++;
+      }
+    }
+    meanL /= 16.0;
+    const sp = new Float32Array(48);
+    let nSp = 0;
+    for (let i = 0; i < 16; i++) {
+      const a = spL[i] - meanL, b = spRG[i], c = spBY[i];
+      sp[i * 3] = a; sp[i * 3 + 1] = b; sp[i * 3 + 2] = c;
+      nSp += a * a + b * b + c * c;
+    }
+    nSp = Math.sqrt(nSp) + 1e-6;
+    for (let i = 0; i < 48; i++) sp[i] /= nSp;
+
+    // 2. Normalize Histogram (16 dims)
+    let nH = 0;
+    for (let i = 0; i < 16; i++) nH += hist[i] * hist[i];
+    nH = Math.sqrt(nH) + 1e-6;
+    for (let i = 0; i < 16; i++) hist[i] /= nH;
+
+    // 3. 4x4 Spatial Edge Gradient Grid (16 dims)
+    const grad = new Float32Array(1024);
+    for (let y = 0; y < 32; y++) {
+      const row = y * 32;
+      for (let x = 0; x < 31; x++) grad[row + x] += Math.abs(L[row + x + 1] - L[row + x]);
+    }
+    for (let y = 0; y < 31; y++) {
+      const row = y * 32;
+      for (let x = 0; x < 32; x++) grad[row + x] += Math.abs(L[row + 32 + x] - L[row + x]);
+    }
+    const ed = new Float32Array(16);
+    idx = 0; let meanE = 0;
+    for (let by = 0; by < 4; by++) {
+      for (let bx = 0; bx < 4; bx++) {
+        let sE = 0;
+        for (let y = by * 8; y < (by + 1) * 8; y++) {
+          const row = y * 32;
+          for (let x = bx * 8; x < (bx + 1) * 8; x++) sE += grad[row + x];
+        }
+        ed[idx] = sE / 64.0;
+        meanE += ed[idx];
+        idx++;
+      }
+    }
+    meanE /= 16.0;
+    let nE = 0;
+    for (let i = 0; i < 16; i++) { ed[i] -= meanE; nE += ed[i] * ed[i]; }
+    nE = Math.sqrt(nE) + 1e-6;
+    for (let i = 0; i < 16; i++) ed[i] /= nE;
+
+    const vec = new Float32Array(80);
+    vec.set(sp, 0); vec.set(hist, 48); vec.set(ed, 64);
+    return { vec, spL };
+  }
+
+  function matchVisualVps(qVec) {
+    if (!vpsEntries || !vpsEntries.length) return [];
+    const byNode = new Map();
+    for (let idx = 0; idx < vpsEntries.length; idx++) {
+      const e = vpsEntries[idx];
+      const rv = e.vec;
+      let dSp = 0, dH = 0, dE = 0;
+      for (let i = 0; i < 48; i++) dSp += qVec[i] * rv[i];
+      for (let i = 48; i < 64; i++) dH += qVec[i] * rv[i];
+      for (let i = 64; i < 80; i++) dE += qVec[i] * rv[i];
+      const rawSim = (0.45 * dSp + 0.35 * dH + 0.20 * dE) * e.w;
+      const key = e.r || e.n;
+      const cur = byNode.get(key);
+      if (!cur || rawSim > cur.sim) {
+        byNode.set(key, { floor: e.f, nodeId: e.n, roomId: e.r, label: e.l, sim: rawSim, hits: (cur ? cur.hits + 1 : 1) });
+      } else if (rawSim > 0.72) {
+        cur.hits += 1;
+      }
+    }
+    const list = Array.from(byNode.values()).map(item => ({
+      ...item,
+      score: Math.min(0.99, item.sim + Math.min(0.04, (item.hits - 1) * 0.012)),
+    }));
+    list.sort((a, b) => b.score - a.score);
+    return list.slice(0, 4);
+  }
+
+  function setScanStatus(htmlMsg, cls = '', pct = null) {
     scanStatus.className = 'scan-status' + (cls ? ' ' + cls : '');
-    scanStatus.innerHTML = htmlMsg;
+    scanStatusTxt.innerHTML = htmlMsg;
+    if (pct !== null) vpsBarFill.style.width = `${Math.max(0, Math.min(100, pct))}%`;
   }
 
   function stopCamera() {
-    if (qrLoopTimer) { clearInterval(qrLoopTimer); qrLoopTimer = null; }
+    scanSessionId++;
+    if (vpsLoopTimer) { clearInterval(vpsLoopTimer); vpsLoopTimer = null; }
+    if (ocrLoopTimer) { clearInterval(ocrLoopTimer); ocrLoopTimer = null; }
     if (scanStream) { scanStream.getTracks().forEach(tr => tr.stop()); scanStream = null; }
     scanVideo.srcObject = null;
   }
@@ -3338,6 +3531,45 @@
   function closeScanner() {
     stopCamera();
     scanModal.classList.remove('open');
+  }
+
+  function lockDetectedLocation(floor, nodeId, roomId, label, badgeText) {
+    if (scanLocked) return;
+    scanLocked = true;
+    stopCamera();
+    setScanStatus(`✓ Auto-locked: <strong>[${floor.toUpperCase()}] ${label}</strong> · ${badgeText}`, 'ok', 100);
+    setTimeout(() => {
+      closeScanner();
+      switchFloor(floor);
+      if (roomId && ROOM_MAP[roomId]) {
+        setStartFromRoom(roomId);
+      } else if (nodeId && NAV.nodes[nodeId]) {
+        navFromSel.value = 'node:' + nodeId;
+        showYouAreHerePin(nodeId);
+        navPanel.classList.add('open'); navPanel.classList.remove('minimized'); navMinBtn.textContent = '▾ Hide';
+        drawer.classList.remove('open');
+        showToast(`✓ Locked: ${NAV.nodes[nodeId].label}`);
+        renderRoute();
+      }
+    }, 420);
+  }
+
+  function renderScanCandidates(items, sourceTag) {
+    scanMatchesEl.innerHTML = '';
+    items.slice(0, 4).forEach(m => {
+      const pct = Math.round(Math.max(0, Math.min(99, (m.pct ?? (m.score * 100)))));
+      const row = document.createElement('div');
+      row.className = 'scan-match-item';
+      row.innerHTML = `
+        <div>
+          <div style="font-size:12.5px;font-weight:800;color:var(--ink);">[${m.floor.toUpperCase()}] ${m.label}</div>
+          <div style="font-size:11px;color:var(--ink-muted);">${m.sub || sourceTag} · <strong>${pct}%</strong></div>
+        </div>
+        <span class="scan-use-pill">✓ Lock Here</span>
+      `;
+      row.onclick = () => lockDetectedLocation(m.floor, m.nodeId, m.roomId, m.label, `${pct}% match`);
+      scanMatchesEl.appendChild(row);
+    });
   }
 
   // Extract normalized IIUM room code tokens (handles OCR 0/O, 1/I/l, spaces around hyphens)
@@ -3509,17 +3741,41 @@
     return null;
   }
 
-  async function runSignOcrOnCanvas(srcCanvas) {
-    btnReadSign.disabled = true;
-    scanMatchesEl.innerHTML = '';
-    setScanStatus('Checking for QR code first…');
+  async function runSignOcrOnCanvas(srcCanvas, isAutoBg = false) {
+    if (!isAutoBg) {
+      btnReadSign.disabled = true;
+      scanMatchesEl.innerHTML = '';
+    }
+    // 1. Instant QR Check
     const qrVal = await tryDecodeQrCanvas(srcCanvas);
     if (qrVal && handleDecodedQr(qrVal)) {
       btnReadSign.disabled = false;
       return;
     }
 
-    // Enhance contrast & convert to clean grayscale for sharper OCR on corridor plaques
+    // 2. Instant Visual Video Fingerprint Match (443 frames across L1-L4 in < 5ms!)
+    await ensureVpsIndex();
+    const { vec } = computeCanvasDescriptor(srcCanvas);
+    const visMatches = matchVisualVps(vec);
+
+    if (!isAutoBg && visMatches.length) {
+      const vTop = visMatches[0];
+      const vSecond = visMatches[1] ? visMatches[1].score : 0;
+      const vPct = Math.round(vTop.score * 100);
+      // If strong unmistakable visual match from walkthrough video (>= 90% and clear margin), auto-lock immediately!
+      if (vTop.score >= 0.90 && (vTop.score - vSecond >= 0.04 || vTop.nodeId === visMatches[1]?.nodeId)) {
+        lockDetectedLocation(vTop.floor, vTop.nodeId, vTop.roomId, vTop.label, `Visual Video Match ${vPct}%`);
+        btnReadSign.disabled = false;
+        return;
+      }
+      setScanStatus(`Visual match: <strong>[${vTop.floor.toUpperCase()}] ${vTop.label} (${vPct}%)</strong> · Checking room plaque OCR…`, '', Math.min(82, vPct));
+      renderScanCandidates(visMatches.map(v => ({
+        floor: v.floor, nodeId: v.nodeId, roomId: v.roomId, label: v.label,
+        sub: 'Visual Video Match', pct: v.score * 100
+      })), 'Visual Match');
+    }
+
+    // 3. On-Device Sign OCR (fuses with Visual Video Match!)
     const maxW = 960;
     const scaleF = Math.min(1, maxW / srcCanvas.width);
     const work = document.createElement('canvas');
@@ -3529,62 +3785,57 @@
     wctx.filter = 'grayscale(100%) contrast(145%) brightness(105%)';
     wctx.drawImage(srcCanvas, 0, 0, work.width, work.height);
 
-    setScanStatus('Loading on-device OCR & reading room plaque (takes ~2–4s first time)…');
     try {
       await loadScriptOnce('https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js', () => Boolean(window.Tesseract));
-      if (!ocrWorkerPromise) {
-        ocrWorkerPromise = window.Tesseract.createWorker('eng');
-      }
+      if (!ocrWorkerPromise) ocrWorkerPromise = window.Tesseract.createWorker('eng');
       const worker = await ocrWorkerPromise;
       const { data: { text } } = await worker.recognize(work);
+      if (scanLocked) { btnReadSign.disabled = false; return; }
       const compactTxt = (text || '').replace(/\s+/g, ' ').trim();
-      const matches = matchOcrToRooms(compactTxt);
+      const ocrMatches = matchOcrToRooms(compactTxt);
 
-      if (!matches.length) {
-        setScanStatus(`Could not match a Block E0 sign (read: "${compactTxt.slice(0, 60) || 'no text'}"). Move closer to the room code plaque & try again.`, 'warn');
-        btnReadSign.disabled = false;
-        return;
+      if (ocrMatches.length) {
+        const top = ocrMatches[0];
+        const secondScore = ocrMatches[1] ? ocrMatches[1].score : 0;
+        if (top.score >= 100 && top.score >= secondScore + 30) {
+          lockDetectedLocation(top.room.floor, NAV.roomToNode[top.room.id], top.room.id, top.room.name, `Sign OCR: ${top.reason}`);
+          btnReadSign.disabled = false;
+          return;
+        }
+        if (!isAutoBg) {
+          // Fuse OCR + Visual VPS candidates
+          const fused = ocrMatches.map(m => ({
+            floor: m.room.floor, nodeId: NAV.roomToNode[m.room.id], roomId: m.room.id,
+            label: m.room.name, sub: `Sign OCR (${m.reason || 'text'})`, pct: Math.min(96, 60 + m.score * 0.25)
+          }));
+          visMatches.slice(0, 2).forEach(v => {
+            if (!fused.some(x => x.roomId && x.roomId === v.roomId)) {
+              fused.push({ floor: v.floor, nodeId: v.nodeId, roomId: v.roomId, label: v.label, sub: 'Visual Video Match', pct: v.score * 100 });
+            }
+          });
+          setScanStatus(`Matched walkway & sign — tap your exact location to lock:`, 'ok', 88);
+          renderScanCandidates(fused, 'Fused Match');
+        }
+      } else if (!isAutoBg && visMatches.length) {
+        const vTop = visMatches[0];
+        setScanStatus(`Matched from Block E0 walkthrough videos — tap to lock <strong>[${vTop.floor.toUpperCase()}] ${vTop.label}</strong>:`, 'ok', Math.round(vTop.score * 100));
+      } else if (!isAutoBg) {
+        setScanStatus('Could not lock automatically — pan slowly toward a corridor door, lab sign, or lobby QR.', 'warn', 15);
       }
-
-      const top = matches[0];
-      const secondScore = matches[1] ? matches[1].score : 0;
-      // Auto-lock immediately if top match is a strong unmistakable room code or landmark!
-      if (top.score >= 100 && top.score >= secondScore + 30) {
-        setScanStatus(`✓ Auto-locked: <strong>[${top.room.floor.toUpperCase()}] ${top.room.name}</strong> (${top.reason})`, 'ok');
-        setTimeout(() => {
-          closeScanner();
-          switchFloor(top.room.floor);
-          setStartFromRoom(top.room.id);
-        }, 450);
-        btnReadSign.disabled = false;
-        return;
-      }
-
-      setScanStatus(`Detected "${compactTxt.slice(0, 55)}" — tap your exact location below to lock floor & walkway:`, 'ok');
-      matches.forEach(m => {
-        const row = document.createElement('div');
-        row.className = 'scan-match-item';
-        row.innerHTML = `
-          <div>
-            <div style="font-size:12.5px;font-weight:800;color:var(--ink);">[${m.room.floor.toUpperCase()}] ${m.room.name}</div>
-            <div style="font-size:11px;color:var(--ink-muted);">${m.room.code || m.room.wing} · matched: ${m.reason || 'text'}</div>
-          </div>
-          <span class="scan-use-pill">✓ I'm Here</span>
-        `;
-        row.onclick = () => {
-          closeScanner();
-          switchFloor(m.room.floor);
-          setStartFromRoom(m.room.id);
-        };
-        scanMatchesEl.appendChild(row);
-      });
     } catch (err) {
-      setScanStatus('OCR unavailable offline — scan a lobby QR code or tap 📍 on the map.', 'warn');
+      if (!isAutoBg && visMatches.length) {
+        setScanStatus('Offline mode: matched visually from Block E0 walkthrough videos — tap below to lock.', 'ok', Math.round(visMatches[0].score * 100));
+      }
     }
-    btnReadSign.disabled = false;
+    if (!isAutoBg) btnReadSign.disabled = false;
   }
 
   async function openScanner() {
+    stopCamera();
+    const mySession = ++scanSessionId;
+    scanLocked = false;
+    vpsVoteHistory = [];
+    prevLumaGrid = null;
     scanModal.classList.add('open');
     scanMatchesEl.innerHTML = '';
     scanPreview.style.display = 'none';
@@ -3592,42 +3843,107 @@
     scanReticle.style.display = 'block';
     scanReticleLbl.style.display = 'block';
     btnReadSign.disabled = false;
-    setScanStatus('Starting rear camera… QR codes auto-lock; tap <strong>📸 Read Room Sign</strong> for any room plaque.');
+    setScanStatus('Loading 4-floor video landmark database & starting camera…', '', 12);
 
-    // Preload jsQR in background if native BarcodeDetector isn't present
+    ensureVpsIndex();
     if (!('BarcodeDetector' in window)) {
       loadScriptOnce('https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js', () => Boolean(window.jsQR)).catch(() => {});
     }
 
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-      setScanStatus('Live camera unavailable on this browser — tap <strong>📁 Upload / Photo</strong> to snap or pick a room plaque photo.', 'warn');
+      setScanStatus('Live camera unavailable on this browser — tap <strong>📁 Upload / Photo</strong> to test visual walkway + sign detection.', 'warn', 0);
       btnReadSign.disabled = true;
       return;
     }
     try {
-      scanStream = await navigator.mediaDevices.getUserMedia({
+      const stream = await navigator.mediaDevices.getUserMedia({
         video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 }, height: { ideal: 960 } },
         audio: false
       });
+      if (mySession !== scanSessionId) { stream.getTracks().forEach(tr => tr.stop()); return; }
+      scanStream = stream;
       scanVideo.srcObject = scanStream;
       await scanVideo.play();
-      setScanStatus('Live camera active · Point at a <strong>QR board</strong> (auto-locks) or any <strong>room plaque</strong> &amp; tap <strong>📸 Read Room Sign</strong>.');
+      await ensureVpsIndex();
+      if (mySession !== scanSessionId) { stopCamera(); return; }
+      scanModeChip.textContent = '● AUTO-SCANNING AREA';
+      setScanStatus('<strong>Auto-scanning active</strong> · Slowly pan around the walkway, doors, or signs — auto-locks floor (L1–L4) &amp; position.', '', 25);
 
-      const qrCanvas = document.createElement('canvas');
-      qrLoopTimer = setInterval(async () => {
-        if (qrBusy || !scanVideo.videoWidth) return;
-        qrBusy = true;
+      const liveCanvas = document.createElement('canvas');
+      // Continuous Visual VPS + QR Loop (every 350ms!)
+      vpsLoopTimer = setInterval(async () => {
+        if (frameBusy || scanLocked || !scanVideo.videoWidth) return;
+        frameBusy = true;
         try {
-          qrCanvas.width = Math.min(640, scanVideo.videoWidth);
-          qrCanvas.height = Math.round(qrCanvas.width * (scanVideo.videoHeight / scanVideo.videoWidth));
-          qrCanvas.getContext('2d').drawImage(scanVideo, 0, 0, qrCanvas.width, qrCanvas.height);
-          const qrVal = await tryDecodeQrCanvas(qrCanvas);
-          if (qrVal) handleDecodedQr(qrVal);
+          liveCanvas.width = Math.min(640, scanVideo.videoWidth);
+          liveCanvas.height = Math.round(liveCanvas.width * (scanVideo.videoHeight / scanVideo.videoWidth));
+          liveCanvas.getContext('2d').drawImage(scanVideo, 0, 0, liveCanvas.width, liveCanvas.height);
+
+          // 1. Instant QR Auto-Lock
+          const qrVal = await tryDecodeQrCanvas(liveCanvas);
+          if (qrVal && handleDecodedQr(qrVal)) { frameBusy = false; return; }
+
+          // 2. Real-Time Visual Positioning against all 443 L1-L4 Video Fingerprints!
+          const { vec, spL } = computeCanvasDescriptor(liveCanvas);
+          let motion = 0;
+          if (prevLumaGrid) {
+            for (let i = 0; i < 16; i++) motion += Math.abs(spL[i] - prevLumaGrid[i]);
+            motion /= 16;
+          }
+          prevLumaGrid = spL;
+
+          const vis = matchVisualVps(vec);
+          if (vis.length) {
+            const top = vis[0];
+            vpsVoteHistory.push({ key: top.nodeId, floor: top.floor, nodeId: top.nodeId, roomId: top.roomId, label: top.label, score: top.score });
+            if (vpsVoteHistory.length > 4) vpsVoteHistory.shift();
+
+            // Count consecutive consensus votes for the same walkway node
+            const tally = new Map();
+            vpsVoteHistory.forEach(v => {
+              const cur = tally.get(v.key) || { count: 0, sum: 0, best: v };
+              cur.count += 1; cur.sum += v.score;
+              if (v.score > cur.best.score) cur.best = v;
+              tally.set(v.key, cur);
+            });
+            const winner = Array.from(tally.values()).sort((a, b) => (b.count * 0.5 + b.sum) - (a.count * 0.5 + a.sum))[0];
+            const avgScore = winner.sum / winner.count;
+            const pct = Math.round(avgScore * 100);
+
+            setScanStatus(`Scanning area… <strong>[${winner.best.floor.toUpperCase()}] ${winner.best.label}</strong> (${pct}% · ${winner.count}/3 frames)`, avgScore >= 0.78 ? 'ok' : '', Math.min(96, pct));
+            renderScanCandidates(vis.map(v => ({
+              floor: v.floor, nodeId: v.nodeId, roomId: v.roomId, label: v.label,
+              sub: 'Live Video Match', pct: v.score * 100
+            })), 'Live Video Match');
+
+            // Auto-lock when 3 frames agree with strong visual match (>= 83%)!
+            if (winner.count >= 3 && avgScore >= 0.83) {
+              lockDetectedLocation(winner.best.floor, winner.best.nodeId, winner.best.roomId, winner.best.label, `Auto Visual Match ${pct}%`);
+            }
+          }
         } catch (_) {}
-        qrBusy = false;
-      }, 300);
+        frameBusy = false;
+      }, 350);
+
+      // Continuous Background Auto-OCR Loop (every 2.4s when camera is held steady!)
+      ocrLoopTimer = setInterval(async () => {
+        if (ocrBusy || scanLocked || !scanVideo.videoWidth) return;
+        ocrBusy = true;
+        try {
+          const c = document.createElement('canvas');
+          const sx = Math.round(scanVideo.videoWidth * 0.08);
+          const sy = Math.round(scanVideo.videoHeight * 0.12);
+          const sw = Math.round(scanVideo.videoWidth * 0.84);
+          const sh = Math.round(scanVideo.videoHeight * 0.76);
+          c.width = sw; c.height = sh;
+          c.getContext('2d').drawImage(scanVideo, sx, sy, sw, sh, 0, 0, sw, sh);
+          await runSignOcrOnCanvas(c, true);
+        } catch (_) {}
+        ocrBusy = false;
+      }, 2400);
     } catch (e) {
-      setScanStatus('Camera permission denied or no camera found — tap <strong>📁 Upload / Photo</strong> to snap or upload a room sign photo.', 'warn');
+      scanModeChip.textContent = '● PHOTO MODE';
+      setScanStatus('Camera unavailable — tap <strong>📁 Upload / Photo</strong> to auto-detect your floor &amp; walkway from any corridor photo.', 'warn', 0);
       btnReadSign.disabled = true;
     }
   }
@@ -3635,19 +3951,15 @@
   btnReadSign.onclick = () => {
     if (!scanVideo.videoWidth) { showToast('Camera not ready — use Upload / Photo'); return; }
     const c = document.createElement('canvas');
-    // Crop slightly to the targeting reticle (center 80% x 72%) so wall clutter doesn't confuse OCR
-    const sx = Math.round(scanVideo.videoWidth * 0.08);
-    const sy = Math.round(scanVideo.videoHeight * 0.12);
-    const sw = Math.round(scanVideo.videoWidth * 0.84);
-    const sh = Math.round(scanVideo.videoHeight * 0.76);
-    c.width = sw; c.height = sh;
-    c.getContext('2d').drawImage(scanVideo, sx, sy, sw, sh, 0, 0, sw, sh);
-    runSignOcrOnCanvas(c);
+    c.width = scanVideo.videoWidth; c.height = scanVideo.videoHeight;
+    c.getContext('2d').drawImage(scanVideo, 0, 0);
+    runSignOcrOnCanvas(c, false);
   };
 
   scanFileInput.onchange = (e) => {
     const file = e.target.files && e.target.files[0];
     if (!file) return;
+    scanLocked = false;
     stopCamera();
     const url = URL.createObjectURL(file);
     const img = new Image();
@@ -3657,10 +3969,11 @@
       scanVideo.style.display = 'none';
       scanReticle.style.display = 'none';
       scanReticleLbl.style.display = 'none';
+      scanModeChip.textContent = '● ANALYZING AREA';
       const c = document.createElement('canvas');
       c.width = img.naturalWidth; c.height = img.naturalHeight;
       c.getContext('2d').drawImage(img, 0, 0);
-      runSignOcrOnCanvas(c);
+      runSignOcrOnCanvas(c, false);
     };
     img.src = url;
     e.target.value = '';

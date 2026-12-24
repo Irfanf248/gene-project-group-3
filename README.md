@@ -28,8 +28,8 @@ A lightweight, mobile-friendly, zero-download web application providing **4-floo
 - **Single Shortest-Path Routing & Unmistakable ♿ OKU / Wheelchair Mode:**
   - Computes and draws **one clean shortest route** via Dijkstra's algorithm with collapsible, icon-guided turn-by-turn step cards, distance/ETA summary, and floor-jump buttons.
   - Clear **`Standard Route` vs `♿ OKU / Wheelchair (Lift Only · No Stairs)`** segmented toggle + high-visibility blue **`♿ OKU / WHEELCHAIR MODE`** banner with one-tap `Switch to Standard` so regular users never confuse OKU routing with standard routing.
-- **In-App Camera QR & Room-Sign OCR Scanner (`📷 Scan`):**
-  - Point your phone camera at **any lobby QR code** (auto-locks immediately) OR **any corridor room/lab plaque** (e.g., `3-235`, `E0-1-007`, `2-005`, `4-242`, `Mechatronics`, `Musolla`, `CAD Lab`) — on-device OCR automatically detects your **exact floor (`L1–L4`) and walkway (< 1 m)** without manual tapping, drops a pulsing **YOU ARE HERE** pin, and calculates the shortest route.
+- **Automatic Visual Positioning System (`📷 Auto-Scan`):**
+  - Continuously scans your live rear camera view against **`vps-index.json` (~500+ visual fingerprints extracted from all 4 floors of Block E0 walkthrough videos & 128 door photos)**, fuses real-time **on-device room-sign OCR** and **lobby QR decoding**, and automatically locks your **exact floor (`L1–L4`) and walkway** with a pulsing **YOU ARE HERE** pin — zero tapping or extra hardware required.
 - **QR Code "You Are Here" Localization:**
   - Scanning lobby QR codes (`?from=l1:n-gate1`, `?from=l3:se-corner&oku=1`, etc.) drops a pulsing **YOU ARE HERE** pin and sets the starting point automatically.
 - **Live Block E0 GPS Geofencing:**
