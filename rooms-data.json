@@ -659,7 +659,7 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Production Laboratory (E0-1-010, Level 1 East Wing). Lab Coordinators: Assoc. Prof. Dr. Nor Farah Huda bt. Abd Halim (farahudahalim@iium.edu.my) & Assoc. Prof. Dr. Azhar Hajar bt. Zainal.",
+      "notes": "Production Laboratory (E0-1-010, Level 1 East Wing). Lab Coordinators: Assoc. Prof. Dr. Nor Farah Huda bt. Abd Halim (farahudahalim@iium.edu.my) & Assoc. Prof. Dr. Aishah Najiah bt. Dahnel (aishahnajiah@iium.edu.my).",
       "photos": [
         {
           "src": "photos/l1_prod_door.jpg",
@@ -916,12 +916,8 @@
       "notes": "Materials Laboratory on Level 1 South Extension (west side).",
       "photos": [
         {
-          "src": "photos/l1_materials_door.jpg",
-          "caption": "Materials Laboratory Entrance Corridor & Door (1-31)"
-        },
-        {
           "src": "photos/l1_materials_sign.jpg",
-          "caption": "Materials Laboratory Plaque & Guidelines (1-31)"
+          "caption": "Materials Laboratory Front Door Plaque & Guidelines (1-31)"
         }
       ],
       "cx": 1022.5,
@@ -1516,8 +1512,8 @@
       "floor": "l2",
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
-      "name": "TAU LR 9 (LECTURE ROOM)",
-      "code": "2-85 / 2-068 · West",
+      "name": "TAU LR 9 / LECTURE ROOM",
+      "code": "2-86 / 2-067 · West",
       "type": "lecture",
       "wing": "West Wing",
       "isLecturer": false,
@@ -1527,11 +1523,11 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Lecture Room TAU LR 9 (2-85 / 2-068) along Level 2 West Corridor.",
+      "notes": "Level 2 West Wing Lecture Room (Room 2-86 / 2-067, TAU LR 9 corridor).",
       "photos": [
         {
           "src": "photos/l2_w_lecture.jpg",
-          "caption": "TAU LR 9 / Level 2 West Lecture Room Door (2-85)"
+          "caption": "Level 2 West Lecture Room Door (2-86 / 2-067)"
         }
       ],
       "cx": 798.5,
@@ -2123,7 +2119,7 @@
       "floorLabel": "Level 2",
       "block": "Block TAU (E0)",
       "name": "POSTGRADUATE COMMON ROOM (BROTHER)",
-      "code": "PG Brothers · L2",
+      "code": "2-106 · PG Brothers",
       "type": "lecture",
       "wing": "South Extension",
       "isLecturer": false,
@@ -2133,11 +2129,11 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Postgraduate Common Room Brothers E0 (PGCRB E0) in Level 2 South Extension.",
+      "notes": "Postgraduate Common Room Brothers E0 (PGCRB E0, Room 2-106) in Level 2 South Extension.",
       "photos": [
         {
           "src": "photos/l2_pg_brother.jpg",
-          "caption": "Postgraduate Common Room Brothers E0 (PGCRB E0)"
+          "caption": "Postgraduate Common Room Brothers E0 (PGCRB E0 · 2-106)"
         }
       ],
       "cx": 1335.0,
@@ -2650,12 +2646,7 @@
       "directoryLabel": "",
       "consultation": "",
       "notes": "West wing north lecture/seminar room (TAU SR 12: 3-170 / 3-066).",
-      "photos": [
-        {
-          "src": "photos/west_lecture_top.jpg",
-          "caption": "TAU SR 12 Front Door"
-        }
-      ],
+      "photos": [],
       "cx": 810.0,
       "cy": 340.0
     },
@@ -3123,10 +3114,6 @@
         {
           "src": "photos/sw_toilet.jpg",
           "caption": "SW Restroom Entrance"
-        },
-        {
-          "src": "photos/directory_board.jpg",
-          "caption": "Block TAU (E0) Level 3 Directory Board Nearby"
         }
       ],
       "cx": 712.5,
@@ -3395,10 +3382,6 @@
         {
           "src": "photos/lec_3_208_3_036.jpg",
           "caption": "Room 3-208 / 3-036 Door"
-        },
-        {
-          "src": "photos/lec_3_035.jpg",
-          "caption": "Room 3-035 Door"
         }
       ],
       "cx": 1796.0,
@@ -3954,11 +3937,11 @@
       "directoryUrl": "",
       "directoryLabel": "",
       "consultation": "",
-      "notes": "Level 4 South-East Lecturer Office Suite — includes Room 4-019/4-259 (Assoc. Prof. Dr. Yasser Asrul Ahmad) and Room 4-018 (Dr. Md. Abdul Maleque).",
+      "notes": "Level 4 South-East Lecturer Office Suite — includes Room 4-015 / 4-259 (Assoc. Prof. Dr. Yassin Nimir) and Room 4-018 (Dr. Md. Abdul Maleque).",
       "photos": [
         {
           "src": "photos/l4_lec_se_yasser.jpg",
-          "caption": "Office 4-019 / 4-259 — Assoc. Prof. Dr. Yasser Asrul"
+          "caption": "Office 4-015 / 4-259 — Assoc. Prof. Dr. Yassin Nimir"
         },
         {
           "src": "photos/l4_lec_se_maleque.jpg",
