@@ -410,8 +410,38 @@
   .step-card.arrive .step-ico { background: #15803D; color: #FFFFFF; }
   .step-dist { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--ink-muted); margin-top: 2px; }
 
-  .gps-banner { padding: 8px 12px; background: #EFF6FF; border-top: 1px solid #BFDBFE; font-size: 11.5px; color: #1E3A8A; display: none; flex-direction: column; gap: 6px; }
+  .gps-banner { padding: 9px 12px; background: #EFF6FF; border-top: 1px solid #BFDBFE; font-size: 11.5px; color: #1E3A8A; display: none; flex-direction: column; gap: 7px; }
   .gps-banner.show { display: flex; }
+  .gps-banner.warn { background: #FFFBEB; border-top-color: #FDE68A; color: #92400E; }
+  .indoor-fix-row { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .indoor-lvl-lbl { font-size: 11px; font-weight: 800; margin-right: 2px; }
+  .indoor-fl-btn {
+    padding: 4px 8px; border-radius: 7px; border: 1.5px solid #CBD5E1; background: #FFFFFF;
+    color: var(--ink); font-family: 'Space Grotesk', sans-serif; font-size: 11px; font-weight: 700; cursor: pointer;
+  }
+  .indoor-fl-btn.active { background: var(--teal); color: #FCD34D; border-color: var(--teal); }
+  .pin-map-btn {
+    padding: 7px 10px; border-radius: 8px; border: 1.5px solid var(--teal); background: var(--teal);
+    color: #FFFDF8; font-family: inherit; font-size: 11.8px; font-weight: 700; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .pin-map-btn.picking { background: #D97706; border-color: #B45309; color: #FFFFFF; }
+  .pick-banner {
+    position: absolute; top: 64px; left: 50%; transform: translateX(-50%);
+    background: #B45309; color: #FFFFFF; border: 2px solid #FDE68A; border-radius: 999px;
+    padding: 7px 14px; font-size: 12px; font-weight: 800; box-shadow: 0 10px 26px rgba(180,83,9,0.35);
+    display: none; align-items: center; gap: 10px; z-index: 28; white-space: nowrap; max-width: calc(100% - 24px);
+  }
+  .pick-banner.show { display: inline-flex; }
+  .map-stage.pick-mode { cursor: crosshair; }
+  .map-stage.pick-mode .room-group:hover rect:first-child { stroke: #D97706; stroke-width: 4.5; }
+  .drawer-nav-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .nav-btn-secondary {
+    width: 100%; padding: 10px 10px; border-radius: 10px; border: 1.5px solid var(--teal);
+    background: #FFFFFF; color: var(--teal); font-family: inherit; font-size: 12.2px; font-weight: 700;
+    cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .nav-btn-secondary:hover { background: #E8F1F4; }
   .gmaps-link { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 10px; border-radius: 8px; background: #1D4ED8; color: #FFFFFF; font-size: 12px; font-weight: 700; text-decoration: none; }
 
   /* Room Photo & Lecturer Profile Drawer */
@@ -593,6 +623,12 @@
 
 <main class="app-shell">
   <section class="map-stage" id="viewport">
+    <!-- Tap-to-Pin Start Location Helper Banner -->
+    <div class="pick-banner" id="pick-banner">
+      <span>📍 Tap the room you are currently at on the map</span>
+      <button class="oku-off-btn" id="cancel-pick-btn" type="button">Cancel</button>
+    </div>
+
     <!-- Unmistakable OKU / Wheelchair Mode Active Banner -->
     <div class="oku-alert-banner" id="oku-alert-banner">
       <span data-i18n="okuBannerText">♿ OKU / WHEELCHAIR MODE · Lift-Only (No Stairs)</span>
@@ -2432,6 +2468,7 @@
           <div class="nav-row">
             <span class="nav-dot start"></span>
             <select class="nav-select" id="nav-from" aria-label="Starting point"></select>
+            <button class="nav-swap" id="pick-start-btn" title="Tap your exact room on the map">📍</button>
             <button class="nav-swap" id="nav-swap" title="Swap">⇅</button>
           </div>
           <div class="nav-row">
@@ -2461,7 +2498,15 @@
         <div class="steps-wrap" id="nav-steps"></div>
         <div class="gps-banner" id="gps-banner">
           <span id="gps-status-text"></span>
-          <a class="gmaps-link" href="https://www.google.com/maps/dir/?api=1&destination=3.25265,101.73258&travelmode=walking" target="_blank" rel="noopener" data-i18n="openGmaps">Open Google Maps to Block E0 ↗</a>
+          <div class="indoor-fix-row" id="indoor-floor-row" style="display:none;">
+            <span class="indoor-lvl-lbl">My Floor:</span>
+            <button class="indoor-fl-btn" type="button" data-ifl="l1">L1</button>
+            <button class="indoor-fl-btn" type="button" data-ifl="l2">L2</button>
+            <button class="indoor-fl-btn active" type="button" data-ifl="l3">L3</button>
+            <button class="indoor-fl-btn" type="button" data-ifl="l4">L4</button>
+          </div>
+          <button class="pin-map-btn" id="gps-pin-map-btn" type="button" style="display:none;">📍 Tap My Exact Room on Map</button>
+          <a class="gmaps-link" id="gmaps-link" href="https://www.google.com/maps/dir/?api=1&destination=3.25265,101.73258&travelmode=walking" target="_blank" rel="noopener" data-i18n="openGmaps">Open Google Maps to Block E0 ↗</a>
         </div>
       </div>
     </div>
@@ -2478,7 +2523,10 @@
       <div class="drawer-body">
         <div id="d-lec-card"></div>
         <p class="drawer-notes" id="d-notes"></p>
-        <button class="nav-btn-primary" id="nav-to-room-btn" data-i18n="btnNavHere">↱ Shortest Route to This Room</button>
+        <div class="drawer-nav-row">
+          <button class="nav-btn-primary" id="nav-to-room-btn" data-i18n="btnNavHere">↱ Route Here</button>
+          <button class="nav-btn-secondary" id="nav-from-room-btn" data-i18n="btnStartHere">📍 Start From Here</button>
+        </div>
         <div id="d-photo-area"></div>
         <div class="thumb-strip" id="d-thumbs"></div>
         <div class="share-row">
@@ -2544,7 +2592,7 @@
       okuBannerText: '♿ OKU / WHEELCHAIR MODE · Lift-Only (No Stairs)',
       okuSwitchStd: 'Switch to Standard',
       openGmaps: 'Open Google Maps to Block E0 ↗',
-      btnNavHere: '↱ Shortest Route to This Room',
+      btnNavHere: '↱ Route Here', btnStartHere: '📍 Start From Here',
       btnCopyLink: 'Copy Room Link', btnWaShare: 'Share on WhatsApp',
       geoIdle: 'Check E0 GPS', geoAtE0: 'At Block E0 (KOE)', geoNearE0: 'Near KOE', geoAway: 'from E0 KOE',
       guideTitle: 'How to Read Block E0 Floors & Room Codes',
@@ -2568,7 +2616,7 @@
       okuBannerText: '♿ MOD OKU / KERUSI RODA · Lif Sahaja (Tiada Tangga)',
       okuSwitchStd: 'Tukar ke Biasa',
       openGmaps: 'Buka Google Maps ke Blok E0 ↗',
-      btnNavHere: '↱ Laluan Terpendek ke Bilik Ini',
+      btnNavHere: '↱ Laluan ke Sini', btnStartHere: '📍 Mula Dari Sini',
       btnCopyLink: 'Salin Pautan Bilik', btnWaShare: 'Kongsi di WhatsApp',
       geoIdle: 'Semak GPS E0', geoAtE0: 'Di Blok E0 (KOE)', geoNearE0: 'Berhampiran KOE', geoAway: 'dari E0 KOE',
       guideTitle: 'Panduan Aras & Kod Bilik Blok E0',
@@ -2592,7 +2640,7 @@
       okuBannerText: '♿ وضع ذوي الإعاقة مفعّل · المصعد فقط (بدون درج)',
       okuSwitchStd: 'العودة للوضع العادي',
       openGmaps: 'افتح خرائط جوجل إلى المبنى E0 ↗',
-      btnNavHere: '↱ أقصر مسار إلى هذه الغرفة',
+      btnNavHere: '↱ توجيه إلى هنا', btnStartHere: '📍 ابدأ من هنا',
       btnCopyLink: 'نسخ رابط الغرفة', btnWaShare: 'مشاركة عبر واتساب',
       geoIdle: 'فحص موقع E0', geoAtE0: 'أنت في المبنى E0', geoNearE0: 'بالقرب من الكلية', geoAway: 'عن المبنى E0',
       guideTitle: 'دليل طوابق ورموز المبنى E0',
@@ -2609,7 +2657,8 @@
   let okuMode = false;
   let scale = 1, tx = 0, ty = 0, dragging = false, moved = false, sx = 0, sy = 0;
   let gpsWatchId = null;
-  let gpsState = { active: false, nearestNode: null, x: null, y: null, heading: null };
+  let gpsState = { active: false, nearestNode: null, x: null, y: null, accuracy: null, lowAccuracy: false, atE0: false };
+  let pickStartMode = false;
   const activePointers = new Map();
   let pinchStartDist = 0, pinchStartScale = 1;
 
@@ -2673,6 +2722,7 @@
     activeFloor = floor;
     document.querySelectorAll('.floor-svg').forEach(s => s.classList.toggle('active', s.id === 'svg-' + floor));
     document.querySelectorAll('.floor-btn').forEach(b => b.classList.toggle('active', b.dataset.floor === floor));
+    document.querySelectorAll('.indoor-fl-btn').forEach(b => b.classList.toggle('active', b.dataset.ifl === floor));
     document.querySelectorAll('.jump-btn').forEach(b => b.classList.toggle('active', b.dataset.floor === floor));
     renderGpsDot();
   }
@@ -2707,7 +2757,7 @@
     applyTransform();
   }, { passive: false });
   viewport.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('.map-controls') || e.target.closest('.drawer') || e.target.closest('.nav-panel') || e.target.closest('.stage-top-bar') || e.target.closest('.quick-search') || e.target.closest('.geo-pill') || e.target.closest('.floor-switcher') || e.target.closest('.oku-alert-banner')) return;
+    if (e.target.closest('.map-controls') || e.target.closest('.drawer') || e.target.closest('.nav-panel') || e.target.closest('.stage-top-bar') || e.target.closest('.quick-search') || e.target.closest('.geo-pill') || e.target.closest('.floor-switcher') || e.target.closest('.oku-alert-banner') || e.target.closest('.pick-banner')) return;
     activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (activePointers.size === 2) {
       const pts = Array.from(activePointers.values());
@@ -3025,7 +3075,14 @@
     drawer.classList.add('open');
   }
 
-  svgRooms.forEach(g => g.addEventListener('click', () => { if (!moved) openRoom(g.dataset.id); }));
+  svgRooms.forEach(g => g.addEventListener('click', () => {
+    if (moved) return;
+    if (pickStartMode) {
+      setStartFromRoom(g.dataset.id);
+      return;
+    }
+    openRoom(g.dataset.id);
+  }));
   searchInput.addEventListener('input', renderDirectory);
   floorFilter.addEventListener('change', () => { renderDirectory(); if (floorFilter.value !== 'all') switchFloor(floorFilter.value); });
   searchInput.addEventListener('keydown', (e) => {
@@ -3160,11 +3217,59 @@
     `;
   }
 
+  const pickBanner = document.getElementById('pick-banner');
+  const indoorFloorRow = document.getElementById('indoor-floor-row');
+  const gpsPinMapBtn = document.getElementById('gps-pin-map-btn');
+  const gmapsLink = document.getElementById('gmaps-link');
+
+  function setPickStartMode(on) {
+    pickStartMode = on;
+    viewport.classList.toggle('pick-mode', on);
+    pickBanner.classList.toggle('show', on);
+    gpsPinMapBtn.classList.toggle('picking', on);
+    if (on) {
+      drawer.classList.remove('open');
+      showToast('Tap the room you are currently at on the map');
+    }
+  }
+
+  function setStartFromRoom(rid) {
+    const r = ROOM_MAP[rid];
+    if (!r) return;
+    setPickStartMode(false);
+    navFromSel.value = 'room:' + rid;
+    if (NAV.roomToNode[rid]) showYouAreHerePin(NAV.roomToNode[rid]);
+    navPanel.classList.add('open');
+    navPanel.classList.remove('minimized');
+    navMinBtn.textContent = '▾ Hide';
+    drawer.classList.remove('open');
+    showToast(`Starting point set: [${r.floor.toUpperCase()}] ${r.name}`);
+    renderRoute();
+  }
+
+  document.getElementById('pick-start-btn').onclick = () => setPickStartMode(!pickStartMode);
+  gpsPinMapBtn.onclick = () => setPickStartMode(!pickStartMode);
+  document.getElementById('cancel-pick-btn').onclick = () => setPickStartMode(false);
+  document.querySelectorAll('.indoor-fl-btn').forEach(btn => {
+    btn.onclick = () => {
+      const fl = btn.dataset.ifl;
+      switchFloor(fl);
+      if (gpsState.active && !gpsState.lowAccuracy && gpsState.lastRawX != null) {
+        snapGpsToFloor(fl, gpsState.lastRawX, gpsState.lastRawY, gpsState.accuracy);
+      } else {
+        showToast(`Switched to ${fl.toUpperCase()} — tap your current room on the map`);
+      }
+    };
+  });
+
   function resolveStart() {
     const val = navFromSel.value;
     if (val === 'gps') {
-      if (gpsState.nearestNode) return { node: gpsState.nearestNode, label: 'Your GPS Location' };
-      return { node: activeFloor + ':se-corner', label: `${activeFloor.toUpperCase()} Main Elevator` };
+      if (gpsState.active && gpsState.lowAccuracy) {
+        return { error: 'low-accuracy', accuracy: gpsState.accuracy };
+      }
+      if (gpsState.nearestNode) return { node: gpsState.nearestNode, label: `Your GPS (${NAV.nodes[gpsState.nearestNode]?.label || activeFloor.toUpperCase()})` };
+      return { error: 'no-gps' };
     }
     if (val.startsWith('node:')) {
       const nid = val.slice(5);
@@ -3173,7 +3278,7 @@
     if (val.startsWith('room:')) {
       const rid = val.slice(5);
       const r = ROOM_MAP[rid];
-      return { node: NAV.roomToNode[rid] || 'l3:se-corner', label: r ? `${r.floor.toUpperCase()} · ${r.name}` : 'Start' };
+      return { node: NAV.roomToNode[rid] || 'l3:se-corner', label: r ? `${r.floor.toUpperCase()} · ${r.name}` : 'Start', room: r };
     }
     return { node: 'l3:se-corner', label: 'L3 Main Elevator' };
   }
@@ -3194,6 +3299,20 @@
     const destRoom = ROOM_MAP[destId];
     const destNode = NAV.roomToNode[destId];
     const start = resolveStart();
+
+    if (start.error === 'low-accuracy') {
+      navDistEta.textContent = `Indoor GPS too wide (±${Math.round(start.accuracy || 100)}m)`;
+      navRouteSub.textContent = 'Tap 📍 below to pin your exact floor & room';
+      navStepsEl.innerHTML = `<div class="step-card" style="background:#FFFBEB;border-color:#FDE68A;color:#92400E;"><div class="step-ico" style="background:#FDE68A;color:#92400E;">📍</div><div><div><strong>Indoor GPS cannot pinpoint your exact room or floor.</strong></div><div class="step-dist">Pick your floor (L1–L4) and tap your current room on the map (or select it in the From dropdown above) for the exact shortest route.</div></div></div>`;
+      return;
+    }
+    if (start.error === 'no-gps') {
+      navDistEta.textContent = 'Choose starting location';
+      navRouteSub.textContent = 'Tap 📍 to pin your room, or select a start above';
+      return;
+    }
+
+    if (start.room) showYouAreHerePin(start.node);
 
     // Compute ONE single optimal shortest path!
     const res = shortestSinglePath(start.node, destNode, okuMode);
@@ -3220,6 +3339,7 @@
 
     segments.forEach((seg, sIdx) => {
       const pts = seg.nodes.map(s => [NAV.nodes[s.id].x, NAV.nodes[s.id].y]);
+      if (sIdx === 0 && start.room && start.room.floor === seg.floor) pts.unshift([start.room.cx, start.room.cy]);
       if (sIdx === segments.length - 1) pts.push([destRoom.cx, destRoom.cy]);
       const poly = pts.map(p => `${p[0]},${p[1]}`).join(' ');
       const rl = document.getElementById('route-' + seg.floor);
@@ -3354,52 +3474,93 @@
     const { x, y } = gpsState;
     layer.innerHTML = `<circle cx="${x}" cy="${y}" r="14" fill="#3B82F6" opacity="0.35" class="gps-pulse-ring"/><circle cx="${x}" cy="${y}" r="11" fill="#2563EB" stroke="#FFFFFF" stroke-width="3.5"/>`;
   }
+  function snapGpsToFloor(fl, rawX, rawY, accuracy) {
+    const cx = Math.max(590, Math.min(1810, rawX)), cy = Math.max(80, Math.min(1220, rawY));
+    let nearest = fl + ':se-corner', bestD = Infinity;
+    Object.entries(NAV.nodes).forEach(([nid, pt]) => {
+      if (pt.floor !== fl) return;
+      const d = Math.hypot(pt.x - cx, pt.y - cy);
+      if (d < bestD) { bestD = d; nearest = nid; }
+    });
+    gpsState.x = NAV.nodes[nearest].x; gpsState.y = NAV.nodes[nearest].y; gpsState.nearestNode = nearest;
+    gpsStatusText.textContent = `✓ High-accuracy GPS near ${NAV.nodes[nearest].label} (±${Math.round(accuracy)}m). Note: Web GPS cannot detect floor level — confirm your floor below or tap 📍 to refine.`;
+    renderGpsDot();
+    if (navFromSel.value === 'gps' && navToSel.value) renderRoute();
+  }
+
   function handleGpsPos(pos) {
-    const { latitude, longitude, accuracy } = pos.coords;
+    const { latitude, longitude, accuracy, altitude, altitudeAccuracy } = pos.coords;
     const distM = haversineMeters(latitude, longitude, BLOCK_E0_GEO.lat, BLOCK_E0_GEO.lon);
     const dNorthM = (latitude - BLOCK_E0_GEO.lat) * 111132;
     const dEastM = (longitude - BLOCK_E0_GEO.lon) * 111320 * Math.cos(BLOCK_E0_GEO.lat * Math.PI / 180);
     const rawX = BLOCK_E0_GEO.svgCenterX + dEastM / BLOCK_E0_GEO.metersPerSvgUnit;
     const rawY = BLOCK_E0_GEO.svgCenterY - dNorthM / BLOCK_E0_GEO.metersPerSvgUnit;
+    gpsState.accuracy = accuracy;
+    gpsState.lastRawX = rawX;
+    gpsState.lastRawY = rawY;
 
     geoPill.classList.remove('at-e0', 'near-e0', 'away-e0');
     gpsBanner.classList.add('show');
-    if (distM <= 75) { geoPill.classList.add('at-e0'); geoPillText.textContent = `${t('geoAtE0')} (±${Math.round(accuracy)}m)`; }
-    else if (distM <= 250) { geoPill.classList.add('near-e0'); geoPillText.textContent = `${t('geoNearE0')} (${Math.round(distM)} m)`; }
+    gpsBanner.classList.remove('warn');
+
+    if (distM <= 120) { geoPill.classList.add('at-e0'); geoPillText.textContent = `${t('geoAtE0')} (±${Math.round(accuracy)}m)`; }
+    else if (distM <= 260) { geoPill.classList.add('near-e0'); geoPillText.textContent = `${t('geoNearE0')} (${Math.round(distM)} m)`; }
     else { geoPill.classList.add('away-e0'); geoPillText.textContent = `${distM >= 1000 ? (distM/1000).toFixed(1)+' km' : Math.round(distM)+' m'} ${t('geoAway')}`; }
 
-    if (distM <= 140) {
-      const cx = Math.max(590, Math.min(1810, rawX)), cy = Math.max(80, Math.min(1220, rawY));
-      let nearest = activeFloor + ':se-corner', bestD = Infinity;
-      Object.entries(NAV.nodes).forEach(([nid, pt]) => {
-        if (pt.floor !== activeFloor) return;
-        const d = Math.hypot(pt.x - cx, pt.y - cy);
-        if (d < bestD) { bestD = d; nearest = nid; }
-      });
-      gpsState.x = NAV.nodes[nearest].x; gpsState.y = NAV.nodes[nearest].y; gpsState.nearestNode = nearest;
-      gpsStatusText.textContent = `✓ At Block E0 KOE — near ${NAV.nodes[nearest].label} (±${Math.round(accuracy)}m).`;
-      renderGpsDot();
-      if (navFromSel.value === 'gps' && navToSel.value) renderRoute();
+    // Optional altitude hint ONLY when phone reports high-precision vertical fix (<= 6m)
+    let altHint = '';
+    if (altitude !== null && altitudeAccuracy !== null && altitudeAccuracy <= 6) {
+      const estLvl = Math.max(1, Math.min(4, Math.round((altitude - 56) / 3.8) + 1));
+      altHint = ` (Est. L${estLvl} from altitude — please confirm)`;
+    }
+
+    if (distM <= 220) {
+      gpsState.atE0 = true;
+      indoorFloorRow.style.display = 'flex';
+      gpsPinMapBtn.style.display = 'inline-flex';
+      gmapsLink.style.display = 'none';
+      if (accuracy > 25) {
+        // Honest Indoor GPS Guard: do NOT falsely snap to a random corner when error > 25m!
+        gpsState.lowAccuracy = true;
+        gpsState.x = null; gpsState.nearestNode = null;
+        gpsBanner.classList.add('warn');
+        gpsStatusText.textContent = `✓ At Block E0 KOE, but indoor GPS accuracy is ±${Math.round(accuracy)}m (too wide for exact room or floor${altHint}). Select your floor & tap your current room on the map:`;
+        renderGpsDot();
+        if (navFromSel.value === 'gps' && navToSel.value) renderRoute();
+      } else {
+        gpsState.lowAccuracy = false;
+        snapGpsToFloor(activeFloor, rawX, rawY, accuracy);
+      }
     } else {
+      gpsState.atE0 = false;
+      gpsState.lowAccuracy = false;
       gpsState.x = null; gpsState.nearestNode = null; renderGpsDot();
+      indoorFloorRow.style.display = 'none';
+      gpsPinMapBtn.style.display = 'none';
+      gmapsLink.style.display = 'inline-flex';
       const kmTxt = distM >= 1000 ? `${(distM / 1000).toFixed(2)} km` : `${Math.round(distM)} m`;
-      gpsStatusText.textContent = `You are ${kmTxt} from Block E0 KOE. Use Google Maps to reach Block E0, or preview indoor routes above.`;
+      gpsStatusText.textContent = `You are ${kmTxt} from Block E0 KOE. Use Google Maps to reach Block E0, or pick a start room above.`;
     }
   }
   function toggleGps() {
     if (!navigator.geolocation) { showToast('GPS is not supported on this browser'); return; }
     if (gpsState.active) {
-      navigator.geolocation.clearWatch(gpsWatchId); gpsWatchId = null; gpsState.active = false; gpsState.x = null;
+      navigator.geolocation.clearWatch(gpsWatchId); gpsWatchId = null;
+      gpsState = { active: false, nearestNode: null, x: null, y: null, accuracy: null, lowAccuracy: false, atE0: false };
       gpsBtn.classList.remove('gps-active'); gpsBtn.textContent = '◎ GPS';
       geoPill.classList.remove('at-e0', 'near-e0', 'away-e0'); geoPillText.textContent = t('geoIdle');
-      gpsBanner.classList.remove('show'); renderGpsDot(); showToast('GPS paused'); return;
+      gpsBanner.classList.remove('show', 'warn'); indoorFloorRow.style.display = 'none'; gpsPinMapBtn.style.display = 'none'; gmapsLink.style.display = 'inline-flex';
+      setPickStartMode(false); renderGpsDot(); showToast('GPS paused'); return;
     }
     gpsState.active = true; gpsBtn.classList.add('gps-active'); gpsBtn.textContent = '◎ GPS On';
     geoPillText.textContent = 'Locating...'; navPanel.classList.add('open'); navPanel.classList.remove('minimized'); gpsBanner.classList.add('show');
     gpsStatusText.textContent = 'Checking if you are at Block E0 (KOE)...';
     gpsWatchId = navigator.geolocation.watchPosition(handleGpsPos, () => {
       geoPillText.textContent = 'GPS unavailable';
-      gpsStatusText.textContent = 'GPS unavailable indoors — pick your starting point above.';
+      gpsBanner.classList.add('warn');
+      indoorFloorRow.style.display = 'flex';
+      gpsPinMapBtn.style.display = 'inline-flex';
+      gpsStatusText.textContent = 'GPS signal blocked indoors — pick your floor and tap your exact room on the map:';
     }, { enableHighAccuracy: true, maximumAge: 5000, timeout: 12000 });
   }
 
@@ -3424,9 +3585,13 @@
   document.getElementById('nav-to-room-btn').onclick = () => {
     if (!currentRoomId) return;
     navToSel.value = currentRoomId;
-    if (gpsState.active && gpsState.nearestNode) navFromSel.value = 'gps';
+    if (gpsState.active && gpsState.nearestNode && !gpsState.lowAccuracy) navFromSel.value = 'gps';
     navPanel.classList.add('open'); navPanel.classList.remove('minimized'); navMinBtn.textContent = '▾ Hide';
     drawer.classList.remove('open'); renderRoute();
+  };
+  document.getElementById('nav-from-room-btn').onclick = () => {
+    if (!currentRoomId) return;
+    setStartFromRoom(currentRoomId);
   };
 
   renderDirectory();
